@@ -1,0 +1,26 @@
+Documentation for MPC can be found at the following location.
+
+  http://downloads.ociweb.com/MPC/docs/html/MakeProjectCreator.html
+
+Please consult the documentation to ensure that you are using MPC correctly.
+
+When requesting MPC support please provide the following items:
+
+  MPC version (using mwc.pl -version):
+
+  Perl version (using perl --version):
+
+  Operating System and Shell:
+
+  ACE or TAO version (if using either):
+
+  The contents of default.features (if any):
+
+  MPC command line options:
+
+  Problem description (please be as detailed as possible):
+
+Please go to
+https://objectcomputing.com/products/opendds/opendds-consulting-and-support
+for commercial support.  Go to https://github.com/DOCGroup/MPC/issues for
+community support.
