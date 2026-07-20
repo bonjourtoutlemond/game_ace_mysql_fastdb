@@ -64,6 +64,19 @@ void handle_client(State& state, ACE_SOCK_Stream& stream) {
     } else if (parts[0] == "FLUSH") {
         const int n = state.cache.flush_dirty(state.mysql);
         demo::send_line(stream, "OK FLUSHED " + std::to_string(n));
+    } else if (parts[0] == "LIST_PLAYERS" && parts.size() >= 3) {
+        const int offset = demo::parse_int(parts[1].c_str(), 0);
+        const int limit = demo::parse_int(parts[2].c_str(), 10);
+        std::vector<demo::PlayerRecord> players;
+        const int n = state.mysql.list_players(offset, limit, players);
+        std::ostringstream os;
+        os << "OK LIST " << n;
+        for (const auto& p : players) {
+            os << " " << p.name << " " << p.level;
+        }
+        demo::send_line(stream, os.str());
+    } else if (parts[0] == "PLAYER_EXISTS" && parts.size() >= 2) {
+        demo::send_line(stream, state.mysql.player_exists(parts[1]) ? "OK EXISTS 1" : "OK EXISTS 0");
     } else {
         demo::send_line(stream, "ERR unknown command");
     }

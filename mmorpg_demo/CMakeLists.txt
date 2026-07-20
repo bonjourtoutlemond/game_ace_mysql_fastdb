@@ -13,12 +13,15 @@ set(CMAKE_RUNTIME_OUTPUT_DIRECTORY "${DEMO_BIN_DIR}")
 set(CMAKE_RUNTIME_OUTPUT_DIRECTORY_DEBUG "${DEMO_BIN_DIR}")
 set(CMAKE_RUNTIME_OUTPUT_DIRECTORY_RELEASE "${DEMO_BIN_DIR}")
 
+set(DEMO_SRC_DIR "${CMAKE_CURRENT_LIST_DIR}/src")
+
 add_library(demo_common
-    src/common.cpp
+    src/common/common.cpp
 )
 
 target_include_directories(demo_common PUBLIC
-    "${CMAKE_CURRENT_LIST_DIR}/src"
+    "${DEMO_SRC_DIR}"
+    "${DEMO_SRC_DIR}/common"
     "${ACE_ROOT}"
 )
 
@@ -41,26 +44,43 @@ target_link_libraries(demo_common PUBLIC
 )
 
 add_executable(inter_server
-    src/inter_main.cpp
+    src/inter/inter_main.cpp
 )
+target_include_directories(inter_server PRIVATE "${DEMO_SRC_DIR}")
 target_link_libraries(inter_server PRIVATE demo_common)
 
 add_executable(game_server
-    src/game_main.cpp
+    src/game/game_main.cpp
 )
+target_include_directories(game_server PRIVATE "${DEMO_SRC_DIR}")
 target_link_libraries(game_server PRIVATE demo_common)
 
 add_executable(game_client
-    src/client_main.cpp
+    src/client/client_main.cpp
 )
-target_link_libraries(game_client PRIVATE demo_common)
+target_include_directories(game_client PRIVATE "${DEMO_SRC_DIR}")
+target_link_libraries(game_client PRIVATE demo_common user32 gdi32 comctl32)
+if (MSVC)
+    target_link_options(game_client PRIVATE "/SUBSYSTEM:WINDOWS")
+endif()
+
+add_executable(plain_json_client
+    src/plain_client/plain_json_client.cpp
+)
+target_compile_definitions(plain_json_client PRIVATE
+    WIN32_LEAN_AND_MEAN
+    NOMINMAX
+    _CRT_SECURE_NO_WARNINGS
+)
+target_link_libraries(plain_json_client PRIVATE ws2_32)
 
 add_executable(dbcache_server
-    src/dbcache_main.cpp
-    src/fastdb_cache.cpp
-    src/mysql_store.cpp
+    src/dbcache/dbcache_main.cpp
+    src/dbcache/fastdb_cache.cpp
+    src/dbcache/mysql_store.cpp
 )
 target_include_directories(dbcache_server PRIVATE
+    "${DEMO_SRC_DIR}/dbcache"
     "${FASTDB_ROOT}/inc"
     "${MYSQL_ROOT}/include"
 )

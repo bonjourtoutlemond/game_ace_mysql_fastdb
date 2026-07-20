@@ -1,11 +1,12 @@
-#include "common.h"
+#include "common/common.h"
 
+#include <ace/Guard_T.h>
 #include <ace/Thread_Manager.h>
 #include <ace/Thread_Mutex.h>
-#include <ace/Guard_T.h>
 
 #include <map>
 #include <memory>
+#include <set>
 #include <sstream>
 
 namespace {
@@ -19,7 +20,13 @@ struct State {
     ACE_Thread_Mutex mutex;
     std::map<std::string, GameInfo> games;
     std::map<std::string, std::string> player_game;
+    std::map<std::string, std::set<std::string>> friends;
 };
+
+bool are_friends_locked(State& state, const std::string& a, const std::string& b) {
+    const auto it = state.friends.find(a);
+    return it != state.friends.end() && it->second.count(b) != 0;
+}
 
 std::string route_to_game(State& state, const std::string& verb, const std::vector<std::string>& parts) {
     if (parts.size() < 4) {
@@ -50,6 +57,48 @@ std::string route_to_game(State& state, const std::string& verb, const std::vect
         return "ERR deliver failed " + target.id;
     }
     return "OK ROUTED " + target.id + " " + response;
+}
+
+std::string add_friend(State& state, const std::vector<std::string>& parts) {
+    if (parts.size() < 3) {
+        return "ERR usage FRIEND_ADD <player> <target>";
+    }
+    const std::string& player = parts[1];
+    const std::string& target = parts[2];
+    if (player == target) {
+        return "ERR cannot add yourself";
+    }
+
+    ACE_Guard<ACE_Thread_Mutex> guard(state.mutex);
+    state.friends[player].insert(target);
+    state.friends[target].insert(player);
+    return "OK FRIEND_ADDED " + target;
+}
+
+std::string list_friends(State& state, const std::vector<std::string>& parts) {
+    if (parts.size() < 2) {
+        return "ERR usage FRIEND_LIST <player>";
+    }
+
+    ACE_Guard<ACE_Thread_Mutex> guard(state.mutex);
+    const auto it = state.friends.find(parts[1]);
+    std::ostringstream os;
+    os << "OK FRIENDS " << (it == state.friends.end() ? 0 : static_cast<int>(it->second.size()));
+    if (it != state.friends.end()) {
+        for (const auto& name : it->second) {
+            os << " " << name;
+        }
+    }
+    return os.str();
+}
+
+std::string is_friend(State& state, const std::vector<std::string>& parts) {
+    if (parts.size() < 3) {
+        return "ERR usage IS_FRIEND <player> <target>";
+    }
+
+    ACE_Guard<ACE_Thread_Mutex> guard(state.mutex);
+    return are_friends_locked(state, parts[1], parts[2]) ? "OK FRIEND YES" : "OK FRIEND NO";
 }
 
 void handle_client(State& state, ACE_SOCK_Stream& stream) {
@@ -90,6 +139,12 @@ void handle_client(State& state, ACE_SOCK_Stream& stream) {
             state.player_game.erase(parts[1]);
         }
         response = "OK PLAYER_OFFLINE";
+    } else if (parts[0] == "FRIEND_ADD") {
+        response = add_friend(state, parts);
+    } else if (parts[0] == "FRIEND_LIST") {
+        response = list_friends(state, parts);
+    } else if (parts[0] == "IS_FRIEND") {
+        response = is_friend(state, parts);
     } else if (parts[0] == "ROUTE_CHAT") {
         response = route_to_game(state, "CHAT", parts);
     } else if (parts[0] == "ROUTE_TEAM") {
@@ -142,4 +197,3 @@ int main(int argc, char* argv[]) {
         }
     }
 }
-

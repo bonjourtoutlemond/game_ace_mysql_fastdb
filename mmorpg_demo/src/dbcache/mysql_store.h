@@ -4,6 +4,7 @@
 
 #include <memory>
 #include <string>
+#include <vector>
 
 namespace demo {
 
@@ -19,6 +20,8 @@ public:
     bool ensure_schema();
     bool load_or_create_player(const std::string& name, PlayerRecord& out);
     bool save_player(const PlayerRecord& player);
+    bool player_exists(const std::string& name);
+    int list_players(int offset, int limit, std::vector<PlayerRecord>& out);
 
 private:
     struct Impl;
@@ -26,4 +29,3 @@ private:
 };
 
 }  // namespace demo
-

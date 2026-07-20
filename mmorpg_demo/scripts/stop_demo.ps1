@@ -14,6 +14,11 @@ if (Test-Path $pids) {
     Remove-Item $pids
 }
 
+Get-Process dbcache_server,inter_server,game_server -ErrorAction SilentlyContinue | ForEach-Object {
+    Stop-Process -Id $_.Id -Force
+    Write-Host "stopped $($_.ProcessName) pid=$($_.Id)"
+}
+
 if (Test-Path $mysqlPid) {
     $id = [int](Get-Content $mysqlPid -TotalCount 1)
     Stop-Process -Id $id -Force
@@ -21,3 +26,10 @@ if (Test-Path $mysqlPid) {
     Remove-Item $mysqlPid
 }
 
+$demoMysqlData = Join-Path $demoRoot "data\mysql"
+Get-CimInstance Win32_Process -Filter "name='mysqld.exe'" -ErrorAction SilentlyContinue | Where-Object {
+    $_.CommandLine -like "*$demoMysqlData*"
+} | ForEach-Object {
+    Stop-Process -Id $_.ProcessId -Force
+    Write-Host "stopped mysqld pid=$($_.ProcessId)"
+}

@@ -1,5 +1,6 @@
 param(
-    [int]$MysqlPort = 3307
+    [int]$MysqlPort = 3307,
+    [switch]$Hidden
 )
 
 $ErrorActionPreference = "Stop"
@@ -7,13 +8,16 @@ $demoRoot = Resolve-Path (Join-Path $PSScriptRoot "..")
 $bin = Join-Path $demoRoot "bin"
 $logs = Join-Path $demoRoot "data\logs"
 $pids = Join-Path $demoRoot "data\demo.pids"
+$cmdDir = Join-Path $demoRoot "data\cmd"
+$runner = Join-Path $PSScriptRoot "run_with_tee.ps1"
 
 New-Item -ItemType Directory -Force $logs | Out-Null
+New-Item -ItemType Directory -Force $cmdDir | Out-Null
 if (Test-Path $pids) {
     Remove-Item $pids
 }
 
-& (Join-Path $PSScriptRoot "start_mysql.ps1") -Port $MysqlPort
+& (Join-Path $PSScriptRoot "start_mysql.ps1") -Port $MysqlPort -Visible:(-not $Hidden)
 
 $env:ACE_DEMO_MYSQL_HOST = "127.0.0.1"
 $env:ACE_DEMO_MYSQL_PORT = "$MysqlPort"
@@ -28,11 +32,23 @@ function Start-DemoProcess {
         [string[]]$ProcArgs
     )
 
-    $out = Join-Path $logs "$Name.out.log"
-    $err = Join-Path $logs "$Name.err.log"
-    $process = Start-Process -FilePath $Exe -ArgumentList $ProcArgs -WorkingDirectory $demoRoot -RedirectStandardOutput $out -RedirectStandardError $err -WindowStyle Hidden -PassThru
+    $log = Join-Path $logs "$Name.log"
+    if ($Hidden) {
+        $out = Join-Path $logs "$Name.out.log"
+        $err = Join-Path $logs "$Name.err.log"
+        $process = Start-Process -FilePath $Exe -ArgumentList $ProcArgs -WorkingDirectory $demoRoot -RedirectStandardOutput $out -RedirectStandardError $err -WindowStyle Hidden -PassThru
+    } else {
+        $psPath = Join-Path $cmdDir "$Name.ps1"
+        $psArray = "@(" + (($ProcArgs | ForEach-Object { "'" + ($_ -replace "'", "''") + "'" }) -join ", ") + ")"
+        @"
+Set-Location '$($demoRoot -replace "'", "''")'
+& '$($runner -replace "'", "''")' -Name '$($Name -replace "'", "''")' -Exe '$($Exe -replace "'", "''")' -LogFile '$($log -replace "'", "''")' -ProcArgs $psArray
+"@ | Set-Content -Path $psPath -Encoding UTF8
+
+        $process = Start-Process -FilePath "powershell.exe" -ArgumentList @("-NoExit", "-ExecutionPolicy", "Bypass", "-File", $psPath) -WorkingDirectory $demoRoot -PassThru
+    }
     "$Name=$($process.Id)" | Add-Content $pids
-    Write-Host "$Name pid=$($process.Id)"
+    Write-Host "$Name terminal pid=$($process.Id) log=$log"
 }
 
 Start-DemoProcess "dbcache" (Join-Path $bin "dbcache_server.exe") @("--port", "9000", "--fastdb", "data\fastdb\player_cache.fdb", "--flush-sec", "3")

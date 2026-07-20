@@ -4,6 +4,8 @@
 
 #include <mysql.h>
 
+#include <algorithm>
+
 #include <cstdlib>
 #include <sstream>
 
@@ -86,13 +88,29 @@ bool MysqlStore::ensure_schema() {
     if (!impl_->query("USE `" + impl_->database + "`")) {
         return false;
     }
-    return impl_->query(
+    if (!impl_->query(
         "CREATE TABLE IF NOT EXISTS players ("
         "name VARCHAR(64) NOT NULL PRIMARY KEY,"
         "level INT NOT NULL DEFAULT 1,"
         "exp INT NOT NULL DEFAULT 0,"
         "updated_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP"
-        ") ENGINE=InnoDB");
+        ") ENGINE=InnoDB")) {
+        return false;
+    }
+
+    for (int i = 1; i <= 30; ++i) {
+        std::ostringstream name;
+        name << "demo_" << (i < 10 ? "0" : "") << i;
+        PlayerRecord player;
+        player.name = name.str();
+        player.level = 1 + (i % 12);
+        player.exp = (i * 7) % 100;
+        if (!save_player(player)) {
+            return false;
+        }
+    }
+
+    return true;
 }
 
 bool MysqlStore::load_or_create_player(const std::string& name, PlayerRecord& out) {
@@ -123,6 +141,57 @@ bool MysqlStore::load_or_create_player(const std::string& name, PlayerRecord& ou
     return save_player(out);
 }
 
+int MysqlStore::list_players(int offset, int limit, std::vector<PlayerRecord>& out) {
+    out.clear();
+    if (limit <= 0) {
+        return 0;
+    }
+    std::ostringstream sql;
+    sql << "SELECT name, level, exp FROM players ORDER BY name ASC LIMIT "
+        << limit << " OFFSET " << std::max(0, offset);
+    if (!impl_->query(sql.str())) {
+        return 0;
+    }
+
+    MYSQL_RES* res = mysql_store_result(impl_->mysql);
+    if (res == nullptr) {
+        impl_->last_error = mysql_error(impl_->mysql);
+        return 0;
+    }
+
+    int count = 0;
+    MYSQL_ROW row;
+    while ((row = mysql_fetch_row(res)) != nullptr) {
+        PlayerRecord player;
+        player.name = row[0] != nullptr ? row[0] : "";
+        player.level = row[1] != nullptr ? std::atoi(row[1]) : 1;
+        player.exp = row[2] != nullptr ? std::atoi(row[2]) : 0;
+        if (!player.name.empty()) {
+            out.push_back(std::move(player));
+            ++count;
+        }
+    }
+    mysql_free_result(res);
+    return count;
+}
+
+bool MysqlStore::player_exists(const std::string& name) {
+    const std::string escaped = impl_->escape(name);
+    const std::string sql = "SELECT 1 FROM players WHERE name='" + escaped + "' LIMIT 1";
+    if (!impl_->query(sql)) {
+        return false;
+    }
+
+    MYSQL_RES* res = mysql_store_result(impl_->mysql);
+    if (res == nullptr) {
+        impl_->last_error = mysql_error(impl_->mysql);
+        return false;
+    }
+    const bool exists = mysql_fetch_row(res) != nullptr;
+    mysql_free_result(res);
+    return exists;
+}
+
 bool MysqlStore::save_player(const PlayerRecord& player) {
     const std::string escaped = impl_->escape(player.name);
     std::ostringstream sql;
@@ -133,4 +202,3 @@ bool MysqlStore::save_player(const PlayerRecord& player) {
 }
 
 }  // namespace demo
-

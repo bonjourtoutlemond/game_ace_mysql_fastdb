@@ -37,6 +37,12 @@ $c2.Writer.WriteLine("login bob")
 Read-Available $c1 500 | ForEach-Object { "client1 <= $_" }
 Read-Available $c2 500 | ForEach-Object { "client2 <= $_" }
 
+$c1.Writer.WriteLine("friend add bob")
+Read-Available $c1 500 | ForEach-Object { "client1 <= $_" }
+
+$c1.Writer.WriteLine("friend list")
+Read-Available $c1 500 | ForEach-Object { "client1 <= $_" }
+
 $c1.Writer.WriteLine("say bob hello-from-game1")
 Read-Available $c1 500 | ForEach-Object { "client1 <= $_" }
 Read-Available $c2 500 | ForEach-Object { "client2 <= $_" }
@@ -52,4 +58,3 @@ $c1.Writer.WriteLine("quit")
 $c2.Writer.WriteLine("quit")
 $c1.Tcp.Close()
 $c2.Tcp.Close()
-
