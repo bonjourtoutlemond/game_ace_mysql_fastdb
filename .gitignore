@@ -43,3 +43,11 @@ Thumbs.db
 Desktop.ini
 .DS_Store
 *.swp
+
+
+ACE_wrappers/html/
+docs/
+data/
+mmorpg_demo/data/
+mmorpg_demo2/data/
+mmorpg_demo3/data/
