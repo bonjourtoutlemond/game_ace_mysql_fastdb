@@ -1,6 +1,0 @@
-<map id="ACE_Module_Type" name="ACE_Module_Type">
-<area shape="rect" id="Node000001" title="Define the methods for handling the configuration of ACE_Modules." alt="" coords="22,81,156,108"/>
-<area shape="poly" id="edge2_Node000001_Node000001" title=" " alt="" coords="172,87,182,95,174,102,156,104,156,99,172,97,177,95,171,92"/>
-<area shape="rect" id="Node000002" href="$a07267.html" title="The abstract base class of the hierarchy that defines the contents of the ACE_Service_Repository...." alt="" coords="5,5,173,32"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="91,45,91,82,87,80,87,49"/>
-</map>

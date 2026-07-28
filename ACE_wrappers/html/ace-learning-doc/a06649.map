@@ -1,6 +1,0 @@
-<map id="ACE_Read_Guard&lt; ACE_Null_Mutex &gt;" name="ACE_Read_Guard&lt; ACE_Null_Mutex &gt;">
-<area shape="rect" id="Node000001" title="Template specialization of ACE_Read)Guard for the ACE_Null_Mutex." alt="" coords="5,96,174,139"/>
-<area shape="rect" id="Node000002" href="$a06643.html" title="Template specialization of ACE_Guard for the ACE_Null_Mutex." alt="" coords="9,5,170,48"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="82,62,84,96,79,95,79,66"/>
-<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="100,62,100,97,95,95,97,66"/>
-</map>

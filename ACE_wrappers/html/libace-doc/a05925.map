@@ -1,5 +1,0 @@
-<map id="ACE_Hash_Multi_Map_Const_Iterator&lt; EXT_ID, INT_ID, HASH_KEY, COMPARE_KEYS, ACE_LOCK &gt;" name="ACE_Hash_Multi_Map_Const_Iterator&lt; EXT_ID, INT_ID, HASH_KEY, COMPARE_KEYS, ACE_LOCK &gt;">
-<area shape="rect" id="Node000001" title="Const forward iterator for the ACE_Hash_Multi_Map_Manager." alt="" coords="315,5,540,80"/>
-<area shape="rect" id="Node000002" href="$a05919.html" title="Base const iterator for the ACE_Hash_Multi_Map_Manager." alt="" coords="5,5,267,80"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="282,40,317,42,312,43,283,45"/>
-</map>

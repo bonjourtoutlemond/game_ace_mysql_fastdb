@@ -1,9 +1,0 @@
-<map id="ACE_InputCDR" name="ACE_InputCDR">
-<area shape="rect" id="Node000001" title="A CDR stream for demarshalling CDR&#45;encoded data." alt="" coords="224,104,339,131"/>
-<area shape="rect" id="Node000002" href="$a08219.html" title="Stores messages for use throughout ACE (particularly in an ACE_Message_Queue)." alt="" coords="5,5,155,32"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="121,37,257,102,253,105,119,42"/>
-<area shape="rect" id="Node000003" href="$a05151.html" title="Codeset translation routines common to both Output and Input CDR streams." alt="" coords="179,5,384,32"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="283,46,284,105,279,102,279,50"/>
-<area shape="rect" id="Node000004" href="$a05155.html" title="Codeset translation routines common to both Output and Input CDR streams." alt="" coords="408,5,626,32"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="481,39,389,82,323,106,322,101,387,78,476,40"/>
-</map>

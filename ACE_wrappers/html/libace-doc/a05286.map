@@ -1,7 +1,0 @@
-<map id="ACE_Connector_Base&lt; SVC_HANDLER &gt;" name="ACE_Connector_Base&lt; SVC_HANDLER &gt;">
-<area shape="rect" id="Node000001" title="This base interface allows ACE_NonBlocking_Connect_Handler to only care about the SVC_HANDLER templat..." alt="" coords="71,5,224,48"/>
-<area shape="rect" id="Node000002" href="$a05295.html" title="Generic factory for actively connecting clients and creating service handlers (SVC_HANDLERs)." alt="" coords="25,96,270,139"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="149,61,150,97,145,95,146,66"/>
-<area shape="rect" id="Node000003" href="$a05299.html" title="Abstract factory for creating a service handler (SVC_HANDLER), connecting the SVC_HANDLER,..." alt="" coords="5,187,290,229"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="149,152,150,188,145,185,146,156"/>
-</map>

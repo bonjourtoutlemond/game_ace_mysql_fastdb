@@ -1,5 +1,0 @@
-<map id="ACE_NOOP_Concurrency_Strategy&lt; SVC_HANDLER &gt;" name="ACE_NOOP_Concurrency_Strategy&lt; SVC_HANDLER &gt;">
-<area shape="rect" id="Node000001" title="Implements a no&#45;op activation strategy in order to avoid calling open on a svc_handler multiple times..." alt="" coords="5,96,207,139"/>
-<area shape="rect" id="Node000002" href="$a07503.html" title="Defines the interface for specifying a concurrency strategy for a SVC_HANDLER." alt="" coords="13,5,199,48"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="108,62,108,97,104,95,104,66"/>
-</map>

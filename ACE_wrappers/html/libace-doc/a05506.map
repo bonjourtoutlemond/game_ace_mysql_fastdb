@@ -1,5 +1,0 @@
-<map id="ACE_Dynamic_Service_Base" name="ACE_Dynamic_Service_Base">
-<area shape="rect" id="Node000001" title="Base class for all ACE_Dynamic_Service instantiations." alt="" coords="5,5,202,32"/>
-<area shape="rect" id="Node000002" href="$a05503.html" title="Provides a general interface to retrieve arbitrary objects from the ACE service repository." alt="" coords="24,80,183,123"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="105,46,106,81,101,79,102,50"/>
-</map>

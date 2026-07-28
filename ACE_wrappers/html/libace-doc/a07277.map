@@ -1,9 +1,0 @@
-<map id="ACE_Stream_Type" name="ACE_Stream_Type">
-<area shape="rect" id="Node000001" title="Define the methods for handling the configuration of ACE_Streams." alt="" coords="28,180,161,207"/>
-<area shape="rect" id="Node000002" href="$a07267.html" title="The abstract base class of the hierarchy that defines the contents of the ACE_Service_Repository...." alt="" coords="5,5,173,32"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="92,47,97,180,91,179,87,49"/>
-<area shape="rect" id="Node000003" href="$a07275.html" title="Define the methods for handling the configuration of ACE_Modules." alt="" coords="110,81,244,108"/>
-<area shape="poly" id="edge3_Node000003_Node000002" title=" " alt="" coords="116,39,165,80,160,82,115,45"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="159,120,107,182,103,178,154,120"/>
-<area shape="poly" id="edge4_Node000003_Node000003" title=" " alt="" coords="260,87,270,95,262,102,245,104,244,99,260,97,265,95,259,92"/>
-</map>

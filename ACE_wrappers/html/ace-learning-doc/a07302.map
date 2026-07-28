@@ -1,5 +1,0 @@
-<map id="ACE_Shared_Memory_SV" name="ACE_Shared_Memory_SV">
-<area shape="rect" id="Node000001" title="Shared memory wrapper based on System V shared memory." alt="" coords="5,80,182,107"/>
-<area shape="rect" id="Node000002" href="$a07283.html" title="This base class adapts both System V shared memory and &quot;BSD&quot; mmap to a common API." alt="" coords="18,5,169,32"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="95,46,96,81,91,79,92,50"/>
-</map>

@@ -1,7 +1,0 @@
-<map id="ACE_Asynch_Read_Dgram_Result_Impl" name="ACE_Asynch_Read_Dgram_Result_Impl">
-<area shape="rect" id="Node000001" title="Abstract base class for all the concrete implementation classes that provide different implementation..." alt="" coords="6,80,191,123"/>
-<area shape="rect" id="Node000003" href="$a06907.html" title="This is class provides concrete implementation for ACE_Asynch_Read_Dgram::Result class." alt="" coords="5,171,192,213"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="100,136,101,171,96,169,97,140"/>
-<area shape="rect" id="Node000002" href="$a04675.html" title="Abstract base class for the all the classes that provide concrete implementations for ACE_Asynch_Resu..." alt="" coords="10,5,187,32"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="99,45,101,80,96,79,98,50"/>
-</map>

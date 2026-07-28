@@ -1,7 +1,0 @@
-<map id="ACE_FIFO_Send" name="ACE_FIFO_Send">
-<area shape="rect" id="Node000001" title="Sender side for the bytestream C++ wrapper for UNIX FIFOs." alt="" coords="5,155,129,181"/>
-<area shape="rect" id="Node000002" href="$a05555.html" title="Abstract base class for UNIX FIFOs." alt="" coords="24,80,110,107"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="69,121,70,155,64,153,65,124"/>
-<area shape="rect" id="Node000003" href="$a05995.html" title="Defines the member functions for the base class of the ACE_IPC_SAP abstraction." alt="" coords="10,5,124,32"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="68,45,70,80,64,79,66,50"/>
-</map>

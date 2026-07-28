@@ -1,7 +1,0 @@
-<map id="ACE_Asynch_Write_File" name="ACE_Asynch_Write_File">
-<area shape="rect" id="Node000001" title="This class is a factory for starting off asynchronous writes on a file. This class forwards all metho..." alt="" coords="16,155,181,181"/>
-<area shape="rect" id="Node000002" href="$a04595.html" title="This class is a factory for initiating asynchronous writes on a connected TCP/IP stream...." alt="" coords="5,80,192,107"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="100,121,101,155,96,153,97,124"/>
-<area shape="rect" id="Node000003" href="$a04583.html" title="This is an interface base class for all asynch operations. The resposiblility of this class is to for..." alt="" coords="17,5,180,32"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="100,45,101,80,96,79,97,50"/>
-</map>

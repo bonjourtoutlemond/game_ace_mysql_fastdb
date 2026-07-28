@@ -1,5 +1,0 @@
-<map id="ACE_Process" name="ACE_Process">
-<area shape="rect" id="Node000001" title="A portable encapsulation for creating and managing new processes." alt="" coords="15,125,120,152"/>
-<area shape="rect" id="Node000002" href="$a05843.html" title="C++ wrapper facade for the socket fd_set abstraction." alt="" coords="5,5,130,32"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="70,47,70,125,65,124,65,49"/>
-</map>

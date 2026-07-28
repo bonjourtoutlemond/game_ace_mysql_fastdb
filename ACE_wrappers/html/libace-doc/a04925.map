@@ -1,5 +1,0 @@
-<map id="ACE_Strong_Bound_Ptr&lt; X, ACE_LOCK &gt;" name="ACE_Strong_Bound_Ptr&lt; X, ACE_LOCK &gt;">
-<area shape="rect" id="Node000001" title="This class implements support for a reference counted pointer." alt="" coords="9,120,172,163"/>
-<area shape="rect" id="Node000002" href="$a04919.html" title="An ACE_Bound_Ptr_Counter&lt;ACE_LOCK&gt; object encapsulates an object reference count." alt="" coords="5,5,176,48"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="93,62,93,120,88,119,88,65"/>
-</map>

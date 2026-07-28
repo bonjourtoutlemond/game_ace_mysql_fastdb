@@ -1,6 +1,0 @@
-<map id="ACE_Framework_Repository" name="ACE_Framework_Repository">
-<area shape="rect" id="Node000001" title="Contains all framework components used by an application." alt="" coords="7,104,199,131"/>
-<area shape="poly" id="edge2_Node000001_Node000001" title=" " alt="" coords="215,109,225,117,217,125,200,128,199,123,215,120,220,117,213,114"/>
-<area shape="rect" id="Node000002" href="$a05607.html" title="Base class that defines a uniform interface for all managed framework components." alt="" coords="5,5,201,32"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="105,46,106,105,100,103,101,49"/>
-</map>

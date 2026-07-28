@@ -1,7 +1,0 @@
-<map id="ACE_Msg_Log_Cleanup" name="ACE_Msg_Log_Cleanup">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,171,170,197"/>
-<area shape="rect" id="Node000002" href="$a06251.html" title=" " alt="" coords="9,80,166,123"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="89,137,90,171,85,169,86,140"/>
-<area shape="rect" id="Node000003" href="$a05159.html" title="Base class for objects that are cleaned by ACE_Object_Manager." alt="" coords="35,5,140,32"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="88,45,90,80,85,79,87,50"/>
-</map>

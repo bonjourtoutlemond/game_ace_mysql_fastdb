@@ -1,8 +1,0 @@
-<map id="ACE_Service_Type_Dynamic_Guard" name="ACE_Service_Type_Dynamic_Guard">
-<area shape="rect" id="Node000001" title="A forward service declaration guard." alt="" coords="5,235,200,277"/>
-<area shape="rect" id="Node000002" href="$a07259.html" title="Contains all the services offered by a Service Configurator&#45;based application." alt="" coords="17,136,188,163"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="105,176,105,235,100,233,100,180"/>
-<area shape="poly" id="edge3_Node000002_Node000002" title=" " alt="" coords="203,141,214,149,206,157,189,160,187,155,204,152,209,149,203,146"/>
-<area shape="rect" id="Node000003" href="$a04567.html" title=" " alt="" coords="25,5,180,64"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="104,77,105,136,100,135,101,82"/>
-</map>

@@ -1,5 +1,0 @@
-<map id="ACE_Profile_Timer" name="ACE_Profile_Timer">
-<area shape="rect" id="Node000001" title="This class provides both a timing mechanism and a mechanism for reporting the resource usage of a pro..." alt="" coords="16,104,149,131"/>
-<area shape="rect" id="Node000002" href="$a05947.html" title="A high resolution timer class wrapper that encapsulates OS&#45;specific high&#45;resolution timers,..." alt="" coords="5,5,160,32"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="85,46,85,104,80,103,80,49"/>
-</map>

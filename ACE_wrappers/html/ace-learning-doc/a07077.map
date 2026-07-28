@@ -1,7 +1,0 @@
-<map id="ACE_Registry::Binding" name="ACE_Registry::Binding">
-<area shape="rect" id="Node000001" title=" " alt="" coords="15,180,172,207"/>
-<area shape="rect" id="Node000002" href="$a07459.html" title=" " alt="" coords="5,81,182,108"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="96,122,96,180,91,179,91,125"/>
-<area shape="rect" id="Node000003" href="$a07571.html" title="This class defines a constant for ACE_String_Base which originally was there to circumvent a bug in S..." alt="" coords="9,5,178,32"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="94,45,96,82,91,80,93,50"/>
-</map>

@@ -1,9 +1,0 @@
-<map id="ACE_Asynch_Read_File_Impl" name="ACE_Asynch_Read_File_Impl">
-<area shape="rect" id="Node000001" title="Abstract base class for all the concrete implementation classes that provide different implementation..." alt="" coords="16,155,214,181"/>
-<area shape="rect" id="Node000004" href="$a06859.html" title="This class is a factory for starting off asynchronous reads on a file. This class implements &lt;ACE_Asy..." alt="" coords="8,229,222,256"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="117,195,117,230,113,228,113,199"/>
-<area shape="rect" id="Node000002" href="$a04683.html" title="Abstract base class for all the concrete implementation classes that provide different implementation..." alt="" coords="5,80,225,107"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="116,120,118,155,112,153,114,125"/>
-<area shape="rect" id="Node000003" href="$a04679.html" title="Abstract base class for all the concrete implementation classes that provide different implementation..." alt="" coords="17,5,213,32"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="116,45,118,80,112,79,114,50"/>
-</map>

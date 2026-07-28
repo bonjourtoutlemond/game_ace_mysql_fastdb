@@ -1,8 +1,0 @@
-<map id="ACE_Unbounded_Set_Ex&lt; T, C &gt;" name="ACE_Unbounded_Set_Ex&lt; T, C &gt;">
-<area shape="rect" id="Node000001" title="Implement a simple unordered set of &lt;T&gt; of unbounded size." alt="" coords="42,104,214,147"/>
-<area shape="rect" id="Node000002" href="$a06611.html" title=" " alt="" coords="5,5,141,32"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="88,43,120,103,114,104,85,48"/>
-<area shape="rect" id="Node000003" href="$a06191.html" title="Interface for a dynamic memory allocator that uses inheritance and dynamic binding to provide extensi..." alt="" coords="165,5,272,32"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="200,43,147,105,144,101,195,44"/>
-<area shape="poly" id="edge3_Node000003_Node000003" title=" " alt="" coords="288,9,299,19,290,27,273,30,272,25,288,23,293,19,287,14"/>
-</map>

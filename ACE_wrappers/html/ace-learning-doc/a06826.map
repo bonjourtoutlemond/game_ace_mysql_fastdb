@@ -1,5 +1,0 @@
-<map id="ACE_POSIX_Asynch_Transmit_Handler" name="ACE_POSIX_Asynch_Transmit_Handler">
-<area shape="rect" id="Node000001" title="Auxillary handler for doing &lt;Asynch_Transmit_File&gt; in Unix. &lt;ACE_POSIX_Asynch_Transmit_File&gt; internal..." alt="" coords="5,80,212,123"/>
-<area shape="rect" id="Node000002" href="$a04663.html" title="This base class defines the interface for receiving the results of asynchronous operations." alt="" coords="58,5,159,32"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="110,46,111,81,106,79,107,50"/>
-</map>

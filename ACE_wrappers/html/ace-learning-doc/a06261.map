@@ -1,9 +1,0 @@
-<map id="ACE_Manual_Event" name="ACE_Manual_Event">
-<area shape="rect" id="Node000001" title="Manual Events." alt="" coords="37,261,177,288"/>
-<area shape="rect" id="Node000002" href="$a06259.html" title=" " alt="" coords="5,171,209,213"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="109,227,109,262,105,260,105,231"/>
-<area shape="rect" id="Node000003" href="$a05519.html" title=" " alt="" coords="9,80,205,123"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="108,136,110,171,104,170,106,141"/>
-<area shape="rect" id="Node000004" href="$a05523.html" title="A base class for wrappers around the Win32 event locking mechanism." alt="" coords="43,5,171,32"/>
-<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="108,45,110,80,104,79,106,50"/>
-</map>

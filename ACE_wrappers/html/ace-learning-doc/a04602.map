@@ -1,7 +1,0 @@
-<map id="ACE_Asynch_Read_File" name="ACE_Asynch_Read_File">
-<area shape="rect" id="Node000001" title="This class is a factory for starting off asynchronous reads on a file. This class forwards all method..." alt="" coords="16,155,182,181"/>
-<area shape="rect" id="Node000002" href="$a04587.html" title="This class is a factory for starting off asynchronous reads on a stream. This class forwards all meth..." alt="" coords="5,80,193,107"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="101,121,101,155,97,153,97,124"/>
-<area shape="rect" id="Node000003" href="$a04583.html" title="This is an interface base class for all asynch operations. The resposiblility of this class is to for..." alt="" coords="17,5,181,32"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="100,45,102,80,96,79,98,50"/>
-</map>

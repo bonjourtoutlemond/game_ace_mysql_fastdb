@@ -1,7 +1,0 @@
-<map id="ACE_Remote_Mutex" name="ACE_Remote_Mutex">
-<area shape="rect" id="Node000001" title="Proxy for acquiring, renewing, and releasing a distributed mutex." alt="" coords="25,155,171,181"/>
-<area shape="rect" id="Node000002" href="$a07119.html" title="Proxy for acquiring, renewing, and releasing a distributed synchronization token." alt="" coords="5,80,191,107"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="100,121,100,155,96,153,96,124"/>
-<area shape="rect" id="Node000003" href="$a06055.html" title="Abstract representation of ACE tokens." alt="" coords="32,5,164,32"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="99,45,101,80,95,79,97,50"/>
-</map>

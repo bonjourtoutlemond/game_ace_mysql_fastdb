@@ -1,6 +1,0 @@
-<map id="ACE_Read_Buffer" name="ACE_Read_Buffer">
-<area shape="rect" id="Node000001" title="Efficiently reads an arbitrarily large buffer from an input stream up to and including a termination ..." alt="" coords="5,104,134,131"/>
-<area shape="rect" id="Node000002" href="$a06191.html" title="Interface for a dynamic memory allocator that uses inheritance and dynamic binding to provide extensi..." alt="" coords="16,5,123,32"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="72,46,72,104,67,103,67,49"/>
-<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="138,9,150,19,142,27,125,30,123,25,139,23,145,19,138,14"/>
-</map>

@@ -1,5 +1,0 @@
-<map id="ACE_Semaphore" name="ACE_Semaphore">
-<area shape="rect" id="Node000001" title="Wrapper for Dijkstra style general semaphores." alt="" coords="29,5,151,32"/>
-<area shape="rect" id="Node000002" href="$a07683.html" title="Wrapper for Dijkstra style general semaphores that work only within one process." alt="" coords="5,80,175,107"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="92,46,92,81,88,79,88,50"/>
-</map>

@@ -1,7 +1,0 @@
-<map id="ACE_Asynch_Accept_Result_Impl" name="ACE_Asynch_Accept_Result_Impl">
-<area shape="rect" id="Node000001" title="Abstract base class for all the concrete implementation classes that provide different implementation..." alt="" coords="5,80,231,107"/>
-<area shape="rect" id="Node000003" href="$a06871.html" title="This is that class which will be passed back to the handler when the asynchronous accept completes." alt="" coords="20,155,216,197"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="120,120,120,156,116,153,116,124"/>
-<area shape="rect" id="Node000002" href="$a04675.html" title="Abstract base class for the all the classes that provide concrete implementations for ACE_Asynch_Resu..." alt="" coords="29,5,207,32"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="119,45,121,80,115,79,117,50"/>
-</map>

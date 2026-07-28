@@ -1,9 +1,0 @@
-<map id="ACE_Naming_Context" name="ACE_Naming_Context">
-<area shape="rect" id="Node000001" title="Maintaining accesses Name Server Databases. Allows to add NameBindings, change them,..." alt="" coords="82,155,236,181"/>
-<area shape="rect" id="Node000002" href="$a07247.html" title="Provide the abstract base class common to all service implementations." alt="" coords="86,80,232,107"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="161,121,161,156,157,153,157,124"/>
-<area shape="rect" id="Node000003" href="$a05527.html" title="Provides an abstract interface for handling various types of I/O, timer, and signal events." alt="" coords="5,5,148,32"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="103,40,147,79,142,80,102,45"/>
-<area shape="rect" id="Node000004" href="$a07307.html" title="Provide the abstract base class used to access dynamic linking facilities." alt="" coords="172,5,314,32"/>
-<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="219,41,175,82,172,77,215,44"/>
-</map>

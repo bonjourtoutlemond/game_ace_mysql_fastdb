@@ -1,5 +1,0 @@
-<map id="ACE_TSS_Cleanup" name="ACE_TSS_Cleanup">
-<area shape="rect" id="Node000001" title="Singleton that helps to manage the lifetime of TSS objects and keys." alt="" coords="5,104,143,131"/>
-<area shape="rect" id="Node000002" href="$a06751.html" title="Thread Specific Key management." alt="" coords="18,5,130,32"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="76,46,77,104,71,103,72,49"/>
-</map>

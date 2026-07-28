@@ -1,7 +1,0 @@
-<map id="ACE::Monitor_Control::Monitor_Base" name="ACE::Monitor_Control::Monitor_Base">
-<area shape="rect" id="Node000001" title="Base class from which the template monitor point class is derived." alt="" coords="21,96,171,139"/>
-<area shape="rect" id="Node000003" href="$a06531.html" title="Base class from which ACE monitors of size are derived." alt="" coords="21,187,171,229"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="98,152,99,187,93,185,94,156"/>
-<area shape="rect" id="Node000002" href="$a07059.html" title=" " alt="" coords="5,5,187,48"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="97,61,99,96,93,95,95,66"/>
-</map>

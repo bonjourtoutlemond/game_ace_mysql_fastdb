@@ -1,5 +1,0 @@
-<map id="ACE::Monitor_Control::Monitor_Point_Auto_Updater" name="ACE::Monitor_Control::Monitor_Point_Auto_Updater">
-<area shape="rect" id="Node000001" title="Automates periodic updating of monitor point classes." alt="" coords="5,80,155,139"/>
-<area shape="rect" id="Node000002" href="$a05527.html" title="Provides an abstract interface for handling various types of I/O, timer, and signal events." alt="" coords="9,5,151,32"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="82,46,83,80,77,79,78,50"/>
-</map>

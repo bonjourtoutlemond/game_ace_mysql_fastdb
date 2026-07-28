@@ -1,5 +1,0 @@
-<map id="ACE_Sig_Handler" name="ACE_Sig_Handler">
-<area shape="rect" id="Node000001" title="This is the main dispatcher of signals for ACE. It improves the existing UNIX signal handling mechani..." alt="" coords="9,5,136,32"/>
-<area shape="rect" id="Node000002" href="$a07323.html" title="This is an alternative signal handling dispatcher for ACE. It allows a list of signal handlers to be ..." alt="" coords="5,80,140,107"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="74,46,75,80,70,79,71,50"/>
-</map>

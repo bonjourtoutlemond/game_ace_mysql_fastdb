@@ -1,5 +1,0 @@
-<map id="ACE_Thread_Strategy&lt; SVC_HANDLER &gt;" name="ACE_Thread_Strategy&lt; SVC_HANDLER &gt;">
-<area shape="rect" id="Node000001" title="Defines the interface for specifying a concurrency strategy for a SVC_HANDLER based on multithreading..." alt="" coords="22,96,175,139"/>
-<area shape="rect" id="Node000002" href="$a07503.html" title="Defines the interface for specifying a concurrency strategy for a SVC_HANDLER." alt="" coords="5,5,192,48"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="100,62,101,97,96,95,97,66"/>
-</map>

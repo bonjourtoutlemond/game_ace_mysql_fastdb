@@ -1,5 +1,0 @@
-<map id="ACE_Asynch_Read_Dgram::Result" name="ACE_Asynch_Read_Dgram::Result">
-<area shape="rect" id="Node000001" title="This is the class which will be passed back to the {handler} when the asynchronous read completes...." alt="" coords="5,80,190,123"/>
-<area shape="rect" id="Node000002" href="$a04579.html" title="An interface base class which allows users access to common information related to an asynchronous op..." alt="" coords="25,5,170,32"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="99,46,100,81,95,79,96,50"/>
-</map>

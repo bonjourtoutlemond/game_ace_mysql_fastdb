@@ -1,9 +1,0 @@
-<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
-<area shape="rect" id="Node000000" href="$a07059.html" title=" " alt="" coords="5,39,187,81"/>
-<area shape="rect" id="Node000001" href="$a06511.html" title=" " alt="" coords="235,5,384,48"/>
-<area shape="poly" id="edge423_Node000000_Node000001" title=" " alt="" coords="202,41,237,38,232,39,203,46"/>
-<area shape="rect" id="Node000002" href="$a06507.html" title="Base class from which the template monitor point class is derived." alt="" coords="235,72,384,115"/>
-<area shape="poly" id="edge424_Node000000_Node000002" title=" " alt="" coords="202,74,237,82,232,82,202,79"/>
-<area shape="rect" id="Node000003" href="$a06531.html" title="Base class from which ACE monitors of size are derived." alt="" coords="432,72,581,115"/>
-<area shape="poly" id="edge425_Node000002_Node000003" title=" " alt="" coords="399,91,434,93,429,93,399,96"/>
-</map>

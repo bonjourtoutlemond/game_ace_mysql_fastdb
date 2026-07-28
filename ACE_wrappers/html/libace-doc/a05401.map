@@ -1,9 +1,0 @@
-<map id="ACE_Countdown_Time_T&lt; TIME_POLICY &gt;" name="ACE_Countdown_Time_T&lt; TIME_POLICY &gt;">
-<area shape="rect" id="Node000001" title=" " alt="" coords="34,261,192,304"/>
-<area shape="rect" id="Node000002" href="$a07707.html" title=" " alt="" coords="179,143,364,169"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="246,179,141,263,138,259,241,179"/>
-<area shape="rect" id="Node000003" href="$a07723.html" title="Operations on &quot;timeval&quot; structures, which express time in seconds (secs) and microseconds (usecs)." alt="" coords="5,15,130,41"/>
-<area shape="poly" id="edge4_Node000001_Node000003" title=" " alt="" coords="61,54,55,118,55,154,61,189,78,227,99,261,94,261,73,230,56,190,50,154,50,118,60,59"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="101,47,253,141,249,144,100,52"/>
-<area shape="poly" id="edge3_Node000003_Node000003" title=" " alt="" coords="145,17,156,28,148,38,132,41,129,37,146,33,151,28,145,23"/>
-</map>

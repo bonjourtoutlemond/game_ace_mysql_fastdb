@@ -1,5 +1,0 @@
-<map id="ACE_Local_WLock" name="ACE_Local_WLock">
-<area shape="rect" id="Node000001" title="Class that acquires, renews, and releases a writer lock that is local to the process." alt="" coords="5,80,141,107"/>
-<area shape="rect" id="Node000002" href="$a06055.html" title="Abstract representation of ACE tokens." alt="" coords="7,5,139,32"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="75,46,76,80,70,79,71,50"/>
-</map>

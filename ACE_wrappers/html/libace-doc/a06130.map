@@ -1,5 +1,0 @@
-<map id="ACE_Log_Msg_UNIX_Syslog" name="ACE_Log_Msg_UNIX_Syslog">
-<area shape="rect" id="Node000001" title="Implements an ACE_Log_Msg_Backend that logs messages to a UNIX system&#39;s syslog facility." alt="" coords="5,80,202,107"/>
-<area shape="rect" id="Node000002" href="$a06115.html" title="Defines the interface for ACE_Log_Msg back end processing." alt="" coords="20,5,187,32"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="105,46,106,81,101,79,102,50"/>
-</map>

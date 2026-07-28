@@ -1,5 +1,0 @@
-<map id="ACE_Member_Function_Command&lt; RECEIVER &gt;" name="ACE_Member_Function_Command&lt; RECEIVER &gt;">
-<area shape="rect" id="Node000001" title="Defines a class template that allows us to invoke a member function using the GoF command style callb..." alt="" coords="5,80,188,123"/>
-<area shape="rect" id="Node000002" href="$a05623.html" title="Defines an abstract class that allows us to invoke commands without knowing anything about the implem..." alt="" coords="20,5,173,32"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="98,46,99,81,94,79,95,50"/>
-</map>

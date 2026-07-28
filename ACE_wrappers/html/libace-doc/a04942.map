@@ -1,9 +1,0 @@
-<map id="ACE_Cached_Connect_Strategy_Ex&lt; SVC_HANDLER, ACE_PEER_CONNECTOR_1, CACHING_STRATEGY, ATTRIBUTES, MUTEX &gt;" name="ACE_Cached_Connect_Strategy_Ex&lt; SVC_HANDLER, ACE_PEER_CONNECTOR_1, CACHING_STRATEGY, ATTRIBUTES, MUTEX &gt;">
-<area shape="rect" id="Node000001" title="A connection strategy which caches connections to peers (represented by SVC_HANDLER instances),..." alt="" coords="522,27,797,101"/>
-<area shape="rect" id="Node000002" href="$a07551.html" title=" " alt="" coords="266,27,474,101"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="489,61,524,64,519,64,490,67"/>
-<area shape="rect" id="Node000003" href="$a05283.html" title="Defines the interface for a connection recycler." alt="" coords="18,5,205,48"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="220,40,268,48,263,49,220,45"/>
-<area shape="rect" id="Node000004" href="$a07523.html" title=" " alt="" coords="5,72,218,131"/>
-<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="233,81,268,79,263,80,234,86"/>
-</map>

@@ -1,7 +1,0 @@
-<map id="ACE_WIN32_Proactor" name="ACE_WIN32_Proactor">
-<area shape="rect" id="Node000001" title="A manager for asynchronous event demultiplexing on Win32." alt="" coords="5,155,159,181"/>
-<area shape="rect" id="Node000002" href="$a06951.html" title="A manager for asynchronous event demultiplexing. This class is the base class for all the concrete im..." alt="" coords="13,80,151,107"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="84,121,85,155,79,153,80,124"/>
-<area shape="rect" id="Node000003" href="$a05527.html" title="Provides an abstract interface for handling various types of I/O, timer, and signal events." alt="" coords="11,5,153,32"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="83,45,85,80,79,79,81,50"/>
-</map>

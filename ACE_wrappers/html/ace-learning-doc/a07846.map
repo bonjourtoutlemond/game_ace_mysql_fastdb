@@ -1,5 +1,0 @@
-<map id="ACE_Token_Manager" name="ACE_Token_Manager">
-<area shape="rect" id="Node000001" title="Manages all tokens in a process space." alt="" coords="5,80,154,107"/>
-<area shape="rect" id="Node000002" href="$a05159.html" title="Base class for objects that are cleaned by ACE_Object_Manager." alt="" coords="27,5,132,32"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="81,46,82,80,77,79,78,50"/>
-</map>

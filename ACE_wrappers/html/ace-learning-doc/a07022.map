@@ -1,5 +1,0 @@
-<map id="ACE_Reactor" name="ACE_Reactor">
-<area shape="rect" id="Node000001" title="This class forwards all methods to its delegation/implementation class, e.g., ACE_Select_Reactor or A..." alt="" coords="54,80,157,107"/>
-<area shape="rect" id="Node000002" href="$a07039.html" title="Interface for timer related methods on the Reactor." alt="" coords="5,5,206,32"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="107,46,108,81,103,79,104,50"/>
-</map>

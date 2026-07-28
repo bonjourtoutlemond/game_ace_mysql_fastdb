@@ -1,5 +1,0 @@
-<map id="ACE_Asynch_Acceptor&lt; HANDLER &gt;" name="ACE_Asynch_Acceptor&lt; HANDLER &gt;">
-<area shape="rect" id="Node000001" title="This class is an example of the Acceptor Pattern. This class will accept new connections and create n..." alt="" coords="5,80,165,123"/>
-<area shape="rect" id="Node000002" href="$a04663.html" title="This base class defines the interface for receiving the results of asynchronous operations." alt="" coords="34,5,136,32"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="87,46,88,81,82,79,83,50"/>
-</map>

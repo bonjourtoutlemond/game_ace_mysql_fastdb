@@ -1,9 +1,0 @@
-<map id="ACE_MEM_Stream" name="ACE_MEM_Stream">
-<area shape="rect" id="Node000001" title="Defines the methods in the ACE_MEM_Stream abstraction." alt="" coords="5,229,142,256"/>
-<area shape="rect" id="Node000002" href="$a06403.html" title="Defines the methods for the ACE shared memory wrapper I/O routines (e.g., send/recv)...." alt="" coords="19,155,128,181"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="75,195,76,230,71,228,72,199"/>
-<area shape="rect" id="Node000003" href="$a07367.html" title="An abstract class that forms the basis for more specific classes, such as ACE_SOCK_Acceptor and ACE_S..." alt="" coords="26,80,121,107"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="75,120,76,155,71,154,72,125"/>
-<area shape="rect" id="Node000004" href="$a05995.html" title="Defines the member functions for the base class of the ACE_IPC_SAP abstraction." alt="" coords="17,5,130,32"/>
-<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="74,45,76,80,71,79,73,50"/>
-</map>

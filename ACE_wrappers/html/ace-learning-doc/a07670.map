@@ -1,7 +1,0 @@
-<map id="ACE_Thread_Descriptor" name="ACE_Thread_Descriptor">
-<area shape="rect" id="Node000001" title="Information for controlling threads that run under the control of the Thread_Manager." alt="" coords="24,155,187,181"/>
-<area shape="rect" id="Node000002" href="$a07667.html" title="Basic information for thread descriptors. These information gets extracted out because we need it aft..." alt="" coords="5,80,206,107"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="107,121,108,155,103,153,104,124"/>
-<area shape="rect" id="Node000003" href="$a04891.html" title="Parent class of all ACE_Thread_Descriptor classes." alt="" coords="11,5,200,32"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="107,45,108,80,103,79,104,50"/>
-</map>

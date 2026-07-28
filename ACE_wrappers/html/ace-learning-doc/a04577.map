@@ -1,5 +1,0 @@
-<map id="ACE_Asynch_Result" name="ACE_Asynch_Result">
-<area shape="rect" id="Node000001" title="An interface base class which allows users access to common information related to an asynchronous op..." alt="" coords="21,104,167,131"/>
-<area shape="rect" id="Node000002" href="$a04675.html" title="Abstract base class for the all the classes that provide concrete implementations for ACE_Asynch_Resu..." alt="" coords="5,5,183,32"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="96,46,97,104,91,103,92,49"/>
-</map>

@@ -1,7 +1,0 @@
-<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
-<area shape="rect" id="Node000000" href="$a05915.html" title="Base iterator for the ACE_Hash_Multi_Map_Manager." alt="" coords="5,55,231,129"/>
-<area shape="rect" id="Node000001" href="$a05923.html" title="Forward iterator for the ACE_Hash_Multi_Map_Manager." alt="" coords="294,5,489,80"/>
-<area shape="poly" id="edge297_Node000000_Node000001" title=" " alt="" coords="245,66,296,59,291,61,246,72"/>
-<area shape="rect" id="Node000002" href="$a05931.html" title="Reverse iterator for the ACE_Hash_Multi_Map_Manager." alt="" coords="279,104,504,179"/>
-<area shape="poly" id="edge298_Node000000_Node000002" title=" " alt="" coords="246,112,281,121,276,121,246,118"/>
-</map>

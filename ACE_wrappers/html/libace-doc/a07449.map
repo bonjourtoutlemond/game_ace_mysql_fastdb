@@ -1,6 +1,0 @@
-<map id="ACE_SString" name="ACE_SString">
-<area shape="rect" id="Node000001" title="A very Simple String ACE_SString class. This is not a general&#45;purpose string class,..." alt="" coords="9,104,109,131"/>
-<area shape="rect" id="Node000002" href="$a06191.html" title="Interface for a dynamic memory allocator that uses inheritance and dynamic binding to provide extensi..." alt="" coords="5,5,113,32"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="61,46,62,104,56,103,57,49"/>
-<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="128,9,139,19,131,27,114,30,112,25,129,23,134,19,128,14"/>
-</map>

@@ -1,7 +1,0 @@
-<map id="ACE_Vector&lt; T, DEFAULT_SIZE &gt;" name="ACE_Vector&lt; T, DEFAULT_SIZE &gt;">
-<area shape="rect" id="Node000001" title="Defines an STL&#45;like vector container." alt="" coords="5,155,184,197"/>
-<area shape="rect" id="Node000002" href="$a05395.html" title="A dynamic array class." alt="" coords="35,80,154,107"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="96,120,97,155,92,154,93,124"/>
-<area shape="rect" id="Node000003" href="$a04563.html" title="Implement a simple dynamic array." alt="" coords="17,5,172,32"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="96,45,97,80,92,79,93,50"/>
-</map>

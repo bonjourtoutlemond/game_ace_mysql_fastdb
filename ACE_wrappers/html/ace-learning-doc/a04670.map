@@ -1,5 +1,0 @@
-<map id="ACE_Service_Handler" name="ACE_Service_Handler">
-<area shape="rect" id="Node000001" title="This base class defines the interface for the ACE_Asynch_Acceptor to call into when new connection ar..." alt="" coords="5,80,158,107"/>
-<area shape="rect" id="Node000002" href="$a04663.html" title="This base class defines the interface for receiving the results of asynchronous operations." alt="" coords="31,5,132,32"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="83,46,84,81,79,79,80,50"/>
-</map>

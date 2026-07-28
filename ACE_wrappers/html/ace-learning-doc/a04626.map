@@ -1,5 +1,0 @@
-<map id="ACE_Asynch_Connect" name="ACE_Asynch_Connect">
-<area shape="rect" id="Node000001" title="This class is a factory for starting off asynchronous connects This class forwards all methods to its..." alt="" coords="9,80,165,107"/>
-<area shape="rect" id="Node000002" href="$a04583.html" title="This is an interface base class for all asynch operations. The resposiblility of this class is to for..." alt="" coords="5,5,169,32"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="89,46,89,81,85,79,85,50"/>
-</map>

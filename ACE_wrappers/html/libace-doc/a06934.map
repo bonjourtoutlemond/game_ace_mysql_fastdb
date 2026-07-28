@@ -1,9 +1,0 @@
-<map id="ACE_Priority_Reactor" name="ACE_Priority_Reactor">
-<area shape="rect" id="Node000001" title="Implements priority based dispatching." alt="" coords="19,229,170,256"/>
-<area shape="rect" id="Node000002" href="$a07199.html" title=" " alt="" coords="21,155,168,181"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="96,195,97,230,92,228,93,199"/>
-<area shape="rect" id="Node000003" href="$a07195.html" title="This class simply defines how Select_Reactor&#39;s basic interface functions should look like and provide..." alt="" coords="5,80,184,107"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="96,120,97,155,92,154,93,125"/>
-<area shape="rect" id="Node000004" href="$a07031.html" title="An abstract class for implementing the Reactor Pattern." alt="" coords="27,5,162,32"/>
-<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="95,45,97,80,92,79,94,50"/>
-</map>

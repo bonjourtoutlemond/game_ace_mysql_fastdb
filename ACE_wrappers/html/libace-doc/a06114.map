@@ -1,9 +1,0 @@
-<map id="ACE_Log_Msg_Backend" name="ACE_Log_Msg_Backend">
-<area shape="rect" id="Node000001" title="Defines the interface for ACE_Log_Msg back end processing." alt="" coords="187,5,355,32"/>
-<area shape="rect" id="Node000002" href="$a06123.html" title="Defines the interfaces for ACE_Log_Msg backend." alt="" coords="5,80,145,107"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="224,40,110,82,109,77,221,36"/>
-<area shape="rect" id="Node000003" href="$a06127.html" title="Implements an ACE_Log_Msg_Backend that logs to the WinNT system event log." alt="" coords="169,80,373,107"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="273,46,273,81,269,78,269,50"/>
-<area shape="rect" id="Node000004" href="$a06131.html" title="Implements an ACE_Log_Msg_Backend that logs messages to a UNIX system&#39;s syslog facility." alt="" coords="397,80,593,107"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="325,34,458,79,453,80,324,40"/>
-</map>

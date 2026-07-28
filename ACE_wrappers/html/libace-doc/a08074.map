@@ -1,7 +1,0 @@
-<map id="ACE_UPIPE_Stream" name="ACE_UPIPE_Stream">
-<area shape="rect" id="Node000001" title="Defines the method that transfer data on a UPIPE." alt="" coords="5,155,152,181"/>
-<area shape="rect" id="Node000002" href="$a07423.html" title="Defines the member functions for the base class of the ACE_SPIPE abstraction." alt="" coords="30,80,127,107"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="80,121,81,155,76,153,77,124"/>
-<area shape="rect" id="Node000003" href="$a05995.html" title="Defines the member functions for the base class of the ACE_IPC_SAP abstraction." alt="" coords="22,5,135,32"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="80,45,81,80,76,79,77,50"/>
-</map>

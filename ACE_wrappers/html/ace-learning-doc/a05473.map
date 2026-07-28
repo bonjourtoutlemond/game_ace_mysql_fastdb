@@ -1,5 +1,0 @@
-<map id="ACE_Dumpable_Ptr" name="ACE_Dumpable_Ptr">
-<area shape="rect" id="Node000001" title="A smart pointer stored in the in&#45;memory object database ACE_ODB. The pointee (if any) is deleted when..." alt="" coords="5,104,145,131"/>
-<area shape="rect" id="Node000002" href="$a05471.html" title="Base class that defines a uniform interface for all object dumping." alt="" coords="17,5,133,32"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="77,46,78,104,72,103,73,49"/>
-</map>

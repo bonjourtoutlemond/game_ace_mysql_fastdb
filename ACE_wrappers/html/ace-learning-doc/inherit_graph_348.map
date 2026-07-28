@@ -1,7 +1,0 @@
-<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
-<area shape="rect" id="Node000000" href="$a04891.html" title="Parent class of all ACE_Thread_Descriptor classes." alt="" coords="5,5,195,32"/>
-<area shape="rect" id="Node000001" href="$a07667.html" title="Basic information for thread descriptors. These information gets extracted out because we need it aft..." alt="" coords="243,5,443,32"/>
-<area shape="poly" id="edge406_Node000000_Node000001" title=" " alt="" coords="210,16,245,19,239,19,211,21"/>
-<area shape="rect" id="Node000002" href="$a07671.html" title="Information for controlling threads that run under the control of the Thread_Manager." alt="" coords="491,5,654,32"/>
-<area shape="poly" id="edge407_Node000001_Node000002" title=" " alt="" coords="458,16,493,19,488,19,458,21"/>
-</map>

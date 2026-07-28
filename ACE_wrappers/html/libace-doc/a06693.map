@@ -1,9 +1,0 @@
-<map id="ACE_Obstack_T&lt; ACE_CHAR_T &gt;" name="ACE_Obstack_T&lt; ACE_CHAR_T &gt;">
-<area shape="rect" id="Node000001" title="Define a simple &quot;mark and release&quot; memory allocation utility." alt="" coords="89,125,248,168"/>
-<area shape="rect" id="Node000002" href="$a06191.html" title="Interface for a dynamic memory allocator that uses inheritance and dynamic binding to provide extensi..." alt="" coords="5,5,113,32"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="74,43,93,72,115,100,142,125,137,125,111,103,89,75,73,48"/>
-<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="127,7,136,12,139,19,131,29,114,32,112,27,129,24,134,18,132,15,128,13"/>
-<area shape="rect" id="Node000003" href="$a06667.html" title="Defines the state that represents a &quot;chunk&quot; of memory. Evenything in this class is public because it ..." alt="" coords="225,5,333,32"/>
-<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="269,44,254,75,233,103,204,127,202,123,229,100,249,72,265,48"/>
-<area shape="poly" id="edge4_Node000003_Node000003" title=" " alt="" coords="349,8,360,19,352,29,335,32,333,27,349,24,355,19,348,13"/>
-</map>

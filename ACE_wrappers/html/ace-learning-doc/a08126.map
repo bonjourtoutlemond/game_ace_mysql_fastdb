@@ -1,9 +1,0 @@
-<map id="ACE_WFMO_Reactor_Handler_Repository::Common_Info" name="ACE_WFMO_Reactor_Handler_Repository::Common_Info">
-<area shape="rect" id="Node000001" title="This struct contains the necessary information for every Event_Handler entry. The reason the event is..." alt="" coords="5,72,209,115"/>
-<area shape="rect" id="Node000002" href="$a08131.html" title="This structure inherits from the common structure to add information for current entries." alt="" coords="260,5,463,48"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="205,65,280,47,275,50,207,70"/>
-<area shape="rect" id="Node000003" href="$a08139.html" title="This structure inherits from the common structure to add information for suspended entries." alt="" coords="260,72,463,115"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="224,91,262,93,256,94,225,96"/>
-<area shape="rect" id="Node000004" href="$a08135.html" title="This structure inherits from the common structure to add information for &lt;to_be_added&gt; entries." alt="" coords="257,139,466,181"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="206,117,280,138,275,138,206,122"/>
-</map>

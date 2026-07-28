@@ -1,6 +1,0 @@
-<map id="ACE_Hash_Multi_Map_Manager&lt; EXT_ID, INT_ID, HASH_KEY, COMPARE_KEYS, ACE_LOCK &gt;" name="ACE_Hash_Multi_Map_Manager&lt; EXT_ID, INT_ID, HASH_KEY, COMPARE_KEYS, ACE_LOCK &gt;">
-<area shape="rect" id="Node000001" title="Define a multi&#45;map abstraction that efficiently associates the keys with their different values." alt="" coords="5,125,201,200"/>
-<area shape="rect" id="Node000002" href="$a06191.html" title="Interface for a dynamic memory allocator that uses inheritance and dynamic binding to provide extensi..." alt="" coords="49,5,157,32"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="105,46,106,126,100,124,101,49"/>
-<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="171,7,180,12,183,19,175,29,158,32,156,27,173,24,178,18,176,15,172,13"/>
-</map>

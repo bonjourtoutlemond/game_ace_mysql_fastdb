@@ -1,5 +1,0 @@
-<map id="ACE_SV_Semaphore_Complex" name="ACE_SV_Semaphore_Complex">
-<area shape="rect" id="Node000001" title="This is a more complex semaphore wrapper that handles race conditions for initialization correctly...." alt="" coords="5,80,212,107"/>
-<area shape="rect" id="Node000002" href="$a07587.html" title="This is a simple semaphore package that assumes there are no race conditions for initialization (i...." alt="" coords="11,5,206,32"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="110,46,111,81,106,79,107,50"/>
-</map>

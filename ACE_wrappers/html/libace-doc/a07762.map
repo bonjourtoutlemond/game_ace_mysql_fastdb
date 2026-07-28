@@ -1,5 +1,0 @@
-<map id="ACE_Async_Timer_Queue_Adapter&lt; TQ, TYPE &gt;" name="ACE_Async_Timer_Queue_Adapter&lt; TQ, TYPE &gt;">
-<area shape="rect" id="Node000001" title="Adapts an ACE timer queue to be driven asynchronously using signals." alt="" coords="5,80,184,123"/>
-<area shape="rect" id="Node000002" href="$a05527.html" title="Provides an abstract interface for handling various types of I/O, timer, and signal events." alt="" coords="23,5,166,32"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="96,46,97,81,92,79,93,50"/>
-</map>

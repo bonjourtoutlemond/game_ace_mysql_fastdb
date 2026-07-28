@@ -1,5 +1,0 @@
-<map id="ACE_WFMO_Reactor_Handler_Repository::Suspended_Info" name="ACE_WFMO_Reactor_Handler_Repository::Suspended_Info">
-<area shape="rect" id="Node000001" title="This structure inherits from the common structure to add information for suspended entries." alt="" coords="5,96,209,139"/>
-<area shape="rect" id="Node000002" href="$a08127.html" title="This struct contains the necessary information for every Event_Handler entry. The reason the event is..." alt="" coords="5,5,209,48"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="109,62,109,97,105,95,105,66"/>
-</map>

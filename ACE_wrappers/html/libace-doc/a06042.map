@@ -1,5 +1,0 @@
-<map id="ACE_Mutex_Token" name="ACE_Mutex_Token">
-<area shape="rect" id="Node000001" title="Class that acquires, renews, and releases a process&#45;local synchronization token." alt="" coords="5,80,140,107"/>
-<area shape="rect" id="Node000002" href="$a06039.html" title="Abstract representation of ACE tokens." alt="" coords="23,5,122,32"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="74,46,75,80,70,79,71,50"/>
-</map>

@@ -1,5 +1,0 @@
-<map id="ACE_Asynch_Transmit_File::Header_And_Trailer" name="ACE_Asynch_Transmit_File::Header_And_Trailer">
-<area shape="rect" id="Node000001" title="The class defines a data structure that contains pointers to data to send before and after the file d..." alt="" coords="5,125,178,168"/>
-<area shape="rect" id="Node000002" href="$a08219.html" title="Stores messages for use throughout ACE (particularly in an ACE_Message_Queue)." alt="" coords="17,5,166,32"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="94,46,94,126,89,125,89,49"/>
-</map>

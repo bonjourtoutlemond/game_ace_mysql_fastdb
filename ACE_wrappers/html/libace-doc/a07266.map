@@ -1,9 +1,0 @@
-<map id="ACE_Service_Type_Impl" name="ACE_Service_Type_Impl">
-<area shape="rect" id="Node000001" title="The abstract base class of the hierarchy that defines the contents of the ACE_Service_Repository...." alt="" coords="170,5,337,32"/>
-<area shape="rect" id="Node000002" href="$a07275.html" title="Define the methods for handling the configuration of ACE_Modules." alt="" coords="5,80,139,107"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="210,40,105,82,103,77,206,36"/>
-<area shape="rect" id="Node000003" href="$a07271.html" title="Define the methods for handling the configuration of ACE_Service_Objects." alt="" coords="163,80,344,107"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="255,46,256,81,251,78,251,50"/>
-<area shape="rect" id="Node000004" href="$a07279.html" title="Define the methods for handling the configuration of ACE_Streams." alt="" coords="368,80,501,107"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="300,36,405,79,400,80,298,41"/>
-</map>

@@ -1,5 +1,0 @@
-<map id="ACE_Condition&lt; ACE_Thread_Mutex &gt;" name="ACE_Condition&lt; ACE_Thread_Mutex &gt;">
-<area shape="rect" id="Node000001" title="ACE_Condition template specialization written using ACE_Mutexes. This allows threads to block until s..." alt="" coords="5,104,156,147"/>
-<area shape="rect" id="Node000002" href="$a07679.html" title="ACE_Thread_Mutex wrapper (only valid for threads in the same process)." alt="" coords="11,5,150,32"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="83,46,83,104,78,103,78,49"/>
-</map>

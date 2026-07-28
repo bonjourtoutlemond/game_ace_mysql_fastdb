@@ -1,7 +1,0 @@
-<map id="ACE_Guard&lt; ACE_LOCK &gt;" name="ACE_Guard&lt; ACE_LOCK &gt;">
-<area shape="rect" id="Node000001" title="This data structure is meant to be used within a method or function... It performs automatic acquisit..." alt="" coords="93,5,278,32"/>
-<area shape="rect" id="Node000002" href="$a05835.html" title="This class is similar to class ACE_Guard, though it acquires/releases a read lock automatically (natu..." alt="" coords="5,80,174,123"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="162,41,116,82,113,77,157,43"/>
-<area shape="rect" id="Node000003" href="$a05831.html" title="This class is similar to class ACE_Guard, though it acquires/releases a write lock automatically (nat..." alt="" coords="198,80,365,123"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="213,39,260,80,254,79,211,45"/>
-</map>

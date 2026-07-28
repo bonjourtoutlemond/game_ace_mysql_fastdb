@@ -1,5 +1,0 @@
-<map id="ACE_Condition&lt; ACE_Null_Mutex &gt;" name="ACE_Condition&lt; ACE_Null_Mutex &gt;">
-<area shape="rect" id="Node000001" title="ACE_Condition template specialization written using ACE_Null_Mutexes. Implements a do nothing ACE_Con..." alt="" coords="5,104,156,147"/>
-<area shape="rect" id="Node000002" href="$a06639.html" title="Implement a do nothing ACE_Mutex, i.e., all the methods are no ops." alt="" coords="19,5,142,32"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="83,46,83,104,78,103,78,49"/>
-</map>

@@ -1,7 +1,0 @@
-<map id="ACE_Event_T&lt; TIME_POLICY &gt;" name="ACE_Event_T&lt; TIME_POLICY &gt;">
-<area shape="rect" id="Node000001" title="A wrapper around the Win32 event locking mechanism." alt="" coords="49,104,265,131"/>
-<area shape="rect" id="Node000002" href="$a05523.html" title="A base class for wrappers around the Win32 event locking mechanism." alt="" coords="5,5,133,32"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="92,41,148,103,143,104,89,46"/>
-<area shape="rect" id="Node000003" href="$a07699.html" title="Implement the system time policy for ACE." alt="" coords="156,5,336,32"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="227,43,170,106,167,102,222,44"/>
-</map>

@@ -1,9 +1,0 @@
-<map id="ACE_Asynch_Write_File_Impl" name="ACE_Asynch_Write_File_Impl">
-<area shape="rect" id="Node000001" title="Abstract base class for all the concrete implementation classes that provide different implementation..." alt="" coords="16,155,213,181"/>
-<area shape="rect" id="Node000004" href="$a06867.html" title=" " alt="" coords="8,229,221,256"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="116,195,117,230,112,228,113,199"/>
-<area shape="rect" id="Node000002" href="$a04691.html" title="Abstract base class for all the concrete implementation classes that provide different implementation..." alt="" coords="5,80,224,107"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="116,120,117,155,112,154,113,125"/>
-<area shape="rect" id="Node000003" href="$a04679.html" title="Abstract base class for all the concrete implementation classes that provide different implementation..." alt="" coords="17,5,212,32"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="115,45,117,80,112,79,114,50"/>
-</map>

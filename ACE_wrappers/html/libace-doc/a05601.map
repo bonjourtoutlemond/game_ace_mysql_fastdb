@@ -1,5 +1,0 @@
-<map id="ACE_Filecache_Object" name="ACE_Filecache_Object">
-<area shape="rect" id="Node000001" title="Abstraction over a real file. This is what the Virtual Filesystem contains. This class is not intende..." alt="" coords="5,104,163,131"/>
-<area shape="rect" id="Node000002" href="$a06407.html" title="C++ interface OS memory mapping system call." alt="" coords="25,5,143,32"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="86,46,87,104,81,103,82,49"/>
-</map>

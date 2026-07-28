@@ -1,5 +1,0 @@
-<map id="ACE_Asynch_Read_Dgram" name="ACE_Asynch_Read_Dgram">
-<area shape="rect" id="Node000001" title="This class is a factory for starting off asynchronous reads on a UDP socket. This class forwards all ..." alt="" coords="5,80,190,107"/>
-<area shape="rect" id="Node000002" href="$a04583.html" title="This is an interface base class for all asynch operations. The resposiblility of this class is to for..." alt="" coords="16,5,179,32"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="99,46,100,81,95,79,96,50"/>
-</map>

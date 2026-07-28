@@ -1,5 +1,0 @@
-<map id="ACE_Noop_Token" name="ACE_Noop_Token">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,80,135,107"/>
-<area shape="rect" id="Node000002" href="$a06639.html" title="Implement a do nothing ACE_Mutex, i.e., all the methods are no ops." alt="" coords="9,5,131,32"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="72,46,73,80,67,79,68,50"/>
-</map>

@@ -1,5 +1,0 @@
-<map id="ACE_Allocator_Adapter&lt; MALLOC &gt;" name="ACE_Allocator_Adapter&lt; MALLOC &gt;">
-<area shape="rect" id="Node000001" title="This class is an adapter that allows the ACE_Allocator to use the ACE_Malloc class below." alt="" coords="5,80,165,123"/>
-<area shape="rect" id="Node000002" href="$a06191.html" title="Interface for a dynamic memory allocator that uses inheritance and dynamic binding to provide extensi..." alt="" coords="31,5,139,32"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="87,46,88,81,82,79,83,50"/>
-</map>

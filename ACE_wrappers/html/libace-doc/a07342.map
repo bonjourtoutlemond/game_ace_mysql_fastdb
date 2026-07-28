@@ -1,9 +1,0 @@
-<map id="ACE_Singleton&lt; TYPE, ACE_LOCK &gt;" name="ACE_Singleton&lt; TYPE, ACE_LOCK &gt;">
-<area shape="rect" id="Node000001" title="A Singleton Adapter uses the Adapter pattern to turn ordinary classes into Singletons optimized with ..." alt="" coords="158,51,318,93"/>
-<area shape="rect" id="Node000003" href="$a07347.html" title=" " alt="" coords="366,5,626,64"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="333,56,368,53,363,54,334,61"/>
-<area shape="rect" id="Node000004" href="$a07347.html" title="Same as ACE_Singleton, except does not register with ACE_Object_Manager for destruction." alt="" coords="402,88,590,131"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="334,83,405,96,399,96,334,88"/>
-<area shape="rect" id="Node000002" href="$a05159.html" title="Base class for objects that are cleaned by ACE_Object_Manager." alt="" coords="5,59,110,85"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="125,69,160,71,155,73,126,75"/>
-</map>

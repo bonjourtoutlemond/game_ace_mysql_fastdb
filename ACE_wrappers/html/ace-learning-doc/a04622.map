@@ -1,5 +1,0 @@
-<map id="ACE_Asynch_Accept::Result" name="ACE_Asynch_Accept::Result">
-<area shape="rect" id="Node000001" title="This is that class which will be passed back to the {handler} when the asynchronous accept completes." alt="" coords="5,80,162,123"/>
-<area shape="rect" id="Node000002" href="$a04579.html" title="An interface base class which allows users access to common information related to an asynchronous op..." alt="" coords="11,5,156,32"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="85,46,86,81,81,79,82,50"/>
-</map>

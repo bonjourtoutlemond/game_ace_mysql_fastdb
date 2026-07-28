@@ -1,5 +1,0 @@
-<map id="ACE_Asynch_Connector&lt; HANDLER &gt;" name="ACE_Asynch_Connector&lt; HANDLER &gt;">
-<area shape="rect" id="Node000001" title="This class is an example of the Connector pattern. This class will establish new connections and crea..." alt="" coords="5,80,173,123"/>
-<area shape="rect" id="Node000002" href="$a04663.html" title="This base class defines the interface for receiving the results of asynchronous operations." alt="" coords="38,5,140,32"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="91,46,92,81,86,79,87,50"/>
-</map>

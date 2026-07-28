@@ -1,9 +1,0 @@
-<map id="ACE_SOCK_Dgram_Mcast" name="ACE_SOCK_Dgram_Mcast">
-<area shape="rect" id="Node000001" title="Defines the ACE socket wrapper for UDP/IP multicast." alt="" coords="5,229,189,256"/>
-<area shape="rect" id="Node000002" href="$a07383.html" title="Defines the member functions for the ACE_SOCK datagram abstraction." alt="" coords="27,155,167,181"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="99,195,99,230,95,228,95,199"/>
-<area shape="rect" id="Node000003" href="$a07367.html" title="An abstract class that forms the basis for more specific classes, such as ACE_SOCK_Acceptor and ACE_S..." alt="" coords="50,80,144,107"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="98,120,100,155,94,154,96,125"/>
-<area shape="rect" id="Node000004" href="$a05995.html" title="Defines the member functions for the base class of the ACE_IPC_SAP abstraction." alt="" coords="40,5,154,32"/>
-<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="98,45,100,80,94,79,96,50"/>
-</map>

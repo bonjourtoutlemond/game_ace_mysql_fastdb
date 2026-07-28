@@ -1,7 +1,0 @@
-<map id="ACE_MEM_SAP_Node" name="ACE_MEM_SAP_Node">
-<area shape="rect" id="Node000001" title=" " alt="" coords="16,212,176,239"/>
-<area shape="rect" id="Node000002" href="$a04911.html" title=" " alt="" coords="9,97,183,140"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="98,154,99,212,93,211,94,157"/>
-<area shape="rect" id="Node000003" href="$a04907.html" title="A proxy that keeps track of the relative offset of a &quot;pointer&quot; from its base address...." alt="" coords="5,5,187,48"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="97,61,99,98,93,97,95,66"/>
-</map>

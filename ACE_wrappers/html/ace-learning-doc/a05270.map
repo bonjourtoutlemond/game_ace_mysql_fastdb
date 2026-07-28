@@ -1,7 +1,0 @@
-<map id="ACE_Config_ImpExp_Base" name="ACE_Config_ImpExp_Base">
-<area shape="rect" id="Node000001" title="Base class for file import/export configuration." alt="" coords="56,5,240,32"/>
-<area shape="rect" id="Node000002" href="$a05279.html" title="Imports the configuration database from filename as strings. Allows non&#45;typed values...." alt="" coords="5,80,128,107"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="125,42,82,82,79,77,120,43"/>
-<area shape="rect" id="Node000003" href="$a05275.html" title="Configuration object that imports/exports data to a file formatted using the Win32 Registry file expo..." alt="" coords="152,80,309,107"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="175,40,219,80,214,80,173,45"/>
-</map>

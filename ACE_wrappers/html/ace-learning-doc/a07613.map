@@ -1,8 +1,0 @@
-<map id="ACE_System_Time" name="ACE_System_Time">
-<area shape="rect" id="Node000001" title="Defines the timer services of the OS interface to access the system time either on the local host or ..." alt="" coords="16,196,154,223"/>
-<area shape="rect" id="Node000002" href="$a06215.html" title="This class is an adapter that allows the ACE_Allocator to use the ACE_Malloc class below." alt="" coords="5,81,165,124"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="87,138,88,196,82,195,83,141"/>
-<area shape="rect" id="Node000003" href="$a06191.html" title="Interface for a dynamic memory allocator that uses inheritance and dynamic binding to provide extensi..." alt="" coords="31,5,139,32"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="86,45,88,82,82,81,84,50"/>
-<area shape="poly" id="edge3_Node000003_Node000003" title=" " alt="" coords="154,11,165,19,157,26,140,28,138,23,155,21,160,19,155,16"/>
-</map>

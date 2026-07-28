@@ -1,9 +1,0 @@
-<map id="ACE_Ping_Socket" name="ACE_Ping_Socket">
-<area shape="rect" id="Node000001" title="This class is useful to perform ICMP echo checks (pinging) on the party of your interest...." alt="" coords="9,229,140,256"/>
-<area shape="rect" id="Node000002" href="$a05951.html" title="An abstract class that forms the basis for usage of the ICMP protocol (that is, support for things su..." alt="" coords="5,155,144,181"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="76,195,77,230,72,228,73,199"/>
-<area shape="rect" id="Node000003" href="$a07367.html" title="An abstract class that forms the basis for more specific classes, such as ACE_SOCK_Acceptor and ACE_S..." alt="" coords="27,80,122,107"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="76,120,77,155,72,154,73,125"/>
-<area shape="rect" id="Node000004" href="$a05995.html" title="Defines the member functions for the base class of the ACE_IPC_SAP abstraction." alt="" coords="18,5,131,32"/>
-<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="75,45,77,80,72,79,74,50"/>
-</map>
