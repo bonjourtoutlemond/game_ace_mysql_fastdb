@@ -1,2 +1,0 @@
-﻿Set-Location 'E:\ace\mmorpg_demo2'
-& 'E:\ace\mmorpg_demo2\scripts\run_with_tee.ps1' -Name 'mysql' -Exe 'C:\Program Files\MySQL\MySQL Server 8.4\bin\mysqld.exe' -LogFile 'E:\ace\mmorpg_demo2\data\logs\mysql.log' -ProcArgs @('--no-defaults', '--basedir=C:\Program Files\MySQL\MySQL Server 8.4', '--datadir=E:\ace\mmorpg_demo2\data\mysql', '--port=3308', '--bind-address=127.0.0.1', '--mysqlx=0', '--skip-log-bin', '--console')
