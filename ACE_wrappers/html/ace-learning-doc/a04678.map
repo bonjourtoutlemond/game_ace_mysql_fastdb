@@ -1,0 +1,50 @@
+<map id="ACE_Asynch_Operation_Impl" name="ACE_Asynch_Operation_Impl">
+<area shape="rect" id="Node000001" title="Abstract base class for all the concrete implementation classes that provide different implementation..." alt="" coords="5,207,201,233"/>
+<area shape="rect" id="Node000002" href="$a04715.html" title="Abstract base class for all the concrete implementation classes that provide different implementation..." alt="" coords="268,17,448,44"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="121,192,173,129,208,95,247,66,273,52,302,43,298,46,275,57,250,70,212,99,177,133,125,195"/>
+<area shape="rect" id="Node000004" href="$a04723.html" title="Abstract base class for all the concrete implementation classes that provide different implementation..." alt="" coords="264,80,452,107"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="129,195,182,154,248,116,283,106,279,109,250,121,185,159,133,198"/>
+<area shape="rect" id="Node000006" href="$a04739.html" title="Abstract base class for all the concrete implementation classes that provide different implementation..." alt="" coords="250,232,466,259"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="215,229,252,233,247,236,217,234"/>
+<area shape="rect" id="Node000008" href="$a04683.html" title="Abstract base class for all the concrete implementation classes that provide different implementation..." alt="" coords="249,131,468,157"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="153,199,248,167,295,156,290,159,249,172,156,203"/>
+<area shape="rect" id="Node000012" href="$a04731.html" title="Abstract base class for all the concrete implementation classes that provide different implementation..." alt="" coords="279,283,438,325"/>
+<area shape="poly" id="edge12_Node000001_Node000012" title=" " alt="" coords="157,236,250,268,287,281,282,283,248,273,157,242"/>
+<area shape="rect" id="Node000014" href="$a04747.html" title="Abstract base class for all the concrete implementation classes that provide different implementation..." alt="" coords="251,349,466,376"/>
+<area shape="poly" id="edge14_Node000001_Node000014" title=" " alt="" coords="128,242,182,290,215,314,250,335,281,348,276,349,248,340,212,319,179,294,128,247"/>
+<area shape="rect" id="Node000016" href="$a04691.html" title="Abstract base class for all the concrete implementation classes that provide different implementation..." alt="" coords="249,416,468,443"/>
+<area shape="poly" id="edge16_Node000001_Node000016" title=" " alt="" coords="122,244,175,315,210,353,250,386,277,401,308,415,303,416,275,406,247,390,207,356,171,318,120,249"/>
+<area shape="rect" id="Node000020" href="$a06835.html" title="This class implements ACE_Asynch_Operation for all implementations of Proactor (AIOCB,..." alt="" coords="253,181,464,208"/>
+<area shape="poly" id="edge21_Node000001_Node000020" title=" " alt="" coords="215,206,255,204,250,207,218,211"/>
+<area shape="rect" id="Node000003" href="$a06875.html" title="For the POSIX implementation this class is common for all Proactors (AIOCB/SIG/SUN)." alt="" coords="535,5,731,32"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="463,24,537,22,532,24,465,29"/>
+<area shape="rect" id="Node000005" href="$a06883.html" title=" " alt="" coords="531,107,735,133"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="467,101,533,109,528,111,469,107"/>
+<area shape="rect" id="Node000007" href="$a06895.html" title="This class is a factory for starting off asynchronous reads on a UDP socket." alt="" coords="540,224,726,267"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="481,243,542,245,537,246,482,248"/>
+<area shape="rect" id="Node000009" href="$a04699.html" title="Abstract base class for all the concrete implementation classes that provide different implementation..." alt="" coords="534,56,732,83"/>
+<area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="443,124,467,116,491,104,515,92,557,82,553,85,517,97,493,109,469,121,446,128"/>
+<area shape="rect" id="Node000011" href="$a06843.html" title=" " alt="" coords="540,157,726,200"/>
+<area shape="poly" id="edge10_Node000008_Node000011" title=" " alt="" coords="483,157,542,166,537,168,484,162"/>
+<area shape="rect" id="Node000010" href="$a06859.html" title="This class is a factory for starting off asynchronous reads on a file. This class implements &lt;ACE_Asy..." alt="" coords="798,111,1013,137"/>
+<area shape="poly" id="edge9_Node000009_Node000010" title=" " alt="" coords="718,84,838,110,833,111,718,89"/>
+<area shape="poly" id="edge11_Node000011_Node000010" title=" " alt="" coords="741,154,838,137,833,139,742,159"/>
+<area shape="rect" id="Node000013" href="$a06891.html" title="Implementation for transmit_file will make use of POSIX_Asynch_Transmit_Handler." alt="" coords="516,291,750,317"/>
+<area shape="poly" id="edge13_Node000012_Node000013" title=" " alt="" coords="453,301,518,303,513,305,454,307"/>
+<area shape="rect" id="Node000015" href="$a06903.html" title="This class is a factory for starting off asynchronous writes on a UDP socket. The UDP socket must be ..." alt="" coords="540,341,726,384"/>
+<area shape="poly" id="edge15_Node000014_Node000015" title=" " alt="" coords="481,360,543,362,537,363,482,365"/>
+<area shape="rect" id="Node000017" href="$a04707.html" title="Abstract base class for all the concrete implementation classes that provide different implementation..." alt="" coords="534,475,732,501"/>
+<area shape="poly" id="edge17_Node000016_Node000017" title=" " alt="" coords="439,444,570,474,564,474,439,449"/>
+<area shape="rect" id="Node000019" href="$a06851.html" title="This class implements &lt;ACE_Asynch_Write_Stream&gt; for all POSIX implementations of ACE_Proactor." alt="" coords="540,408,726,451"/>
+<area shape="poly" id="edge19_Node000016_Node000019" title=" " alt="" coords="483,427,543,429,537,430,483,432"/>
+<area shape="rect" id="Node000018" href="$a06867.html" title=" " alt="" coords="799,445,1012,472"/>
+<area shape="poly" id="edge18_Node000017_Node000018" title=" " alt="" coords="747,473,796,470,801,470,747,478"/>
+<area shape="poly" id="edge20_Node000019_Node000018" title=" " alt="" coords="741,438,801,447,796,447,741,444"/>
+<area shape="poly" id="edge22_Node000020_Node000003" title=" " alt="" coords="462,171,466,167,479,153,486,138,489,106,493,74,501,57,514,42,537,30,533,34,518,46,505,60,498,75,495,107,491,139,483,156,470,171,465,175"/>
+<area shape="poly" id="edge23_Node000020_Node000005" title=" " alt="" coords="443,174,467,167,491,155,515,143,557,133,553,135,517,148,493,160,469,172,446,179"/>
+<area shape="poly" id="edge24_Node000020_Node000007" title=" " alt="" coords="449,209,542,227,537,229,450,214"/>
+<area shape="poly" id="edge25_Node000020_Node000011" title=" " alt="" coords="479,185,542,183,537,185,480,190"/>
+<area shape="poly" id="edge26_Node000020_Node000013" title=" " alt="" coords="458,212,470,218,486,233,494,248,502,263,517,276,543,290,538,290,515,281,498,266,490,251,481,236,466,222,458,217"/>
+<area shape="poly" id="edge27_Node000020_Node000015" title=" " alt="" coords="463,213,470,218,482,231,490,246,495,274,500,301,506,315,518,327,543,345,537,344,514,331,502,317,495,303,490,275,485,247,478,235,466,222,463,219"/>
+<area shape="poly" id="edge28_Node000020_Node000019" title=" " alt="" coords="465,214,470,218,487,240,495,263,495,307,495,352,502,373,518,394,543,413,537,412,514,398,498,375,490,352,490,307,489,264,482,243,466,222,465,220"/>
+</map>

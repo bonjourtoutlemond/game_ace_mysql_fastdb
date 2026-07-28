@@ -1,0 +1,51 @@
+<map id="ACE_Timer_Queue_Upcall_Base&lt; TYPE, FUNCTOR &gt;" name="ACE_Timer_Queue_Upcall_Base&lt; TYPE, FUNCTOR &gt;">
+<area shape="rect" id="Node000001" title=" " alt="" coords="199,344,389,387"/>
+<area shape="rect" id="Node000003" href="$a07779.html" title=" " alt="" coords="437,97,656,188"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="316,330,367,265,400,230,435,198,454,186,451,191,439,202,404,234,371,269,321,333"/>
+<area shape="rect" id="Node000004" href="$a07779.html" title=" " alt="" coords="461,212,632,271"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="351,335,487,269,484,273,355,339"/>
+<area shape="rect" id="Node000009" href="$a07779.html" title=" " alt="" coords="454,411,639,485"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="375,390,456,417,452,419,377,394"/>
+<area shape="rect" id="Node000014" href="$a07779.html" title="Provides an interface to timers." alt="" coords="461,1219,632,1277"/>
+<area shape="poly" id="edge13_Node000001_Node000014" title=" " alt="" coords="307,400,540,1218,534,1219,304,404"/>
+<area shape="rect" id="Node000002" href="$a04499.html" title="Base class for all timer queues of a single type." alt="" coords="5,344,151,387"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="164,363,200,364,196,367,168,367"/>
+<area shape="rect" id="Node000005" href="$a07735.html" title=" " alt="" coords="721,5,957,64"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="643,208,654,198,666,183,673,168,677,137,682,106,689,90,702,74,723,61,720,65,706,78,694,93,687,107,682,138,678,169,671,186,658,202,648,211"/>
+<area shape="rect" id="Node000006" href="$a07747.html" title=" " alt="" coords="735,88,943,147"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="644,204,655,198,678,177,688,167,703,156,736,143,733,147,706,161,692,171,682,181,658,202,648,207"/>
+<area shape="rect" id="Node000007" href="$a07755.html" title=" " alt="" coords="735,171,943,229"/>
+<area shape="poly" id="edge6_Node000004_Node000007" title=" " alt="" coords="647,225,736,213,732,216,650,229"/>
+<area shape="rect" id="Node000008" href="$a07783.html" title=" " alt="" coords="753,253,925,312"/>
+<area shape="poly" id="edge7_Node000004_Node000008" title=" " alt="" coords="647,253,755,269,750,272,649,258"/>
+<area shape="rect" id="Node000010" href="$a07735.html" title="Provides a hash table of BUCKETs as an implementation for a timer queue." alt="" coords="721,336,957,395"/>
+<area shape="poly" id="edge9_Node000009_Node000010" title=" " alt="" coords="652,416,735,393,731,397,655,420"/>
+<area shape="rect" id="Node000011" href="$a07747.html" title="Provides a very fast and predictable timer implementation." alt="" coords="735,419,943,477"/>
+<area shape="poly" id="edge10_Node000009_Node000011" title=" " alt="" coords="653,446,736,446,732,450,656,450"/>
+<area shape="rect" id="Node000012" href="$a07755.html" title="Provides a simple implementation of timers." alt="" coords="735,501,943,560"/>
+<area shape="poly" id="edge11_Node000009_Node000012" title=" " alt="" coords="653,476,737,500,732,502,655,481"/>
+<area shape="rect" id="Node000013" href="$a07783.html" title="Provides a Timing Wheel version of ACE_Timer_Queue." alt="" coords="753,584,925,643"/>
+<area shape="poly" id="edge12_Node000009_Node000013" title=" " alt="" coords="597,493,649,534,706,570,755,591,750,593,703,574,646,538,599,498"/>
+<area shape="rect" id="Node000015" href="$a07735.html" title=" " alt="" coords="728,667,950,773"/>
+<area shape="poly" id="edge14_Node000014_Node000015" title=" " alt="" coords="549,1202,562,1117,588,1007,608,948,633,889,665,834,702,784,729,762,726,767,706,787,669,837,638,892,613,950,593,1008,567,1118,554,1204"/>
+<area shape="rect" id="Node000016" href="$a07735.html" title=" " alt="" coords="728,797,950,904"/>
+<area shape="poly" id="edge15_Node000014_Node000016" title=" " alt="" coords="556,1203,575,1141,605,1064,647,985,673,948,702,914,729,895,725,899,706,918,677,951,652,988,610,1066,580,1142,561,1205"/>
+<area shape="rect" id="Node000017" href="$a07747.html" title=" " alt="" coords="728,928,950,1019"/>
+<area shape="poly" id="edge16_Node000014_Node000017" title=" " alt="" coords="568,1203,622,1116,660,1070,703,1029,730,1013,726,1016,706,1033,663,1073,626,1119,572,1206"/>
+<area shape="rect" id="Node000018" href="$a07747.html" title=" " alt="" coords="748,1043,930,1117"/>
+<area shape="poly" id="edge17_Node000014_Node000018" title=" " alt="" coords="591,1206,643,1166,703,1127,750,1107,746,1111,706,1132,646,1170,595,1210"/>
+<area shape="rect" id="Node000019" href="$a07747.html" title=" " alt="" coords="724,1141,954,1232"/>
+<area shape="poly" id="edge18_Node000014_Node000019" title=" " alt="" coords="647,1224,726,1209,721,1212,649,1229"/>
+<area shape="rect" id="Node000020" href="$a07747.html" title=" " alt="" coords="728,1256,950,1363"/>
+<area shape="poly" id="edge19_Node000014_Node000020" title=" " alt="" coords="647,1267,730,1285,725,1287,648,1272"/>
+<area shape="rect" id="Node000021" href="$a07755.html" title=" " alt="" coords="728,1387,950,1477"/>
+<area shape="poly" id="edge20_Node000014_Node000021" title=" " alt="" coords="591,1286,645,1330,706,1372,731,1388,725,1388,703,1377,642,1334,591,1291"/>
+<area shape="rect" id="Node000022" href="$a07755.html" title=" " alt="" coords="753,1501,925,1576"/>
+<area shape="poly" id="edge21_Node000014_Node000022" title=" " alt="" coords="566,1289,590,1336,621,1389,660,1442,706,1487,729,1502,756,1516,750,1517,726,1507,703,1491,656,1445,617,1392,586,1339,565,1294"/>
+<area shape="rect" id="Node000023" href="$a07755.html" title=" " alt="" coords="724,1600,954,1691"/>
+<area shape="poly" id="edge22_Node000014_Node000023" title=" " alt="" coords="558,1290,578,1356,608,1434,650,1515,676,1552,706,1586,726,1604,721,1603,702,1590,672,1556,645,1518,603,1437,573,1358,557,1295"/>
+<area shape="rect" id="Node000024" href="$a07783.html" title=" " alt="" coords="704,1715,974,1805"/>
+<area shape="poly" id="edge23_Node000014_Node000024" title=" " alt="" coords="552,1290,566,1377,592,1485,612,1543,637,1599,669,1653,706,1701,719,1715,714,1713,702,1704,664,1656,633,1602,607,1545,587,1487,561,1378,551,1295"/>
+<area shape="rect" id="Node000025" href="$a07783.html" title=" " alt="" coords="724,1829,954,1920"/>
+<area shape="poly" id="edge24_Node000014_Node000025" title=" " alt="" coords="549,1290,557,1396,565,1463,578,1535,598,1609,625,1683,661,1753,706,1816,726,1835,721,1834,702,1819,656,1756,620,1685,593,1611,573,1536,560,1463,551,1397,547,1295"/>
+</map>

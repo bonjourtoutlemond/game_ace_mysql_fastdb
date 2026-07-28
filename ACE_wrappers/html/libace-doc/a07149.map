@@ -1,0 +1,5 @@
+<map id="ACE_RW_Thread_Mutex" name="ACE_RW_Thread_Mutex">
+<area shape="rect" id="Node000001" title="Wrapper for readers/writer locks that exist within a process." alt="" coords="5,80,174,107"/>
+<area shape="rect" id="Node000002" href="$a07143.html" title="Wrapper for readers/writer locks." alt="" coords="29,5,150,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="91,46,92,81,87,79,88,50"/>
+</map>

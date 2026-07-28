@@ -1,0 +1,13 @@
+<map id="ACE_Select_Reactor_Impl" name="ACE_Select_Reactor_Impl">
+<area shape="rect" id="Node000001" title="This class simply defines how Select_Reactor&#39;s basic interface functions should look like and provide..." alt="" coords="188,72,366,99"/>
+<area shape="rect" id="Node000003" href="$a07199.html" title=" " alt="" coords="432,15,604,73"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="373,66,434,58,428,59,374,71"/>
+<area shape="rect" id="Node000006" href="$a07199.html" title="An object oriented event demultiplexor and event handler dispatcher." alt="" coords="414,97,621,156"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="374,99,416,109,411,109,374,105"/>
+<area shape="rect" id="Node000002" href="$a07031.html" title="An abstract class for implementing the Reactor Pattern." alt="" coords="5,72,140,99"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="155,83,190,85,185,86,156,88"/>
+<area shape="rect" id="Node000004" href="$a06935.html" title="Implements priority based dispatching." alt="" coords="669,5,820,32"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="619,30,672,27,666,27,620,35"/>
+<area shape="rect" id="Node000005" href="$a07887.html" title="Specialization of ACE_Select_Reactor to support thread&#45;pool based event dispatching." alt="" coords="681,56,808,83"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="619,53,683,62,678,62,619,58"/>
+</map>

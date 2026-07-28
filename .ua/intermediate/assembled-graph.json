@@ -1,0 +1,3971 @@
+{
+  "version": "1.0.0",
+  "project": {
+    "name": "game_ace_mysql_fastdb",
+    "languages": [
+      "batch",
+      "c",
+      "cmake",
+      "cpp",
+      "csharp",
+      "markdown",
+      "powershell",
+      "unknown"
+    ],
+    "frameworks": [
+      "ACE",
+      "CMake",
+      "MySQL",
+      "FastDB",
+      "Win32",
+      "PowerShell"
+    ],
+    "description": "一个基于 ACE 网络库、MySQL 持久化和 FastDB 缓存的 MMORPG 多进程学习 demo。",
+    "analyzedAt": "2026-07-21T03:17:58.446Z",
+    "gitCommitHash": "a95018d5c79934170ad1e9a29fa7de88b5d34b72"
+  },
+  "nodes": [
+    {
+      "tags": [
+        "unknown",
+        "docs"
+      ],
+      "id": "document:.gitignore",
+      "type": "document",
+      "name": ".gitignore",
+      "filePath": ".gitignore",
+      "summary": "项目源文件，参与 ACE/MySQL/FastDB MMORPG demo 的实现。",
+      "language": "unknown",
+      "complexity": "simple"
+    },
+    {
+      "tags": [
+        "markdown",
+        "docs"
+      ],
+      "id": "document:ACE_wrappers对比Boost.Asio有什么优势.md",
+      "type": "document",
+      "name": "ACE_wrappers对比Boost.Asio有什么优势.md",
+      "filePath": "ACE_wrappers对比Boost.Asio有什么优势.md",
+      "summary": "项目文档，提供背景说明、技术对比或操作参考。",
+      "language": "markdown",
+      "complexity": "simple"
+    },
+    {
+      "tags": [
+        "markdown",
+        "docs"
+      ],
+      "id": "document:Boost.Asio对比ACE_wrappers有什么优势.md",
+      "type": "document",
+      "name": "Boost.Asio对比ACE_wrappers有什么优势.md",
+      "filePath": "Boost.Asio对比ACE_wrappers有什么优势.md",
+      "summary": "项目文档，提供背景说明、技术对比或操作参考。",
+      "language": "markdown",
+      "complexity": "simple"
+    },
+    {
+      "tags": [
+        "markdown",
+        "docs"
+      ],
+      "id": "document:README.md",
+      "type": "document",
+      "name": "README.md",
+      "filePath": "README.md",
+      "summary": "项目根说明，标识这是一个基于 ACE、MySQL 和 FastDB 的游戏服务器示例。",
+      "language": "markdown",
+      "complexity": "simple"
+    },
+    {
+      "tags": [
+        "markdown",
+        "docs"
+      ],
+      "id": "document:docs/ACE_wrappers_source_guide.md",
+      "type": "document",
+      "name": "ACE_wrappers_source_guide.md",
+      "filePath": "docs/ACE_wrappers_source_guide.md",
+      "summary": "项目文档，提供背景说明、技术对比或操作参考。",
+      "language": "markdown",
+      "complexity": "complex"
+    },
+    {
+      "tags": [
+        "markdown",
+        "docs",
+        "persistence"
+      ],
+      "id": "document:fastdb_redis.md",
+      "type": "document",
+      "name": "fastdb_redis.md",
+      "filePath": "fastdb_redis.md",
+      "summary": "项目文档，提供背景说明、技术对比或操作参考。",
+      "language": "markdown",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "batch",
+        "script"
+      ],
+      "id": "file:git.bat",
+      "type": "file",
+      "name": "git.bat",
+      "filePath": "git.bat",
+      "summary": "运行或维护脚本，辅助构建、启动、测试或停止 demo。",
+      "language": "batch",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "cmake",
+        "config"
+      ],
+      "id": "config:mmorpg_demo/CMakeLists.txt",
+      "type": "config",
+      "name": "CMakeLists.txt",
+      "filePath": "mmorpg_demo/CMakeLists.txt",
+      "summary": "CMake 构建入口，定义 demo_common、inter_server、game_server、game_client、plain_json_client 和 dbcache_server。",
+      "language": "cmake",
+      "complexity": "simple"
+    },
+    {
+      "tags": [
+        "markdown",
+        "docs"
+      ],
+      "id": "document:mmorpg_demo/README.md",
+      "type": "document",
+      "name": "README.md",
+      "filePath": "mmorpg_demo/README.md",
+      "summary": "MMORPG demo 的主要说明，描述 game/inter/dbcache/client 进程、端口、运行脚本、好友与聊天流程。",
+      "language": "markdown",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "batch",
+        "script"
+      ],
+      "id": "file:mmorpg_demo/build.bat",
+      "type": "file",
+      "name": "build.bat",
+      "filePath": "mmorpg_demo/build.bat",
+      "summary": "Windows 构建脚本，自动准备 MSVC/CMake 参数并构建 demo 可执行文件。",
+      "language": "batch",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "markdown",
+        "docs"
+      ],
+      "id": "document:mmorpg_demo/docs/json_protocol.md",
+      "type": "document",
+      "name": "json_protocol.md",
+      "filePath": "mmorpg_demo/docs/json_protocol.md",
+      "summary": "JSON line 协议文档，覆盖 login、list_players、friend_add、friend_list、say 等命令和响应。",
+      "language": "markdown",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "csharp",
+        "docs"
+      ],
+      "id": "document:mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs",
+      "type": "document",
+      "name": "UnityJsonTcpClientExample.cs",
+      "filePath": "mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs",
+      "summary": "Unity C# TCP 示例客户端，演示如何按 JSON line 协议接入 game_server。",
+      "language": "csharp",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "powershell",
+        "script",
+        "ops"
+      ],
+      "id": "file:mmorpg_demo/scripts/run_with_tee.ps1",
+      "type": "file",
+      "name": "run_with_tee.ps1",
+      "filePath": "mmorpg_demo/scripts/run_with_tee.ps1",
+      "summary": "运行或维护脚本，辅助构建、启动、测试或停止 demo。",
+      "language": "powershell",
+      "complexity": "simple"
+    },
+    {
+      "tags": [
+        "powershell",
+        "script",
+        "ops"
+      ],
+      "id": "file:mmorpg_demo/scripts/scripted_test.ps1",
+      "type": "file",
+      "name": "scripted_test.ps1",
+      "filePath": "mmorpg_demo/scripts/scripted_test.ps1",
+      "summary": "脚本化冒烟测试，连接两个 game_server 执行登录、加好友、好友列表和聊天。",
+      "language": "powershell",
+      "complexity": "simple"
+    },
+    {
+      "tags": [
+        "batch",
+        "script",
+        "client",
+        "ops"
+      ],
+      "id": "file:mmorpg_demo/scripts/start_clients.bat",
+      "type": "file",
+      "name": "start_clients.bat",
+      "filePath": "mmorpg_demo/scripts/start_clients.bat",
+      "summary": "运行或维护脚本，辅助构建、启动、测试或停止 demo。",
+      "language": "batch",
+      "complexity": "simple"
+    },
+    {
+      "tags": [
+        "powershell",
+        "script",
+        "client",
+        "ops"
+      ],
+      "id": "file:mmorpg_demo/scripts/start_clients.ps1",
+      "type": "file",
+      "name": "start_clients.ps1",
+      "filePath": "mmorpg_demo/scripts/start_clients.ps1",
+      "summary": "批量打开多个 GUI 客户端连接 game1/game2。",
+      "language": "powershell",
+      "complexity": "simple"
+    },
+    {
+      "tags": [
+        "batch",
+        "script",
+        "ops"
+      ],
+      "id": "file:mmorpg_demo/scripts/start_demo.bat",
+      "type": "file",
+      "name": "start_demo.bat",
+      "filePath": "mmorpg_demo/scripts/start_demo.bat",
+      "summary": "运行或维护脚本，辅助构建、启动、测试或停止 demo。",
+      "language": "batch",
+      "complexity": "simple"
+    },
+    {
+      "tags": [
+        "powershell",
+        "script",
+        "ops"
+      ],
+      "id": "file:mmorpg_demo/scripts/start_demo.ps1",
+      "type": "file",
+      "name": "start_demo.ps1",
+      "filePath": "mmorpg_demo/scripts/start_demo.ps1",
+      "summary": "启动完整 demo：MySQL、dbcache、inter、game1 和 game2，并设置 MySQL 环境变量。",
+      "language": "powershell",
+      "complexity": "simple"
+    },
+    {
+      "tags": [
+        "powershell",
+        "script",
+        "ops"
+      ],
+      "id": "file:mmorpg_demo/scripts/start_mysql.ps1",
+      "type": "file",
+      "name": "start_mysql.ps1",
+      "filePath": "mmorpg_demo/scripts/start_mysql.ps1",
+      "summary": "初始化并启动本地 MySQL 数据目录。",
+      "language": "powershell",
+      "complexity": "simple"
+    },
+    {
+      "tags": [
+        "batch",
+        "script",
+        "ops"
+      ],
+      "id": "file:mmorpg_demo/scripts/stop_demo.bat",
+      "type": "file",
+      "name": "stop_demo.bat",
+      "filePath": "mmorpg_demo/scripts/stop_demo.bat",
+      "summary": "运行或维护脚本，辅助构建、启动、测试或停止 demo。",
+      "language": "batch",
+      "complexity": "simple"
+    },
+    {
+      "tags": [
+        "powershell",
+        "script",
+        "ops"
+      ],
+      "id": "file:mmorpg_demo/scripts/stop_demo.ps1",
+      "type": "file",
+      "name": "stop_demo.ps1",
+      "filePath": "mmorpg_demo/scripts/stop_demo.ps1",
+      "summary": "停止 demo 相关进程和本地 MySQL 进程。",
+      "language": "powershell",
+      "complexity": "simple"
+    },
+    {
+      "tags": [
+        "cpp",
+        "code",
+        "client"
+      ],
+      "id": "file:mmorpg_demo/src/client/client_main.cpp",
+      "type": "file",
+      "name": "client_main.cpp",
+      "filePath": "mmorpg_demo/src/client/client_main.cpp",
+      "summary": "Win32 GUI 客户端，连接 game_server，提供登录、发现玩家、好友列表和聊天 UI。",
+      "language": "cpp",
+      "complexity": "complex"
+    },
+    {
+      "tags": [
+        "cpp",
+        "code"
+      ],
+      "id": "file:mmorpg_demo/src/common/common.cpp",
+      "type": "file",
+      "name": "common.cpp",
+      "filePath": "mmorpg_demo/src/common/common.cpp",
+      "summary": "共享工具实现，负责 trim/split/log、ACE socket 行收发、请求响应和 endpoint 解析。",
+      "language": "cpp",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "c",
+        "code"
+      ],
+      "id": "file:mmorpg_demo/src/common/common.h",
+      "type": "file",
+      "name": "common.h",
+      "filePath": "mmorpg_demo/src/common/common.h",
+      "summary": "共享网络与字符串工具声明，封装 ACE endpoint、行协议收发和解析函数。",
+      "language": "c",
+      "complexity": "simple"
+    },
+    {
+      "tags": [
+        "cpp",
+        "code",
+        "persistence"
+      ],
+      "id": "file:mmorpg_demo/src/dbcache/dbcache_main.cpp",
+      "type": "file",
+      "name": "dbcache_main.cpp",
+      "filePath": "mmorpg_demo/src/dbcache/dbcache_main.cpp",
+      "summary": "dbcache_server 主实现，提供玩家登录、经验更新、好友持久化、玩家列表和手动/定时 flush。",
+      "language": "cpp",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "cpp",
+        "code",
+        "persistence"
+      ],
+      "id": "file:mmorpg_demo/src/dbcache/fastdb_cache.cpp",
+      "type": "file",
+      "name": "fastdb_cache.cpp",
+      "filePath": "mmorpg_demo/src/dbcache/fastdb_cache.cpp",
+      "summary": "FastDB 缓存实现，处理玩家记录加载、更新、dirty 标记和批量写回 MySQL。",
+      "language": "cpp",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "c",
+        "code",
+        "persistence"
+      ],
+      "id": "file:mmorpg_demo/src/dbcache/fastdb_cache.h",
+      "type": "file",
+      "name": "fastdb_cache.h",
+      "filePath": "mmorpg_demo/src/dbcache/fastdb_cache.h",
+      "summary": "项目源文件，参与 ACE/MySQL/FastDB MMORPG demo 的实现。",
+      "language": "c",
+      "complexity": "simple"
+    },
+    {
+      "tags": [
+        "cpp",
+        "code",
+        "persistence"
+      ],
+      "id": "file:mmorpg_demo/src/dbcache/mysql_store.cpp",
+      "type": "file",
+      "name": "mysql_store.cpp",
+      "filePath": "mmorpg_demo/src/dbcache/mysql_store.cpp",
+      "summary": "MySQL 存储实现，创建 players/friendships 表并执行玩家与好友关系 SQL 操作。",
+      "language": "cpp",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "c",
+        "code",
+        "persistence"
+      ],
+      "id": "file:mmorpg_demo/src/dbcache/mysql_store.h",
+      "type": "file",
+      "name": "mysql_store.h",
+      "filePath": "mmorpg_demo/src/dbcache/mysql_store.h",
+      "summary": "项目源文件，参与 ACE/MySQL/FastDB MMORPG demo 的实现。",
+      "language": "c",
+      "complexity": "simple"
+    },
+    {
+      "tags": [
+        "c",
+        "code",
+        "persistence"
+      ],
+      "id": "file:mmorpg_demo/src/dbcache/player_record.h",
+      "type": "file",
+      "name": "player_record.h",
+      "filePath": "mmorpg_demo/src/dbcache/player_record.h",
+      "summary": "项目源文件，参与 ACE/MySQL/FastDB MMORPG demo 的实现。",
+      "language": "c",
+      "complexity": "simple"
+    },
+    {
+      "tags": [
+        "cpp",
+        "code",
+        "game-server",
+        "json-protocol"
+      ],
+      "id": "file:mmorpg_demo/src/game/game_main.cpp",
+      "type": "file",
+      "name": "game_main.cpp",
+      "filePath": "mmorpg_demo/src/game/game_main.cpp",
+      "summary": "game_server 主实现，接受客户端连接，处理文本/JSON 命令，并把登录、好友、聊天和经验请求转发到 inter/dbcache。",
+      "language": "cpp",
+      "complexity": "complex"
+    },
+    {
+      "tags": [
+        "cpp",
+        "code",
+        "inter-server",
+        "routing",
+        "social"
+      ],
+      "id": "file:mmorpg_demo/src/inter/inter_main.cpp",
+      "type": "file",
+      "name": "inter_main.cpp",
+      "filePath": "mmorpg_demo/src/inter/inter_main.cpp",
+      "summary": "inter_server 主实现，维护在线路由和好友缓存，统一处理跨 game_server 的社交消息分发。",
+      "language": "cpp",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "cpp",
+        "code",
+        "client"
+      ],
+      "id": "file:mmorpg_demo/src/plain_client/plain_json_client.cpp",
+      "type": "file",
+      "name": "plain_json_client.cpp",
+      "filePath": "mmorpg_demo/src/plain_client/plain_json_client.cpp",
+      "summary": "不依赖 ACE 的 WinSock JSON 控制台客户端，用于脚本化测试 game_server 的 JSON 协议。",
+      "language": "cpp",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "class",
+        "csharp"
+      ],
+      "id": "class:mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs:UnityJsonTcpClientExample",
+      "type": "class",
+      "name": "UnityJsonTcpClientExample",
+      "filePath": "mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs",
+      "summary": "UnityJsonTcpClientExample 是 mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs 中的类型/状态结构，参与 Unity C# TCP 示例客户端，演示如何按 JSON line 协议接入 game_server。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "class",
+        "csharp"
+      ],
+      "id": "class:mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs:LoginRequest",
+      "type": "class",
+      "name": "LoginRequest",
+      "filePath": "mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs",
+      "summary": "LoginRequest 是 mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs 中的类型/状态结构，参与 Unity C# TCP 示例客户端，演示如何按 JSON line 协议接入 game_server。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "class",
+        "csharp"
+      ],
+      "id": "class:mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs:ListPlayersRequest",
+      "type": "class",
+      "name": "ListPlayersRequest",
+      "filePath": "mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs",
+      "summary": "ListPlayersRequest 是 mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs 中的类型/状态结构，参与 Unity C# TCP 示例客户端，演示如何按 JSON line 协议接入 game_server。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "class",
+        "csharp"
+      ],
+      "id": "class:mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs:FriendAddRequest",
+      "type": "class",
+      "name": "FriendAddRequest",
+      "filePath": "mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs",
+      "summary": "FriendAddRequest 是 mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs 中的类型/状态结构，参与 Unity C# TCP 示例客户端，演示如何按 JSON line 协议接入 game_server。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "class",
+        "csharp"
+      ],
+      "id": "class:mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs:FriendListRequest",
+      "type": "class",
+      "name": "FriendListRequest",
+      "filePath": "mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs",
+      "summary": "FriendListRequest 是 mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs 中的类型/状态结构，参与 Unity C# TCP 示例客户端，演示如何按 JSON line 协议接入 game_server。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "class",
+        "csharp"
+      ],
+      "id": "class:mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs:SayRequest",
+      "type": "class",
+      "name": "SayRequest",
+      "filePath": "mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs",
+      "summary": "SayRequest 是 mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs 中的类型/状态结构，参与 Unity C# TCP 示例客户端，演示如何按 JSON line 协议接入 game_server。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "class",
+        "csharp"
+      ],
+      "id": "class:mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs:QuitRequest",
+      "type": "class",
+      "name": "QuitRequest",
+      "filePath": "mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs",
+      "summary": "QuitRequest 是 mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs 中的类型/状态结构，参与 Unity C# TCP 示例客户端，演示如何按 JSON line 协议接入 game_server。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "class",
+        "csharp"
+      ],
+      "id": "class:mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs:PlayerInfo",
+      "type": "class",
+      "name": "PlayerInfo",
+      "filePath": "mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs",
+      "summary": "PlayerInfo 是 mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs 中的类型/状态结构，参与 Unity C# TCP 示例客户端，演示如何按 JSON line 协议接入 game_server。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "class",
+        "csharp"
+      ],
+      "id": "class:mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs:ServerEnvelope",
+      "type": "class",
+      "name": "ServerEnvelope",
+      "filePath": "mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs",
+      "summary": "ServerEnvelope 是 mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs 中的类型/状态结构，参与 Unity C# TCP 示例客户端，演示如何按 JSON line 协议接入 game_server。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "function",
+        "csharp"
+      ],
+      "id": "function:mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs:ConnectAsync",
+      "type": "function",
+      "name": "ConnectAsync",
+      "filePath": "mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs",
+      "summary": "ConnectAsync 是 mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs 中的函数或方法，参与 Unity C# TCP 示例客户端，演示如何按 JSON line 协议接入 game_server。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "function",
+        "csharp"
+      ],
+      "id": "function:mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs:LoginAsync",
+      "type": "function",
+      "name": "LoginAsync",
+      "filePath": "mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs",
+      "summary": "LoginAsync 是 mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs 中的函数或方法，参与 Unity C# TCP 示例客户端，演示如何按 JSON line 协议接入 game_server。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "function",
+        "csharp"
+      ],
+      "id": "function:mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs:ListPlayersAsync",
+      "type": "function",
+      "name": "ListPlayersAsync",
+      "filePath": "mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs",
+      "summary": "ListPlayersAsync 是 mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs 中的函数或方法，参与 Unity C# TCP 示例客户端，演示如何按 JSON line 协议接入 game_server。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "function",
+        "csharp"
+      ],
+      "id": "function:mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs:AddFriendAsync",
+      "type": "function",
+      "name": "AddFriendAsync",
+      "filePath": "mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs",
+      "summary": "AddFriendAsync 是 mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs 中的函数或方法，参与 Unity C# TCP 示例客户端，演示如何按 JSON line 协议接入 game_server。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "function",
+        "csharp"
+      ],
+      "id": "function:mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs:FriendListAsync",
+      "type": "function",
+      "name": "FriendListAsync",
+      "filePath": "mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs",
+      "summary": "FriendListAsync 是 mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs 中的函数或方法，参与 Unity C# TCP 示例客户端，演示如何按 JSON line 协议接入 game_server。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "function",
+        "csharp"
+      ],
+      "id": "function:mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs:SayAsync",
+      "type": "function",
+      "name": "SayAsync",
+      "filePath": "mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs",
+      "summary": "SayAsync 是 mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs 中的函数或方法，参与 Unity C# TCP 示例客户端，演示如何按 JSON line 协议接入 game_server。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "function",
+        "csharp"
+      ],
+      "id": "function:mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs:DisconnectAsync",
+      "type": "function",
+      "name": "DisconnectAsync",
+      "filePath": "mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs",
+      "summary": "DisconnectAsync 是 mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs 中的函数或方法，参与 Unity C# TCP 示例客户端，演示如何按 JSON line 协议接入 game_server。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "function",
+        "csharp"
+      ],
+      "id": "function:mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs:ReceiveLoopAsync",
+      "type": "function",
+      "name": "ReceiveLoopAsync",
+      "filePath": "mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs",
+      "summary": "ReceiveLoopAsync 是 mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs 中的函数或方法，参与 Unity C# TCP 示例客户端，演示如何按 JSON line 协议接入 game_server。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "function",
+        "csharp"
+      ],
+      "id": "function:mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs:OnDestroy",
+      "type": "function",
+      "name": "OnDestroy",
+      "filePath": "mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs",
+      "summary": "OnDestroy 是 mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs 中的函数或方法，参与 Unity C# TCP 示例客户端，演示如何按 JSON line 协议接入 game_server。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "class",
+        "cpp"
+      ],
+      "id": "class:mmorpg_demo/src/client/client_main.cpp:ClientState",
+      "type": "class",
+      "name": "ClientState",
+      "filePath": "mmorpg_demo/src/client/client_main.cpp",
+      "summary": "ClientState 是 mmorpg_demo/src/client/client_main.cpp 中的类型/状态结构，参与 Win32 GUI 客户端，连接 game_server，提供登录、发现玩家、好友列表和聊天 UI。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "function",
+        "cpp"
+      ],
+      "id": "function:mmorpg_demo/src/client/client_main.cpp:win_error_text",
+      "type": "function",
+      "name": "win_error_text",
+      "filePath": "mmorpg_demo/src/client/client_main.cpp",
+      "summary": "win_error_text 是 mmorpg_demo/src/client/client_main.cpp 中的函数或方法，参与 Win32 GUI 客户端，连接 game_server，提供登录、发现玩家、好友列表和聊天 UI。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "function",
+        "cpp"
+      ],
+      "id": "function:mmorpg_demo/src/client/client_main.cpp:file_log",
+      "type": "function",
+      "name": "file_log",
+      "filePath": "mmorpg_demo/src/client/client_main.cpp",
+      "summary": "file_log 是 mmorpg_demo/src/client/client_main.cpp 中的函数或方法，参与 Win32 GUI 客户端，连接 game_server，提供登录、发现玩家、好友列表和聊天 UI。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "function",
+        "cpp"
+      ],
+      "id": "function:mmorpg_demo/src/client/client_main.cpp:init_client_log",
+      "type": "function",
+      "name": "init_client_log",
+      "filePath": "mmorpg_demo/src/client/client_main.cpp",
+      "summary": "init_client_log 是 mmorpg_demo/src/client/client_main.cpp 中的函数或方法，参与 Win32 GUI 客户端，连接 game_server，提供登录、发现玩家、好友列表和聊天 UI。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "function",
+        "cpp"
+      ],
+      "id": "function:mmorpg_demo/src/client/client_main.cpp:append_log",
+      "type": "function",
+      "name": "append_log",
+      "filePath": "mmorpg_demo/src/client/client_main.cpp",
+      "summary": "append_log 是 mmorpg_demo/src/client/client_main.cpp 中的函数或方法，参与 Win32 GUI 客户端，连接 game_server，提供登录、发现玩家、好友列表和聊天 UI。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "function",
+        "cpp"
+      ],
+      "id": "function:mmorpg_demo/src/client/client_main.cpp:send_cmd",
+      "type": "function",
+      "name": "send_cmd",
+      "filePath": "mmorpg_demo/src/client/client_main.cpp",
+      "summary": "send_cmd 是 mmorpg_demo/src/client/client_main.cpp 中的函数或方法，参与 Win32 GUI 客户端，连接 game_server，提供登录、发现玩家、好友列表和聊天 UI。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "function",
+        "cpp"
+      ],
+      "id": "function:mmorpg_demo/src/client/client_main.cpp:request_friend_list",
+      "type": "function",
+      "name": "request_friend_list",
+      "filePath": "mmorpg_demo/src/client/client_main.cpp",
+      "summary": "request_friend_list 是 mmorpg_demo/src/client/client_main.cpp 中的函数或方法，参与 Win32 GUI 客户端，连接 game_server，提供登录、发现玩家、好友列表和聊天 UI。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "function",
+        "cpp"
+      ],
+      "id": "function:mmorpg_demo/src/client/client_main.cpp:update_friend_list",
+      "type": "function",
+      "name": "update_friend_list",
+      "filePath": "mmorpg_demo/src/client/client_main.cpp",
+      "summary": "update_friend_list 是 mmorpg_demo/src/client/client_main.cpp 中的函数或方法，参与 Win32 GUI 客户端，连接 game_server，提供登录、发现玩家、好友列表和聊天 UI。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "function",
+        "cpp"
+      ],
+      "id": "function:mmorpg_demo/src/client/client_main.cpp:handle_server_line",
+      "type": "function",
+      "name": "handle_server_line",
+      "filePath": "mmorpg_demo/src/client/client_main.cpp",
+      "summary": "handle_server_line 是 mmorpg_demo/src/client/client_main.cpp 中的函数或方法，参与 Win32 GUI 客户端，连接 game_server，提供登录、发现玩家、好友列表和聊天 UI。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "function",
+        "cpp"
+      ],
+      "id": "function:mmorpg_demo/src/client/client_main.cpp:recv_thread",
+      "type": "function",
+      "name": "recv_thread",
+      "filePath": "mmorpg_demo/src/client/client_main.cpp",
+      "summary": "recv_thread 是 mmorpg_demo/src/client/client_main.cpp 中的函数或方法，参与 Win32 GUI 客户端，连接 game_server，提供登录、发现玩家、好友列表和聊天 UI。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "function",
+        "cpp"
+      ],
+      "id": "function:mmorpg_demo/src/client/client_main.cpp:do_login",
+      "type": "function",
+      "name": "do_login",
+      "filePath": "mmorpg_demo/src/client/client_main.cpp",
+      "summary": "do_login 是 mmorpg_demo/src/client/client_main.cpp 中的函数或方法，参与 Win32 GUI 客户端，连接 game_server，提供登录、发现玩家、好友列表和聊天 UI。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "function",
+        "cpp"
+      ],
+      "id": "function:mmorpg_demo/src/client/client_main.cpp:fetch_server_players",
+      "type": "function",
+      "name": "fetch_server_players",
+      "filePath": "mmorpg_demo/src/client/client_main.cpp",
+      "summary": "fetch_server_players 是 mmorpg_demo/src/client/client_main.cpp 中的函数或方法，参与 Win32 GUI 客户端，连接 game_server，提供登录、发现玩家、好友列表和聊天 UI。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "function",
+        "cpp"
+      ],
+      "id": "function:mmorpg_demo/src/client/client_main.cpp:selected_player_name",
+      "type": "function",
+      "name": "selected_player_name",
+      "filePath": "mmorpg_demo/src/client/client_main.cpp",
+      "summary": "selected_player_name 是 mmorpg_demo/src/client/client_main.cpp 中的函数或方法，参与 Win32 GUI 客户端，连接 game_server，提供登录、发现玩家、好友列表和聊天 UI。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "function",
+        "cpp"
+      ],
+      "id": "function:mmorpg_demo/src/client/client_main.cpp:add_selected_player",
+      "type": "function",
+      "name": "add_selected_player",
+      "filePath": "mmorpg_demo/src/client/client_main.cpp",
+      "summary": "add_selected_player 是 mmorpg_demo/src/client/client_main.cpp 中的函数或方法，参与 Win32 GUI 客户端，连接 game_server，提供登录、发现玩家、好友列表和聊天 UI。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "function",
+        "cpp"
+      ],
+      "id": "function:mmorpg_demo/src/client/client_main.cpp:discover_wnd_proc",
+      "type": "function",
+      "name": "discover_wnd_proc",
+      "filePath": "mmorpg_demo/src/client/client_main.cpp",
+      "summary": "discover_wnd_proc 是 mmorpg_demo/src/client/client_main.cpp 中的函数或方法，参与 Win32 GUI 客户端，连接 game_server，提供登录、发现玩家、好友列表和聊天 UI。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "function",
+        "cpp"
+      ],
+      "id": "function:mmorpg_demo/src/client/client_main.cpp:choose_friend_for_chat",
+      "type": "function",
+      "name": "choose_friend_for_chat",
+      "filePath": "mmorpg_demo/src/client/client_main.cpp",
+      "summary": "choose_friend_for_chat 是 mmorpg_demo/src/client/client_main.cpp 中的函数或方法，参与 Win32 GUI 客户端，连接 game_server，提供登录、发现玩家、好友列表和聊天 UI。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "function",
+        "cpp"
+      ],
+      "id": "function:mmorpg_demo/src/client/client_main.cpp:send_chat",
+      "type": "function",
+      "name": "send_chat",
+      "filePath": "mmorpg_demo/src/client/client_main.cpp",
+      "summary": "send_chat 是 mmorpg_demo/src/client/client_main.cpp 中的函数或方法，参与 Win32 GUI 客户端，连接 game_server，提供登录、发现玩家、好友列表和聊天 UI。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "function",
+        "cpp"
+      ],
+      "id": "function:mmorpg_demo/src/client/client_main.cpp:main_wnd_proc",
+      "type": "function",
+      "name": "main_wnd_proc",
+      "filePath": "mmorpg_demo/src/client/client_main.cpp",
+      "summary": "main_wnd_proc 是 mmorpg_demo/src/client/client_main.cpp 中的函数或方法，参与 Win32 GUI 客户端，连接 game_server，提供登录、发现玩家、好友列表和聊天 UI。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "function",
+        "cpp"
+      ],
+      "id": "function:mmorpg_demo/src/client/client_main.cpp:WinMain",
+      "type": "function",
+      "name": "WinMain",
+      "filePath": "mmorpg_demo/src/client/client_main.cpp",
+      "summary": "WinMain 是 mmorpg_demo/src/client/client_main.cpp 中的函数或方法，参与 Win32 GUI 客户端，连接 game_server，提供登录、发现玩家、好友列表和聊天 UI。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "function",
+        "cpp"
+      ],
+      "id": "function:mmorpg_demo/src/common/common.cpp:trim",
+      "type": "function",
+      "name": "trim",
+      "filePath": "mmorpg_demo/src/common/common.cpp",
+      "summary": "trim 是 mmorpg_demo/src/common/common.cpp 中的函数或方法，参与 共享工具实现，负责 trim/split/log、ACE socket 行收发、请求响应和 endpoint 解析。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "function",
+        "cpp"
+      ],
+      "id": "function:mmorpg_demo/src/common/common.cpp:split_ws",
+      "type": "function",
+      "name": "split_ws",
+      "filePath": "mmorpg_demo/src/common/common.cpp",
+      "summary": "split_ws 是 mmorpg_demo/src/common/common.cpp 中的函数或方法，参与 共享工具实现，负责 trim/split/log、ACE socket 行收发、请求响应和 endpoint 解析。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "function",
+        "cpp"
+      ],
+      "id": "function:mmorpg_demo/src/common/common.cpp:join_from",
+      "type": "function",
+      "name": "join_from",
+      "filePath": "mmorpg_demo/src/common/common.cpp",
+      "summary": "join_from 是 mmorpg_demo/src/common/common.cpp 中的函数或方法，参与 共享工具实现，负责 trim/split/log、ACE socket 行收发、请求响应和 endpoint 解析。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "function",
+        "cpp"
+      ],
+      "id": "function:mmorpg_demo/src/common/common.cpp:now_text",
+      "type": "function",
+      "name": "now_text",
+      "filePath": "mmorpg_demo/src/common/common.cpp",
+      "summary": "now_text 是 mmorpg_demo/src/common/common.cpp 中的函数或方法，参与 共享工具实现，负责 trim/split/log、ACE socket 行收发、请求响应和 endpoint 解析。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "function",
+        "cpp"
+      ],
+      "id": "function:mmorpg_demo/src/common/common.cpp:log",
+      "type": "function",
+      "name": "log",
+      "filePath": "mmorpg_demo/src/common/common.cpp",
+      "summary": "log 是 mmorpg_demo/src/common/common.cpp 中的函数或方法，参与 共享工具实现，负责 trim/split/log、ACE socket 行收发、请求响应和 endpoint 解析。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "function",
+        "cpp"
+      ],
+      "id": "function:mmorpg_demo/src/common/common.cpp:send_line",
+      "type": "function",
+      "name": "send_line",
+      "filePath": "mmorpg_demo/src/common/common.cpp",
+      "summary": "send_line 是 mmorpg_demo/src/common/common.cpp 中的函数或方法，参与 共享工具实现，负责 trim/split/log、ACE socket 行收发、请求响应和 endpoint 解析。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "function",
+        "cpp"
+      ],
+      "id": "function:mmorpg_demo/src/common/common.cpp:recv_line",
+      "type": "function",
+      "name": "recv_line",
+      "filePath": "mmorpg_demo/src/common/common.cpp",
+      "summary": "recv_line 是 mmorpg_demo/src/common/common.cpp 中的函数或方法，参与 共享工具实现，负责 trim/split/log、ACE socket 行收发、请求响应和 endpoint 解析。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "function",
+        "cpp"
+      ],
+      "id": "function:mmorpg_demo/src/common/common.cpp:request_line",
+      "type": "function",
+      "name": "request_line",
+      "filePath": "mmorpg_demo/src/common/common.cpp",
+      "summary": "request_line 是 mmorpg_demo/src/common/common.cpp 中的函数或方法，参与 共享工具实现，负责 trim/split/log、ACE socket 行收发、请求响应和 endpoint 解析。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "function",
+        "cpp"
+      ],
+      "id": "function:mmorpg_demo/src/common/common.cpp:parse_int",
+      "type": "function",
+      "name": "parse_int",
+      "filePath": "mmorpg_demo/src/common/common.cpp",
+      "summary": "parse_int 是 mmorpg_demo/src/common/common.cpp 中的函数或方法，参与 共享工具实现，负责 trim/split/log、ACE socket 行收发、请求响应和 endpoint 解析。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "function",
+        "cpp"
+      ],
+      "id": "function:mmorpg_demo/src/common/common.cpp:parse_endpoint",
+      "type": "function",
+      "name": "parse_endpoint",
+      "filePath": "mmorpg_demo/src/common/common.cpp",
+      "summary": "parse_endpoint 是 mmorpg_demo/src/common/common.cpp 中的函数或方法，参与 共享工具实现，负责 trim/split/log、ACE socket 行收发、请求响应和 endpoint 解析。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "class",
+        "c"
+      ],
+      "id": "class:mmorpg_demo/src/common/common.h:Endpoint",
+      "type": "class",
+      "name": "Endpoint",
+      "filePath": "mmorpg_demo/src/common/common.h",
+      "summary": "Endpoint 是 mmorpg_demo/src/common/common.h 中的类型/状态结构，参与 共享网络与字符串工具声明，封装 ACE endpoint、行协议收发和解析函数。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "class",
+        "cpp"
+      ],
+      "id": "class:mmorpg_demo/src/dbcache/dbcache_main.cpp:State",
+      "type": "class",
+      "name": "State",
+      "filePath": "mmorpg_demo/src/dbcache/dbcache_main.cpp",
+      "summary": "State 是 mmorpg_demo/src/dbcache/dbcache_main.cpp 中的类型/状态结构，参与 dbcache_server 主实现，提供玩家登录、经验更新、好友持久化、玩家列表和手动/定时 flush。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "class",
+        "cpp"
+      ],
+      "id": "class:mmorpg_demo/src/dbcache/dbcache_main.cpp:ClientArg",
+      "type": "class",
+      "name": "ClientArg",
+      "filePath": "mmorpg_demo/src/dbcache/dbcache_main.cpp",
+      "summary": "ClientArg 是 mmorpg_demo/src/dbcache/dbcache_main.cpp 中的类型/状态结构，参与 dbcache_server 主实现，提供玩家登录、经验更新、好友持久化、玩家列表和手动/定时 flush。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "function",
+        "cpp"
+      ],
+      "id": "function:mmorpg_demo/src/dbcache/dbcache_main.cpp:player_line",
+      "type": "function",
+      "name": "player_line",
+      "filePath": "mmorpg_demo/src/dbcache/dbcache_main.cpp",
+      "summary": "player_line 是 mmorpg_demo/src/dbcache/dbcache_main.cpp 中的函数或方法，参与 dbcache_server 主实现，提供玩家登录、经验更新、好友持久化、玩家列表和手动/定时 flush。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "function",
+        "cpp"
+      ],
+      "id": "function:mmorpg_demo/src/dbcache/dbcache_main.cpp:flush_loop",
+      "type": "function",
+      "name": "flush_loop",
+      "filePath": "mmorpg_demo/src/dbcache/dbcache_main.cpp",
+      "summary": "flush_loop 是 mmorpg_demo/src/dbcache/dbcache_main.cpp 中的函数或方法，参与 dbcache_server 主实现，提供玩家登录、经验更新、好友持久化、玩家列表和手动/定时 flush。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "function",
+        "cpp"
+      ],
+      "id": "function:mmorpg_demo/src/dbcache/dbcache_main.cpp:handle_client",
+      "type": "function",
+      "name": "handle_client",
+      "filePath": "mmorpg_demo/src/dbcache/dbcache_main.cpp",
+      "summary": "handle_client 是 mmorpg_demo/src/dbcache/dbcache_main.cpp 中的函数或方法，参与 dbcache_server 主实现，提供玩家登录、经验更新、好友持久化、玩家列表和手动/定时 flush。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "function",
+        "cpp"
+      ],
+      "id": "function:mmorpg_demo/src/dbcache/dbcache_main.cpp:client_thread",
+      "type": "function",
+      "name": "client_thread",
+      "filePath": "mmorpg_demo/src/dbcache/dbcache_main.cpp",
+      "summary": "client_thread 是 mmorpg_demo/src/dbcache/dbcache_main.cpp 中的函数或方法，参与 dbcache_server 主实现，提供玩家登录、经验更新、好友持久化、玩家列表和手动/定时 flush。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "function",
+        "cpp"
+      ],
+      "id": "function:mmorpg_demo/src/dbcache/dbcache_main.cpp:main",
+      "type": "function",
+      "name": "main",
+      "filePath": "mmorpg_demo/src/dbcache/dbcache_main.cpp",
+      "summary": "main 是 mmorpg_demo/src/dbcache/dbcache_main.cpp 中的函数或方法，参与 dbcache_server 主实现，提供玩家登录、经验更新、好友持久化、玩家列表和手动/定时 flush。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "class",
+        "cpp"
+      ],
+      "id": "class:mmorpg_demo/src/dbcache/fastdb_cache.cpp:CachedPlayer",
+      "type": "class",
+      "name": "CachedPlayer",
+      "filePath": "mmorpg_demo/src/dbcache/fastdb_cache.cpp",
+      "summary": "CachedPlayer 是 mmorpg_demo/src/dbcache/fastdb_cache.cpp 中的类型/状态结构，参与 FastDB 缓存实现，处理玩家记录加载、更新、dirty 标记和批量写回 MySQL。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "class",
+        "cpp"
+      ],
+      "id": "class:mmorpg_demo/src/dbcache/fastdb_cache.cpp:DbThreadScope",
+      "type": "class",
+      "name": "DbThreadScope",
+      "filePath": "mmorpg_demo/src/dbcache/fastdb_cache.cpp",
+      "summary": "DbThreadScope 是 mmorpg_demo/src/dbcache/fastdb_cache.cpp 中的类型/状态结构，参与 FastDB 缓存实现，处理玩家记录加载、更新、dirty 标记和批量写回 MySQL。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "function",
+        "cpp"
+      ],
+      "id": "function:mmorpg_demo/src/dbcache/fastdb_cache.cpp:unix_now",
+      "type": "function",
+      "name": "unix_now",
+      "filePath": "mmorpg_demo/src/dbcache/fastdb_cache.cpp",
+      "summary": "unix_now 是 mmorpg_demo/src/dbcache/fastdb_cache.cpp 中的函数或方法，参与 FastDB 缓存实现，处理玩家记录加载、更新、dirty 标记和批量写回 MySQL。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "function",
+        "cpp"
+      ],
+      "id": "function:mmorpg_demo/src/dbcache/fastdb_cache.cpp:DbThreadScope",
+      "type": "function",
+      "name": "DbThreadScope",
+      "filePath": "mmorpg_demo/src/dbcache/fastdb_cache.cpp",
+      "summary": "DbThreadScope 是 mmorpg_demo/src/dbcache/fastdb_cache.cpp 中的函数或方法，参与 FastDB 缓存实现，处理玩家记录加载、更新、dirty 标记和批量写回 MySQL。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "function",
+        "cpp"
+      ],
+      "id": "function:mmorpg_demo/src/dbcache/fastdb_cache.cpp:open",
+      "type": "function",
+      "name": "open",
+      "filePath": "mmorpg_demo/src/dbcache/fastdb_cache.cpp",
+      "summary": "open 是 mmorpg_demo/src/dbcache/fastdb_cache.cpp 中的函数或方法，参与 FastDB 缓存实现，处理玩家记录加载、更新、dirty 标记和批量写回 MySQL。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "function",
+        "cpp"
+      ],
+      "id": "function:mmorpg_demo/src/dbcache/fastdb_cache.cpp:close",
+      "type": "function",
+      "name": "close",
+      "filePath": "mmorpg_demo/src/dbcache/fastdb_cache.cpp",
+      "summary": "close 是 mmorpg_demo/src/dbcache/fastdb_cache.cpp 中的函数或方法，参与 FastDB 缓存实现，处理玩家记录加载、更新、dirty 标记和批量写回 MySQL。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "function",
+        "cpp"
+      ],
+      "id": "function:mmorpg_demo/src/dbcache/fastdb_cache.cpp:find_locked",
+      "type": "function",
+      "name": "find_locked",
+      "filePath": "mmorpg_demo/src/dbcache/fastdb_cache.cpp",
+      "summary": "find_locked 是 mmorpg_demo/src/dbcache/fastdb_cache.cpp 中的函数或方法，参与 FastDB 缓存实现，处理玩家记录加载、更新、dirty 标记和批量写回 MySQL。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "function",
+        "cpp"
+      ],
+      "id": "function:mmorpg_demo/src/dbcache/fastdb_cache.cpp:upsert_locked",
+      "type": "function",
+      "name": "upsert_locked",
+      "filePath": "mmorpg_demo/src/dbcache/fastdb_cache.cpp",
+      "summary": "upsert_locked 是 mmorpg_demo/src/dbcache/fastdb_cache.cpp 中的函数或方法，参与 FastDB 缓存实现，处理玩家记录加载、更新、dirty 标记和批量写回 MySQL。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "function",
+        "cpp"
+      ],
+      "id": "function:mmorpg_demo/src/dbcache/fastdb_cache.cpp:login",
+      "type": "function",
+      "name": "login",
+      "filePath": "mmorpg_demo/src/dbcache/fastdb_cache.cpp",
+      "summary": "login 是 mmorpg_demo/src/dbcache/fastdb_cache.cpp 中的函数或方法，参与 FastDB 缓存实现，处理玩家记录加载、更新、dirty 标记和批量写回 MySQL。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "function",
+        "cpp"
+      ],
+      "id": "function:mmorpg_demo/src/dbcache/fastdb_cache.cpp:add_exp",
+      "type": "function",
+      "name": "add_exp",
+      "filePath": "mmorpg_demo/src/dbcache/fastdb_cache.cpp",
+      "summary": "add_exp 是 mmorpg_demo/src/dbcache/fastdb_cache.cpp 中的函数或方法，参与 FastDB 缓存实现，处理玩家记录加载、更新、dirty 标记和批量写回 MySQL。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "function",
+        "cpp"
+      ],
+      "id": "function:mmorpg_demo/src/dbcache/fastdb_cache.cpp:flush_dirty",
+      "type": "function",
+      "name": "flush_dirty",
+      "filePath": "mmorpg_demo/src/dbcache/fastdb_cache.cpp",
+      "summary": "flush_dirty 是 mmorpg_demo/src/dbcache/fastdb_cache.cpp 中的函数或方法，参与 FastDB 缓存实现，处理玩家记录加载、更新、dirty 标记和批量写回 MySQL。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "class",
+        "c"
+      ],
+      "id": "class:mmorpg_demo/src/dbcache/fastdb_cache.h:FastDbCache",
+      "type": "class",
+      "name": "FastDbCache",
+      "filePath": "mmorpg_demo/src/dbcache/fastdb_cache.h",
+      "summary": "FastDbCache 是 mmorpg_demo/src/dbcache/fastdb_cache.h 中的类型/状态结构，参与 项目源文件，参与 ACE/MySQL/FastDB MMORPG demo 的实现。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "class",
+        "cpp"
+      ],
+      "id": "class:mmorpg_demo/src/dbcache/mysql_store.cpp:Impl",
+      "type": "class",
+      "name": "Impl",
+      "filePath": "mmorpg_demo/src/dbcache/mysql_store.cpp",
+      "summary": "Impl 是 mmorpg_demo/src/dbcache/mysql_store.cpp 中的类型/状态结构，参与 MySQL 存储实现，创建 players/friendships 表并执行玩家与好友关系 SQL 操作。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "function",
+        "cpp"
+      ],
+      "id": "function:mmorpg_demo/src/dbcache/mysql_store.cpp:escape",
+      "type": "function",
+      "name": "escape",
+      "filePath": "mmorpg_demo/src/dbcache/mysql_store.cpp",
+      "summary": "escape 是 mmorpg_demo/src/dbcache/mysql_store.cpp 中的函数或方法，参与 MySQL 存储实现，创建 players/friendships 表并执行玩家与好友关系 SQL 操作。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "function",
+        "cpp"
+      ],
+      "id": "function:mmorpg_demo/src/dbcache/mysql_store.cpp:query",
+      "type": "function",
+      "name": "query",
+      "filePath": "mmorpg_demo/src/dbcache/mysql_store.cpp",
+      "summary": "query 是 mmorpg_demo/src/dbcache/mysql_store.cpp 中的函数或方法，参与 MySQL 存储实现，创建 players/friendships 表并执行玩家与好友关系 SQL 操作。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "function",
+        "cpp"
+      ],
+      "id": "function:mmorpg_demo/src/dbcache/mysql_store.cpp:connect_from_env",
+      "type": "function",
+      "name": "connect_from_env",
+      "filePath": "mmorpg_demo/src/dbcache/mysql_store.cpp",
+      "summary": "connect_from_env 是 mmorpg_demo/src/dbcache/mysql_store.cpp 中的函数或方法，参与 MySQL 存储实现，创建 players/friendships 表并执行玩家与好友关系 SQL 操作。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "function",
+        "cpp"
+      ],
+      "id": "function:mmorpg_demo/src/dbcache/mysql_store.cpp:ensure_schema",
+      "type": "function",
+      "name": "ensure_schema",
+      "filePath": "mmorpg_demo/src/dbcache/mysql_store.cpp",
+      "summary": "ensure_schema 是 mmorpg_demo/src/dbcache/mysql_store.cpp 中的函数或方法，参与 MySQL 存储实现，创建 players/friendships 表并执行玩家与好友关系 SQL 操作。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "function",
+        "cpp"
+      ],
+      "id": "function:mmorpg_demo/src/dbcache/mysql_store.cpp:load_or_create_player",
+      "type": "function",
+      "name": "load_or_create_player",
+      "filePath": "mmorpg_demo/src/dbcache/mysql_store.cpp",
+      "summary": "load_or_create_player 是 mmorpg_demo/src/dbcache/mysql_store.cpp 中的函数或方法，参与 MySQL 存储实现，创建 players/friendships 表并执行玩家与好友关系 SQL 操作。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "function",
+        "cpp"
+      ],
+      "id": "function:mmorpg_demo/src/dbcache/mysql_store.cpp:list_players",
+      "type": "function",
+      "name": "list_players",
+      "filePath": "mmorpg_demo/src/dbcache/mysql_store.cpp",
+      "summary": "list_players 是 mmorpg_demo/src/dbcache/mysql_store.cpp 中的函数或方法，参与 MySQL 存储实现，创建 players/friendships 表并执行玩家与好友关系 SQL 操作。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "function",
+        "cpp"
+      ],
+      "id": "function:mmorpg_demo/src/dbcache/mysql_store.cpp:player_exists",
+      "type": "function",
+      "name": "player_exists",
+      "filePath": "mmorpg_demo/src/dbcache/mysql_store.cpp",
+      "summary": "player_exists 是 mmorpg_demo/src/dbcache/mysql_store.cpp 中的函数或方法，参与 MySQL 存储实现，创建 players/friendships 表并执行玩家与好友关系 SQL 操作。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "function",
+        "cpp"
+      ],
+      "id": "function:mmorpg_demo/src/dbcache/mysql_store.cpp:save_player",
+      "type": "function",
+      "name": "save_player",
+      "filePath": "mmorpg_demo/src/dbcache/mysql_store.cpp",
+      "summary": "save_player 是 mmorpg_demo/src/dbcache/mysql_store.cpp 中的函数或方法，参与 MySQL 存储实现，创建 players/friendships 表并执行玩家与好友关系 SQL 操作。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "function",
+        "cpp"
+      ],
+      "id": "function:mmorpg_demo/src/dbcache/mysql_store.cpp:add_friendship",
+      "type": "function",
+      "name": "add_friendship",
+      "filePath": "mmorpg_demo/src/dbcache/mysql_store.cpp",
+      "summary": "add_friendship 是 mmorpg_demo/src/dbcache/mysql_store.cpp 中的函数或方法，参与 MySQL 存储实现，创建 players/friendships 表并执行玩家与好友关系 SQL 操作。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "function",
+        "cpp"
+      ],
+      "id": "function:mmorpg_demo/src/dbcache/mysql_store.cpp:are_friends",
+      "type": "function",
+      "name": "are_friends",
+      "filePath": "mmorpg_demo/src/dbcache/mysql_store.cpp",
+      "summary": "are_friends 是 mmorpg_demo/src/dbcache/mysql_store.cpp 中的函数或方法，参与 MySQL 存储实现，创建 players/friendships 表并执行玩家与好友关系 SQL 操作。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "function",
+        "cpp"
+      ],
+      "id": "function:mmorpg_demo/src/dbcache/mysql_store.cpp:list_friends",
+      "type": "function",
+      "name": "list_friends",
+      "filePath": "mmorpg_demo/src/dbcache/mysql_store.cpp",
+      "summary": "list_friends 是 mmorpg_demo/src/dbcache/mysql_store.cpp 中的函数或方法，参与 MySQL 存储实现，创建 players/friendships 表并执行玩家与好友关系 SQL 操作。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "class",
+        "c"
+      ],
+      "id": "class:mmorpg_demo/src/dbcache/mysql_store.h:MysqlStore",
+      "type": "class",
+      "name": "MysqlStore",
+      "filePath": "mmorpg_demo/src/dbcache/mysql_store.h",
+      "summary": "MysqlStore 是 mmorpg_demo/src/dbcache/mysql_store.h 中的类型/状态结构，参与 项目源文件，参与 ACE/MySQL/FastDB MMORPG demo 的实现。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "class",
+        "c"
+      ],
+      "id": "class:mmorpg_demo/src/dbcache/mysql_store.h:Impl",
+      "type": "class",
+      "name": "Impl",
+      "filePath": "mmorpg_demo/src/dbcache/mysql_store.h",
+      "summary": "Impl 是 mmorpg_demo/src/dbcache/mysql_store.h 中的类型/状态结构，参与 项目源文件，参与 ACE/MySQL/FastDB MMORPG demo 的实现。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "class",
+        "c"
+      ],
+      "id": "class:mmorpg_demo/src/dbcache/player_record.h:PlayerRecord",
+      "type": "class",
+      "name": "PlayerRecord",
+      "filePath": "mmorpg_demo/src/dbcache/player_record.h",
+      "summary": "PlayerRecord 是 mmorpg_demo/src/dbcache/player_record.h 中的类型/状态结构，参与 项目源文件，参与 ACE/MySQL/FastDB MMORPG demo 的实现。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "class",
+        "cpp"
+      ],
+      "id": "class:mmorpg_demo/src/game/game_main.cpp:Session",
+      "type": "class",
+      "name": "Session",
+      "filePath": "mmorpg_demo/src/game/game_main.cpp",
+      "summary": "Session 是 mmorpg_demo/src/game/game_main.cpp 中的类型/状态结构，参与 game_server 主实现，接受客户端连接，处理文本/JSON 命令，并把登录、好友、聊天和经验请求转发到 inter/dbcache。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "class",
+        "cpp"
+      ],
+      "id": "class:mmorpg_demo/src/game/game_main.cpp:State",
+      "type": "class",
+      "name": "State",
+      "filePath": "mmorpg_demo/src/game/game_main.cpp",
+      "summary": "State 是 mmorpg_demo/src/game/game_main.cpp 中的类型/状态结构，参与 game_server 主实现，接受客户端连接，处理文本/JSON 命令，并把登录、好友、聊天和经验请求转发到 inter/dbcache。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "class",
+        "cpp"
+      ],
+      "id": "class:mmorpg_demo/src/game/game_main.cpp:ClientArg",
+      "type": "class",
+      "name": "ClientArg",
+      "filePath": "mmorpg_demo/src/game/game_main.cpp",
+      "summary": "ClientArg 是 mmorpg_demo/src/game/game_main.cpp 中的类型/状态结构，参与 game_server 主实现，接受客户端连接，处理文本/JSON 命令，并把登录、好友、聊天和经验请求转发到 inter/dbcache。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "class",
+        "cpp"
+      ],
+      "id": "class:mmorpg_demo/src/game/game_main.cpp:InterArg",
+      "type": "class",
+      "name": "InterArg",
+      "filePath": "mmorpg_demo/src/game/game_main.cpp",
+      "summary": "InterArg 是 mmorpg_demo/src/game/game_main.cpp 中的类型/状态结构，参与 game_server 主实现，接受客户端连接，处理文本/JSON 命令，并把登录、好友、聊天和经验请求转发到 inter/dbcache。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "function",
+        "cpp"
+      ],
+      "id": "function:mmorpg_demo/src/game/game_main.cpp:safe_send",
+      "type": "function",
+      "name": "safe_send",
+      "filePath": "mmorpg_demo/src/game/game_main.cpp",
+      "summary": "safe_send 是 mmorpg_demo/src/game/game_main.cpp 中的函数或方法，参与 game_server 主实现，接受客户端连接，处理文本/JSON 命令，并把登录、好友、聊天和经验请求转发到 inter/dbcache。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "function",
+        "cpp"
+      ],
+      "id": "function:mmorpg_demo/src/game/game_main.cpp:json_escape",
+      "type": "function",
+      "name": "json_escape",
+      "filePath": "mmorpg_demo/src/game/game_main.cpp",
+      "summary": "json_escape 是 mmorpg_demo/src/game/game_main.cpp 中的函数或方法，参与 game_server 主实现，接受客户端连接，处理文本/JSON 命令，并把登录、好友、聊天和经验请求转发到 inter/dbcache。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "function",
+        "cpp"
+      ],
+      "id": "function:mmorpg_demo/src/game/game_main.cpp:json_string",
+      "type": "function",
+      "name": "json_string",
+      "filePath": "mmorpg_demo/src/game/game_main.cpp",
+      "summary": "json_string 是 mmorpg_demo/src/game/game_main.cpp 中的函数或方法，参与 game_server 主实现，接受客户端连接，处理文本/JSON 命令，并把登录、好友、聊天和经验请求转发到 inter/dbcache。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "function",
+        "cpp"
+      ],
+      "id": "function:mmorpg_demo/src/game/game_main.cpp:json_error",
+      "type": "function",
+      "name": "json_error",
+      "filePath": "mmorpg_demo/src/game/game_main.cpp",
+      "summary": "json_error 是 mmorpg_demo/src/game/game_main.cpp 中的函数或方法，参与 game_server 主实现，接受客户端连接，处理文本/JSON 命令，并把登录、好友、聊天和经验请求转发到 inter/dbcache。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "function",
+        "cpp"
+      ],
+      "id": "function:mmorpg_demo/src/game/game_main.cpp:json_ack",
+      "type": "function",
+      "name": "json_ack",
+      "filePath": "mmorpg_demo/src/game/game_main.cpp",
+      "summary": "json_ack 是 mmorpg_demo/src/game/game_main.cpp 中的函数或方法，参与 game_server 主实现，接受客户端连接，处理文本/JSON 命令，并把登录、好友、聊天和经验请求转发到 inter/dbcache。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "function",
+        "cpp"
+      ],
+      "id": "function:mmorpg_demo/src/game/game_main.cpp:skip_json_ws",
+      "type": "function",
+      "name": "skip_json_ws",
+      "filePath": "mmorpg_demo/src/game/game_main.cpp",
+      "summary": "skip_json_ws 是 mmorpg_demo/src/game/game_main.cpp 中的函数或方法，参与 game_server 主实现，接受客户端连接，处理文本/JSON 命令，并把登录、好友、聊天和经验请求转发到 inter/dbcache。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "function",
+        "cpp"
+      ],
+      "id": "function:mmorpg_demo/src/game/game_main.cpp:parse_json_string_value",
+      "type": "function",
+      "name": "parse_json_string_value",
+      "filePath": "mmorpg_demo/src/game/game_main.cpp",
+      "summary": "parse_json_string_value 是 mmorpg_demo/src/game/game_main.cpp 中的函数或方法，参与 game_server 主实现，接受客户端连接，处理文本/JSON 命令，并把登录、好友、聊天和经验请求转发到 inter/dbcache。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "function",
+        "cpp"
+      ],
+      "id": "function:mmorpg_demo/src/game/game_main.cpp:parse_json_bare_value",
+      "type": "function",
+      "name": "parse_json_bare_value",
+      "filePath": "mmorpg_demo/src/game/game_main.cpp",
+      "summary": "parse_json_bare_value 是 mmorpg_demo/src/game/game_main.cpp 中的函数或方法，参与 game_server 主实现，接受客户端连接，处理文本/JSON 命令，并把登录、好友、聊天和经验请求转发到 inter/dbcache。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "function",
+        "cpp"
+      ],
+      "id": "function:mmorpg_demo/src/game/game_main.cpp:parse_json_object",
+      "type": "function",
+      "name": "parse_json_object",
+      "filePath": "mmorpg_demo/src/game/game_main.cpp",
+      "summary": "parse_json_object 是 mmorpg_demo/src/game/game_main.cpp 中的函数或方法，参与 game_server 主实现，接受客户端连接，处理文本/JSON 命令，并把登录、好友、聊天和经验请求转发到 inter/dbcache。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "function",
+        "cpp"
+      ],
+      "id": "function:mmorpg_demo/src/game/game_main.cpp:json_field",
+      "type": "function",
+      "name": "json_field",
+      "filePath": "mmorpg_demo/src/game/game_main.cpp",
+      "summary": "json_field 是 mmorpg_demo/src/game/game_main.cpp 中的函数或方法，参与 game_server 主实现，接受客户端连接，处理文本/JSON 命令，并把登录、好友、聊天和经验请求转发到 inter/dbcache。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "function",
+        "cpp"
+      ],
+      "id": "function:mmorpg_demo/src/game/game_main.cpp:publish_online",
+      "type": "function",
+      "name": "publish_online",
+      "filePath": "mmorpg_demo/src/game/game_main.cpp",
+      "summary": "publish_online 是 mmorpg_demo/src/game/game_main.cpp 中的函数或方法，参与 game_server 主实现，接受客户端连接，处理文本/JSON 命令，并把登录、好友、聊天和经验请求转发到 inter/dbcache。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "function",
+        "cpp"
+      ],
+      "id": "function:mmorpg_demo/src/game/game_main.cpp:publish_offline",
+      "type": "function",
+      "name": "publish_offline",
+      "filePath": "mmorpg_demo/src/game/game_main.cpp",
+      "summary": "publish_offline 是 mmorpg_demo/src/game/game_main.cpp 中的函数或方法，参与 game_server 主实现，接受客户端连接，处理文本/JSON 命令，并把登录、好友、聊天和经验请求转发到 inter/dbcache。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "function",
+        "cpp"
+      ],
+      "id": "function:mmorpg_demo/src/game/game_main.cpp:login_player",
+      "type": "function",
+      "name": "login_player",
+      "filePath": "mmorpg_demo/src/game/game_main.cpp",
+      "summary": "login_player 是 mmorpg_demo/src/game/game_main.cpp 中的函数或方法，参与 game_server 主实现，接受客户端连接，处理文本/JSON 命令，并把登录、好友、聊天和经验请求转发到 inter/dbcache。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "function",
+        "cpp"
+      ],
+      "id": "function:mmorpg_demo/src/game/game_main.cpp:check_friend",
+      "type": "function",
+      "name": "check_friend",
+      "filePath": "mmorpg_demo/src/game/game_main.cpp",
+      "summary": "check_friend 是 mmorpg_demo/src/game/game_main.cpp 中的函数或方法，参与 game_server 主实现，接受客户端连接，处理文本/JSON 命令，并把登录、好友、聊天和经验请求转发到 inter/dbcache。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "function",
+        "cpp"
+      ],
+      "id": "function:mmorpg_demo/src/game/game_main.cpp:route_social",
+      "type": "function",
+      "name": "route_social",
+      "filePath": "mmorpg_demo/src/game/game_main.cpp",
+      "summary": "route_social 是 mmorpg_demo/src/game/game_main.cpp 中的函数或方法，参与 game_server 主实现，接受客户端连接，处理文本/JSON 命令，并把登录、好友、聊天和经验请求转发到 inter/dbcache。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "function",
+        "cpp"
+      ],
+      "id": "function:mmorpg_demo/src/game/game_main.cpp:add_exp",
+      "type": "function",
+      "name": "add_exp",
+      "filePath": "mmorpg_demo/src/game/game_main.cpp",
+      "summary": "add_exp 是 mmorpg_demo/src/game/game_main.cpp 中的函数或方法，参与 game_server 主实现，接受客户端连接，处理文本/JSON 命令，并把登录、好友、聊天和经验请求转发到 inter/dbcache。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "function",
+        "cpp"
+      ],
+      "id": "function:mmorpg_demo/src/game/game_main.cpp:friend_add",
+      "type": "function",
+      "name": "friend_add",
+      "filePath": "mmorpg_demo/src/game/game_main.cpp",
+      "summary": "friend_add 是 mmorpg_demo/src/game/game_main.cpp 中的函数或方法，参与 game_server 主实现，接受客户端连接，处理文本/JSON 命令，并把登录、好友、聊天和经验请求转发到 inter/dbcache。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "function",
+        "cpp"
+      ],
+      "id": "function:mmorpg_demo/src/game/game_main.cpp:friend_list",
+      "type": "function",
+      "name": "friend_list",
+      "filePath": "mmorpg_demo/src/game/game_main.cpp",
+      "summary": "friend_list 是 mmorpg_demo/src/game/game_main.cpp 中的函数或方法，参与 game_server 主实现，接受客户端连接，处理文本/JSON 命令，并把登录、好友、聊天和经验请求转发到 inter/dbcache。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "function",
+        "cpp"
+      ],
+      "id": "function:mmorpg_demo/src/game/game_main.cpp:json_login",
+      "type": "function",
+      "name": "json_login",
+      "filePath": "mmorpg_demo/src/game/game_main.cpp",
+      "summary": "json_login 是 mmorpg_demo/src/game/game_main.cpp 中的函数或方法，参与 game_server 主实现，接受客户端连接，处理文本/JSON 命令，并把登录、好友、聊天和经验请求转发到 inter/dbcache。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "function",
+        "cpp"
+      ],
+      "id": "function:mmorpg_demo/src/game/game_main.cpp:json_friend_add",
+      "type": "function",
+      "name": "json_friend_add",
+      "filePath": "mmorpg_demo/src/game/game_main.cpp",
+      "summary": "json_friend_add 是 mmorpg_demo/src/game/game_main.cpp 中的函数或方法，参与 game_server 主实现，接受客户端连接，处理文本/JSON 命令，并把登录、好友、聊天和经验请求转发到 inter/dbcache。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "class",
+        "cpp"
+      ],
+      "id": "class:mmorpg_demo/src/inter/inter_main.cpp:GameInfo",
+      "type": "class",
+      "name": "GameInfo",
+      "filePath": "mmorpg_demo/src/inter/inter_main.cpp",
+      "summary": "GameInfo 是 mmorpg_demo/src/inter/inter_main.cpp 中的类型/状态结构，参与 inter_server 主实现，维护在线路由和好友缓存，统一处理跨 game_server 的社交消息分发。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "class",
+        "cpp"
+      ],
+      "id": "class:mmorpg_demo/src/inter/inter_main.cpp:State",
+      "type": "class",
+      "name": "State",
+      "filePath": "mmorpg_demo/src/inter/inter_main.cpp",
+      "summary": "State 是 mmorpg_demo/src/inter/inter_main.cpp 中的类型/状态结构，参与 inter_server 主实现，维护在线路由和好友缓存，统一处理跨 game_server 的社交消息分发。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "class",
+        "cpp"
+      ],
+      "id": "class:mmorpg_demo/src/inter/inter_main.cpp:ClientArg",
+      "type": "class",
+      "name": "ClientArg",
+      "filePath": "mmorpg_demo/src/inter/inter_main.cpp",
+      "summary": "ClientArg 是 mmorpg_demo/src/inter/inter_main.cpp 中的类型/状态结构，参与 inter_server 主实现，维护在线路由和好友缓存，统一处理跨 game_server 的社交消息分发。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "function",
+        "cpp"
+      ],
+      "id": "function:mmorpg_demo/src/inter/inter_main.cpp:are_friends_locked",
+      "type": "function",
+      "name": "are_friends_locked",
+      "filePath": "mmorpg_demo/src/inter/inter_main.cpp",
+      "summary": "are_friends_locked 是 mmorpg_demo/src/inter/inter_main.cpp 中的函数或方法，参与 inter_server 主实现，维护在线路由和好友缓存，统一处理跨 game_server 的社交消息分发。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "function",
+        "cpp"
+      ],
+      "id": "function:mmorpg_demo/src/inter/inter_main.cpp:cache_friend_locked",
+      "type": "function",
+      "name": "cache_friend_locked",
+      "filePath": "mmorpg_demo/src/inter/inter_main.cpp",
+      "summary": "cache_friend_locked 是 mmorpg_demo/src/inter/inter_main.cpp 中的函数或方法，参与 inter_server 主实现，维护在线路由和好友缓存，统一处理跨 game_server 的社交消息分发。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "function",
+        "cpp"
+      ],
+      "id": "function:mmorpg_demo/src/inter/inter_main.cpp:route_to_game",
+      "type": "function",
+      "name": "route_to_game",
+      "filePath": "mmorpg_demo/src/inter/inter_main.cpp",
+      "summary": "route_to_game 是 mmorpg_demo/src/inter/inter_main.cpp 中的函数或方法，参与 inter_server 主实现，维护在线路由和好友缓存，统一处理跨 game_server 的社交消息分发。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "function",
+        "cpp"
+      ],
+      "id": "function:mmorpg_demo/src/inter/inter_main.cpp:add_friend",
+      "type": "function",
+      "name": "add_friend",
+      "filePath": "mmorpg_demo/src/inter/inter_main.cpp",
+      "summary": "add_friend 是 mmorpg_demo/src/inter/inter_main.cpp 中的函数或方法，参与 inter_server 主实现，维护在线路由和好友缓存，统一处理跨 game_server 的社交消息分发。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "function",
+        "cpp"
+      ],
+      "id": "function:mmorpg_demo/src/inter/inter_main.cpp:list_friends",
+      "type": "function",
+      "name": "list_friends",
+      "filePath": "mmorpg_demo/src/inter/inter_main.cpp",
+      "summary": "list_friends 是 mmorpg_demo/src/inter/inter_main.cpp 中的函数或方法，参与 inter_server 主实现，维护在线路由和好友缓存，统一处理跨 game_server 的社交消息分发。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "function",
+        "cpp"
+      ],
+      "id": "function:mmorpg_demo/src/inter/inter_main.cpp:is_friend",
+      "type": "function",
+      "name": "is_friend",
+      "filePath": "mmorpg_demo/src/inter/inter_main.cpp",
+      "summary": "is_friend 是 mmorpg_demo/src/inter/inter_main.cpp 中的函数或方法，参与 inter_server 主实现，维护在线路由和好友缓存，统一处理跨 game_server 的社交消息分发。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "function",
+        "cpp"
+      ],
+      "id": "function:mmorpg_demo/src/inter/inter_main.cpp:handle_client",
+      "type": "function",
+      "name": "handle_client",
+      "filePath": "mmorpg_demo/src/inter/inter_main.cpp",
+      "summary": "handle_client 是 mmorpg_demo/src/inter/inter_main.cpp 中的函数或方法，参与 inter_server 主实现，维护在线路由和好友缓存，统一处理跨 game_server 的社交消息分发。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "function",
+        "cpp"
+      ],
+      "id": "function:mmorpg_demo/src/inter/inter_main.cpp:client_thread",
+      "type": "function",
+      "name": "client_thread",
+      "filePath": "mmorpg_demo/src/inter/inter_main.cpp",
+      "summary": "client_thread 是 mmorpg_demo/src/inter/inter_main.cpp 中的函数或方法，参与 inter_server 主实现，维护在线路由和好友缓存，统一处理跨 game_server 的社交消息分发。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "function",
+        "cpp"
+      ],
+      "id": "function:mmorpg_demo/src/inter/inter_main.cpp:main",
+      "type": "function",
+      "name": "main",
+      "filePath": "mmorpg_demo/src/inter/inter_main.cpp",
+      "summary": "main 是 mmorpg_demo/src/inter/inter_main.cpp 中的函数或方法，参与 inter_server 主实现，维护在线路由和好友缓存，统一处理跨 game_server 的社交消息分发。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "function",
+        "cpp"
+      ],
+      "id": "function:mmorpg_demo/src/plain_client/plain_json_client.cpp:trim",
+      "type": "function",
+      "name": "trim",
+      "filePath": "mmorpg_demo/src/plain_client/plain_json_client.cpp",
+      "summary": "trim 是 mmorpg_demo/src/plain_client/plain_json_client.cpp 中的函数或方法，参与 不依赖 ACE 的 WinSock JSON 控制台客户端，用于脚本化测试 game_server 的 JSON 协议。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "function",
+        "cpp"
+      ],
+      "id": "function:mmorpg_demo/src/plain_client/plain_json_client.cpp:parse_int",
+      "type": "function",
+      "name": "parse_int",
+      "filePath": "mmorpg_demo/src/plain_client/plain_json_client.cpp",
+      "summary": "parse_int 是 mmorpg_demo/src/plain_client/plain_json_client.cpp 中的函数或方法，参与 不依赖 ACE 的 WinSock JSON 控制台客户端，用于脚本化测试 game_server 的 JSON 协议。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "function",
+        "cpp"
+      ],
+      "id": "function:mmorpg_demo/src/plain_client/plain_json_client.cpp:json_escape",
+      "type": "function",
+      "name": "json_escape",
+      "filePath": "mmorpg_demo/src/plain_client/plain_json_client.cpp",
+      "summary": "json_escape 是 mmorpg_demo/src/plain_client/plain_json_client.cpp 中的函数或方法，参与 不依赖 ACE 的 WinSock JSON 控制台客户端，用于脚本化测试 game_server 的 JSON 协议。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "function",
+        "cpp"
+      ],
+      "id": "function:mmorpg_demo/src/plain_client/plain_json_client.cpp:json_string",
+      "type": "function",
+      "name": "json_string",
+      "filePath": "mmorpg_demo/src/plain_client/plain_json_client.cpp",
+      "summary": "json_string 是 mmorpg_demo/src/plain_client/plain_json_client.cpp 中的函数或方法，参与 不依赖 ACE 的 WinSock JSON 控制台客户端，用于脚本化测试 game_server 的 JSON 协议。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "function",
+        "cpp"
+      ],
+      "id": "function:mmorpg_demo/src/plain_client/plain_json_client.cpp:get_json_field",
+      "type": "function",
+      "name": "get_json_field",
+      "filePath": "mmorpg_demo/src/plain_client/plain_json_client.cpp",
+      "summary": "get_json_field 是 mmorpg_demo/src/plain_client/plain_json_client.cpp 中的函数或方法，参与 不依赖 ACE 的 WinSock JSON 控制台客户端，用于脚本化测试 game_server 的 JSON 协议。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "function",
+        "cpp"
+      ],
+      "id": "function:mmorpg_demo/src/plain_client/plain_json_client.cpp:send_line",
+      "type": "function",
+      "name": "send_line",
+      "filePath": "mmorpg_demo/src/plain_client/plain_json_client.cpp",
+      "summary": "send_line 是 mmorpg_demo/src/plain_client/plain_json_client.cpp 中的函数或方法，参与 不依赖 ACE 的 WinSock JSON 控制台客户端，用于脚本化测试 game_server 的 JSON 协议。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "function",
+        "cpp"
+      ],
+      "id": "function:mmorpg_demo/src/plain_client/plain_json_client.cpp:recv_line",
+      "type": "function",
+      "name": "recv_line",
+      "filePath": "mmorpg_demo/src/plain_client/plain_json_client.cpp",
+      "summary": "recv_line 是 mmorpg_demo/src/plain_client/plain_json_client.cpp 中的函数或方法，参与 不依赖 ACE 的 WinSock JSON 控制台客户端，用于脚本化测试 game_server 的 JSON 协议。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "function",
+        "cpp"
+      ],
+      "id": "function:mmorpg_demo/src/plain_client/plain_json_client.cpp:make_login",
+      "type": "function",
+      "name": "make_login",
+      "filePath": "mmorpg_demo/src/plain_client/plain_json_client.cpp",
+      "summary": "make_login 是 mmorpg_demo/src/plain_client/plain_json_client.cpp 中的函数或方法，参与 不依赖 ACE 的 WinSock JSON 控制台客户端，用于脚本化测试 game_server 的 JSON 协议。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "function",
+        "cpp"
+      ],
+      "id": "function:mmorpg_demo/src/plain_client/plain_json_client.cpp:make_list_players",
+      "type": "function",
+      "name": "make_list_players",
+      "filePath": "mmorpg_demo/src/plain_client/plain_json_client.cpp",
+      "summary": "make_list_players 是 mmorpg_demo/src/plain_client/plain_json_client.cpp 中的函数或方法，参与 不依赖 ACE 的 WinSock JSON 控制台客户端，用于脚本化测试 game_server 的 JSON 协议。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "function",
+        "cpp"
+      ],
+      "id": "function:mmorpg_demo/src/plain_client/plain_json_client.cpp:make_friend_add",
+      "type": "function",
+      "name": "make_friend_add",
+      "filePath": "mmorpg_demo/src/plain_client/plain_json_client.cpp",
+      "summary": "make_friend_add 是 mmorpg_demo/src/plain_client/plain_json_client.cpp 中的函数或方法，参与 不依赖 ACE 的 WinSock JSON 控制台客户端，用于脚本化测试 game_server 的 JSON 协议。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "function",
+        "cpp"
+      ],
+      "id": "function:mmorpg_demo/src/plain_client/plain_json_client.cpp:make_friend_list",
+      "type": "function",
+      "name": "make_friend_list",
+      "filePath": "mmorpg_demo/src/plain_client/plain_json_client.cpp",
+      "summary": "make_friend_list 是 mmorpg_demo/src/plain_client/plain_json_client.cpp 中的函数或方法，参与 不依赖 ACE 的 WinSock JSON 控制台客户端，用于脚本化测试 game_server 的 JSON 协议。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "function",
+        "cpp"
+      ],
+      "id": "function:mmorpg_demo/src/plain_client/plain_json_client.cpp:make_say",
+      "type": "function",
+      "name": "make_say",
+      "filePath": "mmorpg_demo/src/plain_client/plain_json_client.cpp",
+      "summary": "make_say 是 mmorpg_demo/src/plain_client/plain_json_client.cpp 中的函数或方法，参与 不依赖 ACE 的 WinSock JSON 控制台客户端，用于脚本化测试 game_server 的 JSON 协议。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "function",
+        "cpp"
+      ],
+      "id": "function:mmorpg_demo/src/plain_client/plain_json_client.cpp:make_exp",
+      "type": "function",
+      "name": "make_exp",
+      "filePath": "mmorpg_demo/src/plain_client/plain_json_client.cpp",
+      "summary": "make_exp 是 mmorpg_demo/src/plain_client/plain_json_client.cpp 中的函数或方法，参与 不依赖 ACE 的 WinSock JSON 控制台客户端，用于脚本化测试 game_server 的 JSON 协议。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "function",
+        "cpp"
+      ],
+      "id": "function:mmorpg_demo/src/plain_client/plain_json_client.cpp:print_help",
+      "type": "function",
+      "name": "print_help",
+      "filePath": "mmorpg_demo/src/plain_client/plain_json_client.cpp",
+      "summary": "print_help 是 mmorpg_demo/src/plain_client/plain_json_client.cpp 中的函数或方法，参与 不依赖 ACE 的 WinSock JSON 控制台客户端，用于脚本化测试 game_server 的 JSON 协议。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "function",
+        "cpp"
+      ],
+      "id": "function:mmorpg_demo/src/plain_client/plain_json_client.cpp:send_interactive",
+      "type": "function",
+      "name": "send_interactive",
+      "filePath": "mmorpg_demo/src/plain_client/plain_json_client.cpp",
+      "summary": "send_interactive 是 mmorpg_demo/src/plain_client/plain_json_client.cpp 中的函数或方法，参与 不依赖 ACE 的 WinSock JSON 控制台客户端，用于脚本化测试 game_server 的 JSON 协议。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "function",
+        "cpp"
+      ],
+      "id": "function:mmorpg_demo/src/plain_client/plain_json_client.cpp:main",
+      "type": "function",
+      "name": "main",
+      "filePath": "mmorpg_demo/src/plain_client/plain_json_client.cpp",
+      "summary": "main 是 mmorpg_demo/src/plain_client/plain_json_client.cpp 中的函数或方法，参与 不依赖 ACE 的 WinSock JSON 控制台客户端，用于脚本化测试 game_server 的 JSON 协议。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "function",
+        "cpp"
+      ],
+      "id": "function:mmorpg_demo/src/plain_client/plain_json_client.cpp:receiver",
+      "type": "function",
+      "name": "receiver",
+      "filePath": "mmorpg_demo/src/plain_client/plain_json_client.cpp",
+      "summary": "receiver 是 mmorpg_demo/src/plain_client/plain_json_client.cpp 中的函数或方法，参与 不依赖 ACE 的 WinSock JSON 控制台客户端，用于脚本化测试 game_server 的 JSON 协议。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "module",
+        "architecture"
+      ],
+      "id": "module:demo_common",
+      "type": "module",
+      "name": "demo_common",
+      "summary": "共享库，提供 common.cpp/common.h 中的网络、日志和解析工具。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "service",
+        "architecture"
+      ],
+      "id": "service:game_server",
+      "type": "service",
+      "name": "game_server",
+      "summary": "游戏服进程，监听客户端端口 5001/5002，处理登录、好友、聊天、经验和 JSON line 协议。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "service",
+        "architecture"
+      ],
+      "id": "service:inter_server",
+      "type": "service",
+      "name": "inter_server",
+      "summary": "跨服社交和路由进程，监听 7000，维护在线 game_server 与好友缓存。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "service",
+        "architecture"
+      ],
+      "id": "service:dbcache_server",
+      "type": "service",
+      "name": "dbcache_server",
+      "summary": "缓存与持久化进程，监听 9000，使用 FastDB 缓存玩家并写回 MySQL。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "service",
+        "architecture"
+      ],
+      "id": "service:game_client",
+      "type": "service",
+      "name": "game_client",
+      "summary": "Win32 GUI 客户端，连接 game_server 进行登录、发现玩家、好友和聊天。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "service",
+        "architecture"
+      ],
+      "id": "service:plain_json_client",
+      "type": "service",
+      "name": "plain_json_client",
+      "summary": "轻量 WinSock JSON 客户端，用于无 ACE 的协议验证和脚本化测试。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "resource",
+        "architecture"
+      ],
+      "id": "resource:ACE",
+      "type": "resource",
+      "name": "ACE",
+      "summary": "ACE 网络和线程库，为服务端/GUI 客户端提供 socket、acceptor、thread manager 和 mutex。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "resource",
+        "architecture"
+      ],
+      "id": "resource:FastDB",
+      "type": "resource",
+      "name": "FastDB",
+      "summary": "本地内存/文件缓存，保存玩家记录并标记 dirty 后批量 flush。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "resource",
+        "architecture"
+      ],
+      "id": "resource:MySQL",
+      "type": "resource",
+      "name": "MySQL",
+      "summary": "持久化数据库，保存玩家基础数据和双向好友关系。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "schema",
+        "architecture"
+      ],
+      "id": "schema:json-line-protocol",
+      "type": "schema",
+      "name": "JSON line protocol",
+      "summary": "game_server 支持的 JSON 行协议，覆盖 login、list_players、friend_add、friend_list、say。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "table",
+        "architecture"
+      ],
+      "id": "table:players",
+      "type": "table",
+      "name": "players",
+      "summary": "MySQL 玩家表，保存 name、level、exp 和 updated_at。",
+      "complexity": "moderate"
+    },
+    {
+      "tags": [
+        "table",
+        "architecture"
+      ],
+      "id": "table:friendships",
+      "type": "table",
+      "name": "friendships",
+      "summary": "MySQL 好友关系表，以 player_name/friend_name 双向存储好友边。",
+      "complexity": "moderate"
+    }
+  ],
+  "edges": [
+    {
+      "source": "document:mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs",
+      "target": "class:mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs:UnityJsonTcpClientExample",
+      "type": "contains",
+      "label": "UnityJsonTcpClientExample.cs contains UnityJsonTcpClientExample",
+      "weight": 1
+    },
+    {
+      "source": "document:mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs",
+      "target": "class:mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs:LoginRequest",
+      "type": "contains",
+      "label": "UnityJsonTcpClientExample.cs contains LoginRequest",
+      "weight": 1
+    },
+    {
+      "source": "document:mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs",
+      "target": "class:mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs:ListPlayersRequest",
+      "type": "contains",
+      "label": "UnityJsonTcpClientExample.cs contains ListPlayersRequest",
+      "weight": 1
+    },
+    {
+      "source": "document:mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs",
+      "target": "class:mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs:FriendAddRequest",
+      "type": "contains",
+      "label": "UnityJsonTcpClientExample.cs contains FriendAddRequest",
+      "weight": 1
+    },
+    {
+      "source": "document:mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs",
+      "target": "class:mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs:FriendListRequest",
+      "type": "contains",
+      "label": "UnityJsonTcpClientExample.cs contains FriendListRequest",
+      "weight": 1
+    },
+    {
+      "source": "document:mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs",
+      "target": "class:mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs:SayRequest",
+      "type": "contains",
+      "label": "UnityJsonTcpClientExample.cs contains SayRequest",
+      "weight": 1
+    },
+    {
+      "source": "document:mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs",
+      "target": "class:mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs:QuitRequest",
+      "type": "contains",
+      "label": "UnityJsonTcpClientExample.cs contains QuitRequest",
+      "weight": 1
+    },
+    {
+      "source": "document:mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs",
+      "target": "class:mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs:PlayerInfo",
+      "type": "contains",
+      "label": "UnityJsonTcpClientExample.cs contains PlayerInfo",
+      "weight": 1
+    },
+    {
+      "source": "document:mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs",
+      "target": "class:mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs:ServerEnvelope",
+      "type": "contains",
+      "label": "UnityJsonTcpClientExample.cs contains ServerEnvelope",
+      "weight": 1
+    },
+    {
+      "source": "document:mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs",
+      "target": "function:mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs:ConnectAsync",
+      "type": "contains",
+      "label": "UnityJsonTcpClientExample.cs contains ConnectAsync",
+      "weight": 1
+    },
+    {
+      "source": "document:mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs",
+      "target": "function:mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs:LoginAsync",
+      "type": "contains",
+      "label": "UnityJsonTcpClientExample.cs contains LoginAsync",
+      "weight": 1
+    },
+    {
+      "source": "document:mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs",
+      "target": "function:mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs:ListPlayersAsync",
+      "type": "contains",
+      "label": "UnityJsonTcpClientExample.cs contains ListPlayersAsync",
+      "weight": 1
+    },
+    {
+      "source": "document:mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs",
+      "target": "function:mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs:AddFriendAsync",
+      "type": "contains",
+      "label": "UnityJsonTcpClientExample.cs contains AddFriendAsync",
+      "weight": 1
+    },
+    {
+      "source": "document:mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs",
+      "target": "function:mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs:FriendListAsync",
+      "type": "contains",
+      "label": "UnityJsonTcpClientExample.cs contains FriendListAsync",
+      "weight": 1
+    },
+    {
+      "source": "document:mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs",
+      "target": "function:mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs:SayAsync",
+      "type": "contains",
+      "label": "UnityJsonTcpClientExample.cs contains SayAsync",
+      "weight": 1
+    },
+    {
+      "source": "document:mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs",
+      "target": "function:mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs:DisconnectAsync",
+      "type": "contains",
+      "label": "UnityJsonTcpClientExample.cs contains DisconnectAsync",
+      "weight": 1
+    },
+    {
+      "source": "document:mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs",
+      "target": "function:mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs:ReceiveLoopAsync",
+      "type": "contains",
+      "label": "UnityJsonTcpClientExample.cs contains ReceiveLoopAsync",
+      "weight": 1
+    },
+    {
+      "source": "document:mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs",
+      "target": "function:mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs:OnDestroy",
+      "type": "contains",
+      "label": "UnityJsonTcpClientExample.cs contains OnDestroy",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/client/client_main.cpp",
+      "target": "file:mmorpg_demo/src/common/common.h",
+      "type": "imports",
+      "label": "includes common/common.h",
+      "weight": 0.7
+    },
+    {
+      "source": "file:mmorpg_demo/src/client/client_main.cpp",
+      "target": "class:mmorpg_demo/src/client/client_main.cpp:ClientState",
+      "type": "contains",
+      "label": "client_main.cpp contains ClientState",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/client/client_main.cpp",
+      "target": "function:mmorpg_demo/src/client/client_main.cpp:win_error_text",
+      "type": "contains",
+      "label": "client_main.cpp contains win_error_text",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/client/client_main.cpp",
+      "target": "function:mmorpg_demo/src/client/client_main.cpp:file_log",
+      "type": "contains",
+      "label": "client_main.cpp contains file_log",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/client/client_main.cpp",
+      "target": "function:mmorpg_demo/src/client/client_main.cpp:init_client_log",
+      "type": "contains",
+      "label": "client_main.cpp contains init_client_log",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/client/client_main.cpp",
+      "target": "function:mmorpg_demo/src/client/client_main.cpp:append_log",
+      "type": "contains",
+      "label": "client_main.cpp contains append_log",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/client/client_main.cpp",
+      "target": "function:mmorpg_demo/src/client/client_main.cpp:send_cmd",
+      "type": "contains",
+      "label": "client_main.cpp contains send_cmd",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/client/client_main.cpp",
+      "target": "function:mmorpg_demo/src/client/client_main.cpp:request_friend_list",
+      "type": "contains",
+      "label": "client_main.cpp contains request_friend_list",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/client/client_main.cpp",
+      "target": "function:mmorpg_demo/src/client/client_main.cpp:update_friend_list",
+      "type": "contains",
+      "label": "client_main.cpp contains update_friend_list",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/client/client_main.cpp",
+      "target": "function:mmorpg_demo/src/client/client_main.cpp:handle_server_line",
+      "type": "contains",
+      "label": "client_main.cpp contains handle_server_line",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/client/client_main.cpp",
+      "target": "function:mmorpg_demo/src/client/client_main.cpp:recv_thread",
+      "type": "contains",
+      "label": "client_main.cpp contains recv_thread",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/client/client_main.cpp",
+      "target": "function:mmorpg_demo/src/client/client_main.cpp:do_login",
+      "type": "contains",
+      "label": "client_main.cpp contains do_login",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/client/client_main.cpp",
+      "target": "function:mmorpg_demo/src/client/client_main.cpp:fetch_server_players",
+      "type": "contains",
+      "label": "client_main.cpp contains fetch_server_players",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/client/client_main.cpp",
+      "target": "function:mmorpg_demo/src/client/client_main.cpp:selected_player_name",
+      "type": "contains",
+      "label": "client_main.cpp contains selected_player_name",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/client/client_main.cpp",
+      "target": "function:mmorpg_demo/src/client/client_main.cpp:add_selected_player",
+      "type": "contains",
+      "label": "client_main.cpp contains add_selected_player",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/client/client_main.cpp",
+      "target": "function:mmorpg_demo/src/client/client_main.cpp:discover_wnd_proc",
+      "type": "contains",
+      "label": "client_main.cpp contains discover_wnd_proc",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/client/client_main.cpp",
+      "target": "function:mmorpg_demo/src/client/client_main.cpp:choose_friend_for_chat",
+      "type": "contains",
+      "label": "client_main.cpp contains choose_friend_for_chat",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/client/client_main.cpp",
+      "target": "function:mmorpg_demo/src/client/client_main.cpp:send_chat",
+      "type": "contains",
+      "label": "client_main.cpp contains send_chat",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/client/client_main.cpp",
+      "target": "function:mmorpg_demo/src/client/client_main.cpp:main_wnd_proc",
+      "type": "contains",
+      "label": "client_main.cpp contains main_wnd_proc",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/client/client_main.cpp",
+      "target": "function:mmorpg_demo/src/client/client_main.cpp:WinMain",
+      "type": "contains",
+      "label": "client_main.cpp contains WinMain",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/common/common.cpp",
+      "target": "file:mmorpg_demo/src/common/common.h",
+      "type": "imports",
+      "label": "includes common.h",
+      "weight": 0.7
+    },
+    {
+      "source": "file:mmorpg_demo/src/common/common.cpp",
+      "target": "function:mmorpg_demo/src/common/common.cpp:trim",
+      "type": "contains",
+      "label": "common.cpp contains trim",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/common/common.cpp",
+      "target": "function:mmorpg_demo/src/common/common.cpp:split_ws",
+      "type": "contains",
+      "label": "common.cpp contains split_ws",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/common/common.cpp",
+      "target": "function:mmorpg_demo/src/common/common.cpp:join_from",
+      "type": "contains",
+      "label": "common.cpp contains join_from",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/common/common.cpp",
+      "target": "function:mmorpg_demo/src/common/common.cpp:now_text",
+      "type": "contains",
+      "label": "common.cpp contains now_text",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/common/common.cpp",
+      "target": "function:mmorpg_demo/src/common/common.cpp:log",
+      "type": "contains",
+      "label": "common.cpp contains log",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/common/common.cpp",
+      "target": "function:mmorpg_demo/src/common/common.cpp:send_line",
+      "type": "contains",
+      "label": "common.cpp contains send_line",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/common/common.cpp",
+      "target": "function:mmorpg_demo/src/common/common.cpp:recv_line",
+      "type": "contains",
+      "label": "common.cpp contains recv_line",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/common/common.cpp",
+      "target": "function:mmorpg_demo/src/common/common.cpp:request_line",
+      "type": "contains",
+      "label": "common.cpp contains request_line",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/common/common.cpp",
+      "target": "function:mmorpg_demo/src/common/common.cpp:parse_int",
+      "type": "contains",
+      "label": "common.cpp contains parse_int",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/common/common.cpp",
+      "target": "function:mmorpg_demo/src/common/common.cpp:parse_endpoint",
+      "type": "contains",
+      "label": "common.cpp contains parse_endpoint",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/common/common.h",
+      "target": "class:mmorpg_demo/src/common/common.h:Endpoint",
+      "type": "contains",
+      "label": "common.h contains Endpoint",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/dbcache/dbcache_main.cpp",
+      "target": "file:mmorpg_demo/src/common/common.h",
+      "type": "imports",
+      "label": "includes common.h",
+      "weight": 0.7
+    },
+    {
+      "source": "file:mmorpg_demo/src/dbcache/dbcache_main.cpp",
+      "target": "file:mmorpg_demo/src/dbcache/fastdb_cache.h",
+      "type": "imports",
+      "label": "includes fastdb_cache.h",
+      "weight": 0.7
+    },
+    {
+      "source": "file:mmorpg_demo/src/dbcache/dbcache_main.cpp",
+      "target": "class:mmorpg_demo/src/dbcache/dbcache_main.cpp:State",
+      "type": "contains",
+      "label": "dbcache_main.cpp contains State",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/dbcache/dbcache_main.cpp",
+      "target": "class:mmorpg_demo/src/dbcache/dbcache_main.cpp:ClientArg",
+      "type": "contains",
+      "label": "dbcache_main.cpp contains ClientArg",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/dbcache/dbcache_main.cpp",
+      "target": "function:mmorpg_demo/src/dbcache/dbcache_main.cpp:player_line",
+      "type": "contains",
+      "label": "dbcache_main.cpp contains player_line",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/dbcache/dbcache_main.cpp",
+      "target": "function:mmorpg_demo/src/dbcache/dbcache_main.cpp:flush_loop",
+      "type": "contains",
+      "label": "dbcache_main.cpp contains flush_loop",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/dbcache/dbcache_main.cpp",
+      "target": "function:mmorpg_demo/src/dbcache/dbcache_main.cpp:handle_client",
+      "type": "contains",
+      "label": "dbcache_main.cpp contains handle_client",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/dbcache/dbcache_main.cpp",
+      "target": "function:mmorpg_demo/src/dbcache/dbcache_main.cpp:client_thread",
+      "type": "contains",
+      "label": "dbcache_main.cpp contains client_thread",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/dbcache/dbcache_main.cpp",
+      "target": "function:mmorpg_demo/src/dbcache/dbcache_main.cpp:main",
+      "type": "contains",
+      "label": "dbcache_main.cpp contains main",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/dbcache/fastdb_cache.cpp",
+      "target": "file:mmorpg_demo/src/dbcache/fastdb_cache.h",
+      "type": "imports",
+      "label": "includes fastdb_cache.h",
+      "weight": 0.7
+    },
+    {
+      "source": "file:mmorpg_demo/src/dbcache/fastdb_cache.cpp",
+      "target": "file:mmorpg_demo/src/common/common.h",
+      "type": "imports",
+      "label": "includes common.h",
+      "weight": 0.7
+    },
+    {
+      "source": "file:mmorpg_demo/src/dbcache/fastdb_cache.cpp",
+      "target": "class:mmorpg_demo/src/dbcache/fastdb_cache.cpp:CachedPlayer",
+      "type": "contains",
+      "label": "fastdb_cache.cpp contains CachedPlayer",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/dbcache/fastdb_cache.cpp",
+      "target": "class:mmorpg_demo/src/dbcache/fastdb_cache.cpp:DbThreadScope",
+      "type": "contains",
+      "label": "fastdb_cache.cpp contains DbThreadScope",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/dbcache/fastdb_cache.cpp",
+      "target": "function:mmorpg_demo/src/dbcache/fastdb_cache.cpp:unix_now",
+      "type": "contains",
+      "label": "fastdb_cache.cpp contains unix_now",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/dbcache/fastdb_cache.cpp",
+      "target": "function:mmorpg_demo/src/dbcache/fastdb_cache.cpp:DbThreadScope",
+      "type": "contains",
+      "label": "fastdb_cache.cpp contains DbThreadScope",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/dbcache/fastdb_cache.cpp",
+      "target": "function:mmorpg_demo/src/dbcache/fastdb_cache.cpp:open",
+      "type": "contains",
+      "label": "fastdb_cache.cpp contains open",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/dbcache/fastdb_cache.cpp",
+      "target": "function:mmorpg_demo/src/dbcache/fastdb_cache.cpp:close",
+      "type": "contains",
+      "label": "fastdb_cache.cpp contains close",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/dbcache/fastdb_cache.cpp",
+      "target": "function:mmorpg_demo/src/dbcache/fastdb_cache.cpp:find_locked",
+      "type": "contains",
+      "label": "fastdb_cache.cpp contains find_locked",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/dbcache/fastdb_cache.cpp",
+      "target": "function:mmorpg_demo/src/dbcache/fastdb_cache.cpp:upsert_locked",
+      "type": "contains",
+      "label": "fastdb_cache.cpp contains upsert_locked",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/dbcache/fastdb_cache.cpp",
+      "target": "function:mmorpg_demo/src/dbcache/fastdb_cache.cpp:login",
+      "type": "contains",
+      "label": "fastdb_cache.cpp contains login",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/dbcache/fastdb_cache.cpp",
+      "target": "function:mmorpg_demo/src/dbcache/fastdb_cache.cpp:add_exp",
+      "type": "contains",
+      "label": "fastdb_cache.cpp contains add_exp",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/dbcache/fastdb_cache.cpp",
+      "target": "function:mmorpg_demo/src/dbcache/fastdb_cache.cpp:flush_dirty",
+      "type": "contains",
+      "label": "fastdb_cache.cpp contains flush_dirty",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/dbcache/fastdb_cache.h",
+      "target": "file:mmorpg_demo/src/dbcache/mysql_store.h",
+      "type": "imports",
+      "label": "includes mysql_store.h",
+      "weight": 0.7
+    },
+    {
+      "source": "file:mmorpg_demo/src/dbcache/fastdb_cache.h",
+      "target": "file:mmorpg_demo/src/dbcache/player_record.h",
+      "type": "imports",
+      "label": "includes player_record.h",
+      "weight": 0.7
+    },
+    {
+      "source": "file:mmorpg_demo/src/dbcache/fastdb_cache.h",
+      "target": "class:mmorpg_demo/src/dbcache/fastdb_cache.h:FastDbCache",
+      "type": "contains",
+      "label": "fastdb_cache.h contains FastDbCache",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/dbcache/mysql_store.cpp",
+      "target": "file:mmorpg_demo/src/dbcache/mysql_store.h",
+      "type": "imports",
+      "label": "includes mysql_store.h",
+      "weight": 0.7
+    },
+    {
+      "source": "file:mmorpg_demo/src/dbcache/mysql_store.cpp",
+      "target": "file:mmorpg_demo/src/common/common.h",
+      "type": "imports",
+      "label": "includes common.h",
+      "weight": 0.7
+    },
+    {
+      "source": "file:mmorpg_demo/src/dbcache/mysql_store.cpp",
+      "target": "class:mmorpg_demo/src/dbcache/mysql_store.cpp:Impl",
+      "type": "contains",
+      "label": "mysql_store.cpp contains Impl",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/dbcache/mysql_store.cpp",
+      "target": "function:mmorpg_demo/src/dbcache/mysql_store.cpp:escape",
+      "type": "contains",
+      "label": "mysql_store.cpp contains escape",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/dbcache/mysql_store.cpp",
+      "target": "function:mmorpg_demo/src/dbcache/mysql_store.cpp:query",
+      "type": "contains",
+      "label": "mysql_store.cpp contains query",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/dbcache/mysql_store.cpp",
+      "target": "function:mmorpg_demo/src/dbcache/mysql_store.cpp:connect_from_env",
+      "type": "contains",
+      "label": "mysql_store.cpp contains connect_from_env",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/dbcache/mysql_store.cpp",
+      "target": "function:mmorpg_demo/src/dbcache/mysql_store.cpp:ensure_schema",
+      "type": "contains",
+      "label": "mysql_store.cpp contains ensure_schema",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/dbcache/mysql_store.cpp",
+      "target": "function:mmorpg_demo/src/dbcache/mysql_store.cpp:load_or_create_player",
+      "type": "contains",
+      "label": "mysql_store.cpp contains load_or_create_player",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/dbcache/mysql_store.cpp",
+      "target": "function:mmorpg_demo/src/dbcache/mysql_store.cpp:list_players",
+      "type": "contains",
+      "label": "mysql_store.cpp contains list_players",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/dbcache/mysql_store.cpp",
+      "target": "function:mmorpg_demo/src/dbcache/mysql_store.cpp:player_exists",
+      "type": "contains",
+      "label": "mysql_store.cpp contains player_exists",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/dbcache/mysql_store.cpp",
+      "target": "function:mmorpg_demo/src/dbcache/mysql_store.cpp:save_player",
+      "type": "contains",
+      "label": "mysql_store.cpp contains save_player",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/dbcache/mysql_store.cpp",
+      "target": "function:mmorpg_demo/src/dbcache/mysql_store.cpp:add_friendship",
+      "type": "contains",
+      "label": "mysql_store.cpp contains add_friendship",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/dbcache/mysql_store.cpp",
+      "target": "function:mmorpg_demo/src/dbcache/mysql_store.cpp:are_friends",
+      "type": "contains",
+      "label": "mysql_store.cpp contains are_friends",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/dbcache/mysql_store.cpp",
+      "target": "function:mmorpg_demo/src/dbcache/mysql_store.cpp:list_friends",
+      "type": "contains",
+      "label": "mysql_store.cpp contains list_friends",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/dbcache/mysql_store.h",
+      "target": "file:mmorpg_demo/src/dbcache/player_record.h",
+      "type": "imports",
+      "label": "includes player_record.h",
+      "weight": 0.7
+    },
+    {
+      "source": "file:mmorpg_demo/src/dbcache/mysql_store.h",
+      "target": "class:mmorpg_demo/src/dbcache/mysql_store.h:MysqlStore",
+      "type": "contains",
+      "label": "mysql_store.h contains MysqlStore",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/dbcache/mysql_store.h",
+      "target": "class:mmorpg_demo/src/dbcache/mysql_store.h:Impl",
+      "type": "contains",
+      "label": "mysql_store.h contains Impl",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/dbcache/player_record.h",
+      "target": "class:mmorpg_demo/src/dbcache/player_record.h:PlayerRecord",
+      "type": "contains",
+      "label": "player_record.h contains PlayerRecord",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/game/game_main.cpp",
+      "target": "file:mmorpg_demo/src/common/common.h",
+      "type": "imports",
+      "label": "includes common/common.h",
+      "weight": 0.7
+    },
+    {
+      "source": "file:mmorpg_demo/src/game/game_main.cpp",
+      "target": "class:mmorpg_demo/src/game/game_main.cpp:Session",
+      "type": "contains",
+      "label": "game_main.cpp contains Session",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/game/game_main.cpp",
+      "target": "class:mmorpg_demo/src/game/game_main.cpp:State",
+      "type": "contains",
+      "label": "game_main.cpp contains State",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/game/game_main.cpp",
+      "target": "class:mmorpg_demo/src/game/game_main.cpp:ClientArg",
+      "type": "contains",
+      "label": "game_main.cpp contains ClientArg",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/game/game_main.cpp",
+      "target": "class:mmorpg_demo/src/game/game_main.cpp:InterArg",
+      "type": "contains",
+      "label": "game_main.cpp contains InterArg",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/game/game_main.cpp",
+      "target": "function:mmorpg_demo/src/game/game_main.cpp:safe_send",
+      "type": "contains",
+      "label": "game_main.cpp contains safe_send",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/game/game_main.cpp",
+      "target": "function:mmorpg_demo/src/game/game_main.cpp:json_escape",
+      "type": "contains",
+      "label": "game_main.cpp contains json_escape",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/game/game_main.cpp",
+      "target": "function:mmorpg_demo/src/game/game_main.cpp:json_string",
+      "type": "contains",
+      "label": "game_main.cpp contains json_string",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/game/game_main.cpp",
+      "target": "function:mmorpg_demo/src/game/game_main.cpp:json_error",
+      "type": "contains",
+      "label": "game_main.cpp contains json_error",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/game/game_main.cpp",
+      "target": "function:mmorpg_demo/src/game/game_main.cpp:json_ack",
+      "type": "contains",
+      "label": "game_main.cpp contains json_ack",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/game/game_main.cpp",
+      "target": "function:mmorpg_demo/src/game/game_main.cpp:skip_json_ws",
+      "type": "contains",
+      "label": "game_main.cpp contains skip_json_ws",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/game/game_main.cpp",
+      "target": "function:mmorpg_demo/src/game/game_main.cpp:parse_json_string_value",
+      "type": "contains",
+      "label": "game_main.cpp contains parse_json_string_value",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/game/game_main.cpp",
+      "target": "function:mmorpg_demo/src/game/game_main.cpp:parse_json_bare_value",
+      "type": "contains",
+      "label": "game_main.cpp contains parse_json_bare_value",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/game/game_main.cpp",
+      "target": "function:mmorpg_demo/src/game/game_main.cpp:parse_json_object",
+      "type": "contains",
+      "label": "game_main.cpp contains parse_json_object",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/game/game_main.cpp",
+      "target": "function:mmorpg_demo/src/game/game_main.cpp:json_field",
+      "type": "contains",
+      "label": "game_main.cpp contains json_field",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/game/game_main.cpp",
+      "target": "function:mmorpg_demo/src/game/game_main.cpp:publish_online",
+      "type": "contains",
+      "label": "game_main.cpp contains publish_online",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/game/game_main.cpp",
+      "target": "function:mmorpg_demo/src/game/game_main.cpp:publish_offline",
+      "type": "contains",
+      "label": "game_main.cpp contains publish_offline",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/game/game_main.cpp",
+      "target": "function:mmorpg_demo/src/game/game_main.cpp:login_player",
+      "type": "contains",
+      "label": "game_main.cpp contains login_player",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/game/game_main.cpp",
+      "target": "function:mmorpg_demo/src/game/game_main.cpp:check_friend",
+      "type": "contains",
+      "label": "game_main.cpp contains check_friend",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/game/game_main.cpp",
+      "target": "function:mmorpg_demo/src/game/game_main.cpp:route_social",
+      "type": "contains",
+      "label": "game_main.cpp contains route_social",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/game/game_main.cpp",
+      "target": "function:mmorpg_demo/src/game/game_main.cpp:add_exp",
+      "type": "contains",
+      "label": "game_main.cpp contains add_exp",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/game/game_main.cpp",
+      "target": "function:mmorpg_demo/src/game/game_main.cpp:friend_add",
+      "type": "contains",
+      "label": "game_main.cpp contains friend_add",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/game/game_main.cpp",
+      "target": "function:mmorpg_demo/src/game/game_main.cpp:friend_list",
+      "type": "contains",
+      "label": "game_main.cpp contains friend_list",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/game/game_main.cpp",
+      "target": "function:mmorpg_demo/src/game/game_main.cpp:json_login",
+      "type": "contains",
+      "label": "game_main.cpp contains json_login",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/game/game_main.cpp",
+      "target": "function:mmorpg_demo/src/game/game_main.cpp:json_friend_add",
+      "type": "contains",
+      "label": "game_main.cpp contains json_friend_add",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/inter/inter_main.cpp",
+      "target": "file:mmorpg_demo/src/common/common.h",
+      "type": "imports",
+      "label": "includes common/common.h",
+      "weight": 0.7
+    },
+    {
+      "source": "file:mmorpg_demo/src/inter/inter_main.cpp",
+      "target": "class:mmorpg_demo/src/inter/inter_main.cpp:GameInfo",
+      "type": "contains",
+      "label": "inter_main.cpp contains GameInfo",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/inter/inter_main.cpp",
+      "target": "class:mmorpg_demo/src/inter/inter_main.cpp:State",
+      "type": "contains",
+      "label": "inter_main.cpp contains State",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/inter/inter_main.cpp",
+      "target": "class:mmorpg_demo/src/inter/inter_main.cpp:ClientArg",
+      "type": "contains",
+      "label": "inter_main.cpp contains ClientArg",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/inter/inter_main.cpp",
+      "target": "function:mmorpg_demo/src/inter/inter_main.cpp:are_friends_locked",
+      "type": "contains",
+      "label": "inter_main.cpp contains are_friends_locked",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/inter/inter_main.cpp",
+      "target": "function:mmorpg_demo/src/inter/inter_main.cpp:cache_friend_locked",
+      "type": "contains",
+      "label": "inter_main.cpp contains cache_friend_locked",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/inter/inter_main.cpp",
+      "target": "function:mmorpg_demo/src/inter/inter_main.cpp:route_to_game",
+      "type": "contains",
+      "label": "inter_main.cpp contains route_to_game",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/inter/inter_main.cpp",
+      "target": "function:mmorpg_demo/src/inter/inter_main.cpp:add_friend",
+      "type": "contains",
+      "label": "inter_main.cpp contains add_friend",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/inter/inter_main.cpp",
+      "target": "function:mmorpg_demo/src/inter/inter_main.cpp:list_friends",
+      "type": "contains",
+      "label": "inter_main.cpp contains list_friends",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/inter/inter_main.cpp",
+      "target": "function:mmorpg_demo/src/inter/inter_main.cpp:is_friend",
+      "type": "contains",
+      "label": "inter_main.cpp contains is_friend",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/inter/inter_main.cpp",
+      "target": "function:mmorpg_demo/src/inter/inter_main.cpp:handle_client",
+      "type": "contains",
+      "label": "inter_main.cpp contains handle_client",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/inter/inter_main.cpp",
+      "target": "function:mmorpg_demo/src/inter/inter_main.cpp:client_thread",
+      "type": "contains",
+      "label": "inter_main.cpp contains client_thread",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/inter/inter_main.cpp",
+      "target": "function:mmorpg_demo/src/inter/inter_main.cpp:main",
+      "type": "contains",
+      "label": "inter_main.cpp contains main",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/plain_client/plain_json_client.cpp",
+      "target": "function:mmorpg_demo/src/plain_client/plain_json_client.cpp:trim",
+      "type": "contains",
+      "label": "plain_json_client.cpp contains trim",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/plain_client/plain_json_client.cpp",
+      "target": "function:mmorpg_demo/src/plain_client/plain_json_client.cpp:parse_int",
+      "type": "contains",
+      "label": "plain_json_client.cpp contains parse_int",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/plain_client/plain_json_client.cpp",
+      "target": "function:mmorpg_demo/src/plain_client/plain_json_client.cpp:json_escape",
+      "type": "contains",
+      "label": "plain_json_client.cpp contains json_escape",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/plain_client/plain_json_client.cpp",
+      "target": "function:mmorpg_demo/src/plain_client/plain_json_client.cpp:json_string",
+      "type": "contains",
+      "label": "plain_json_client.cpp contains json_string",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/plain_client/plain_json_client.cpp",
+      "target": "function:mmorpg_demo/src/plain_client/plain_json_client.cpp:get_json_field",
+      "type": "contains",
+      "label": "plain_json_client.cpp contains get_json_field",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/plain_client/plain_json_client.cpp",
+      "target": "function:mmorpg_demo/src/plain_client/plain_json_client.cpp:send_line",
+      "type": "contains",
+      "label": "plain_json_client.cpp contains send_line",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/plain_client/plain_json_client.cpp",
+      "target": "function:mmorpg_demo/src/plain_client/plain_json_client.cpp:recv_line",
+      "type": "contains",
+      "label": "plain_json_client.cpp contains recv_line",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/plain_client/plain_json_client.cpp",
+      "target": "function:mmorpg_demo/src/plain_client/plain_json_client.cpp:make_login",
+      "type": "contains",
+      "label": "plain_json_client.cpp contains make_login",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/plain_client/plain_json_client.cpp",
+      "target": "function:mmorpg_demo/src/plain_client/plain_json_client.cpp:make_list_players",
+      "type": "contains",
+      "label": "plain_json_client.cpp contains make_list_players",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/plain_client/plain_json_client.cpp",
+      "target": "function:mmorpg_demo/src/plain_client/plain_json_client.cpp:make_friend_add",
+      "type": "contains",
+      "label": "plain_json_client.cpp contains make_friend_add",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/plain_client/plain_json_client.cpp",
+      "target": "function:mmorpg_demo/src/plain_client/plain_json_client.cpp:make_friend_list",
+      "type": "contains",
+      "label": "plain_json_client.cpp contains make_friend_list",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/plain_client/plain_json_client.cpp",
+      "target": "function:mmorpg_demo/src/plain_client/plain_json_client.cpp:make_say",
+      "type": "contains",
+      "label": "plain_json_client.cpp contains make_say",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/plain_client/plain_json_client.cpp",
+      "target": "function:mmorpg_demo/src/plain_client/plain_json_client.cpp:make_exp",
+      "type": "contains",
+      "label": "plain_json_client.cpp contains make_exp",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/plain_client/plain_json_client.cpp",
+      "target": "function:mmorpg_demo/src/plain_client/plain_json_client.cpp:print_help",
+      "type": "contains",
+      "label": "plain_json_client.cpp contains print_help",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/plain_client/plain_json_client.cpp",
+      "target": "function:mmorpg_demo/src/plain_client/plain_json_client.cpp:send_interactive",
+      "type": "contains",
+      "label": "plain_json_client.cpp contains send_interactive",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/plain_client/plain_json_client.cpp",
+      "target": "function:mmorpg_demo/src/plain_client/plain_json_client.cpp:main",
+      "type": "contains",
+      "label": "plain_json_client.cpp contains main",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/plain_client/plain_json_client.cpp",
+      "target": "function:mmorpg_demo/src/plain_client/plain_json_client.cpp:receiver",
+      "type": "contains",
+      "label": "plain_json_client.cpp contains receiver",
+      "weight": 1
+    },
+    {
+      "source": "config:mmorpg_demo/CMakeLists.txt",
+      "target": "module:demo_common",
+      "type": "configures",
+      "label": "CMake target",
+      "weight": 0.6
+    },
+    {
+      "source": "config:mmorpg_demo/CMakeLists.txt",
+      "target": "service:inter_server",
+      "type": "configures",
+      "label": "CMake target",
+      "weight": 0.6
+    },
+    {
+      "source": "config:mmorpg_demo/CMakeLists.txt",
+      "target": "service:game_server",
+      "type": "configures",
+      "label": "CMake target",
+      "weight": 0.6
+    },
+    {
+      "source": "config:mmorpg_demo/CMakeLists.txt",
+      "target": "service:game_client",
+      "type": "configures",
+      "label": "CMake target",
+      "weight": 0.6
+    },
+    {
+      "source": "config:mmorpg_demo/CMakeLists.txt",
+      "target": "service:plain_json_client",
+      "type": "configures",
+      "label": "CMake target",
+      "weight": 0.6
+    },
+    {
+      "source": "config:mmorpg_demo/CMakeLists.txt",
+      "target": "service:dbcache_server",
+      "type": "configures",
+      "label": "CMake target",
+      "weight": 0.6
+    },
+    {
+      "source": "module:demo_common",
+      "target": "file:mmorpg_demo/src/common/common.cpp",
+      "type": "contains",
+      "label": "implemented by",
+      "weight": 1
+    },
+    {
+      "source": "module:demo_common",
+      "target": "file:mmorpg_demo/src/common/common.h",
+      "type": "contains",
+      "label": "implemented by",
+      "weight": 1
+    },
+    {
+      "source": "service:inter_server",
+      "target": "file:mmorpg_demo/src/inter/inter_main.cpp",
+      "type": "contains",
+      "label": "implemented by",
+      "weight": 1
+    },
+    {
+      "source": "service:game_server",
+      "target": "file:mmorpg_demo/src/game/game_main.cpp",
+      "type": "contains",
+      "label": "implemented by",
+      "weight": 1
+    },
+    {
+      "source": "service:game_client",
+      "target": "file:mmorpg_demo/src/client/client_main.cpp",
+      "type": "contains",
+      "label": "implemented by",
+      "weight": 1
+    },
+    {
+      "source": "service:plain_json_client",
+      "target": "file:mmorpg_demo/src/plain_client/plain_json_client.cpp",
+      "type": "contains",
+      "label": "implemented by",
+      "weight": 1
+    },
+    {
+      "source": "service:dbcache_server",
+      "target": "file:mmorpg_demo/src/dbcache/dbcache_main.cpp",
+      "type": "contains",
+      "label": "implemented by",
+      "weight": 1
+    },
+    {
+      "source": "service:dbcache_server",
+      "target": "file:mmorpg_demo/src/dbcache/fastdb_cache.cpp",
+      "type": "contains",
+      "label": "implemented by",
+      "weight": 1
+    },
+    {
+      "source": "service:dbcache_server",
+      "target": "file:mmorpg_demo/src/dbcache/mysql_store.cpp",
+      "type": "contains",
+      "label": "implemented by",
+      "weight": 1
+    },
+    {
+      "source": "service:game_server",
+      "target": "module:demo_common",
+      "type": "depends_on",
+      "label": "links demo_common",
+      "weight": 0.6
+    },
+    {
+      "source": "service:game_server",
+      "target": "resource:ACE",
+      "type": "depends_on",
+      "label": "uses ACE networking/threading",
+      "weight": 0.6
+    },
+    {
+      "source": "service:inter_server",
+      "target": "module:demo_common",
+      "type": "depends_on",
+      "label": "links demo_common",
+      "weight": 0.6
+    },
+    {
+      "source": "service:inter_server",
+      "target": "resource:ACE",
+      "type": "depends_on",
+      "label": "uses ACE networking/threading",
+      "weight": 0.6
+    },
+    {
+      "source": "service:dbcache_server",
+      "target": "module:demo_common",
+      "type": "depends_on",
+      "label": "links demo_common",
+      "weight": 0.6
+    },
+    {
+      "source": "service:dbcache_server",
+      "target": "resource:ACE",
+      "type": "depends_on",
+      "label": "uses ACE networking/threading",
+      "weight": 0.6
+    },
+    {
+      "source": "service:game_client",
+      "target": "module:demo_common",
+      "type": "depends_on",
+      "label": "links demo_common",
+      "weight": 0.6
+    },
+    {
+      "source": "service:game_client",
+      "target": "resource:ACE",
+      "type": "depends_on",
+      "label": "uses ACE networking/threading",
+      "weight": 0.6
+    },
+    {
+      "source": "service:dbcache_server",
+      "target": "resource:FastDB",
+      "type": "writes_to",
+      "label": "caches player rows",
+      "weight": 0.7
+    },
+    {
+      "source": "service:dbcache_server",
+      "target": "resource:MySQL",
+      "type": "writes_to",
+      "label": "persists player and friendship data",
+      "weight": 0.7
+    },
+    {
+      "source": "resource:MySQL",
+      "target": "table:players",
+      "type": "contains",
+      "label": "database table",
+      "weight": 1
+    },
+    {
+      "source": "resource:MySQL",
+      "target": "table:friendships",
+      "type": "contains",
+      "label": "database table",
+      "weight": 1
+    },
+    {
+      "source": "file:mmorpg_demo/src/dbcache/mysql_store.cpp",
+      "target": "table:players",
+      "type": "defines_schema",
+      "label": "CREATE TABLE IF NOT EXISTS players",
+      "weight": 0.8
+    },
+    {
+      "source": "file:mmorpg_demo/src/dbcache/mysql_store.cpp",
+      "target": "table:friendships",
+      "type": "defines_schema",
+      "label": "CREATE TABLE IF NOT EXISTS friendships",
+      "weight": 0.8
+    },
+    {
+      "source": "file:mmorpg_demo/src/dbcache/fastdb_cache.cpp",
+      "target": "resource:FastDB",
+      "type": "writes_to",
+      "label": "dirty player cache",
+      "weight": 0.7
+    },
+    {
+      "source": "service:game_client",
+      "target": "service:game_server",
+      "type": "calls",
+      "label": "text line protocol over TCP",
+      "weight": 0.8
+    },
+    {
+      "source": "service:plain_json_client",
+      "target": "service:game_server",
+      "type": "calls",
+      "label": "JSON line protocol over TCP",
+      "weight": 0.8
+    },
+    {
+      "source": "schema:json-line-protocol",
+      "target": "service:game_server",
+      "type": "routes",
+      "label": "handled by game_server",
+      "weight": 0.5
+    },
+    {
+      "source": "document:mmorpg_demo/docs/json_protocol.md",
+      "target": "schema:json-line-protocol",
+      "type": "documents",
+      "label": "protocol examples",
+      "weight": 0.5
+    },
+    {
+      "source": "service:game_server",
+      "target": "service:inter_server",
+      "type": "calls",
+      "label": "friend/social routing and online registration",
+      "weight": 0.8
+    },
+    {
+      "source": "service:game_server",
+      "target": "service:dbcache_server",
+      "type": "calls",
+      "label": "login, exp, list_players",
+      "weight": 0.8
+    },
+    {
+      "source": "service:inter_server",
+      "target": "service:dbcache_server",
+      "type": "calls",
+      "label": "friend add/list/check persistence",
+      "weight": 0.8
+    },
+    {
+      "source": "service:inter_server",
+      "target": "service:game_server",
+      "type": "routes",
+      "label": "deliver social messages to target game_server",
+      "weight": 0.5
+    },
+    {
+      "source": "document:.gitignore",
+      "target": "service:game_server",
+      "type": "documents",
+      "label": "project documentation",
+      "weight": 0.5
+    },
+    {
+      "source": "document:ACE_wrappers对比Boost.Asio有什么优势.md",
+      "target": "service:game_server",
+      "type": "documents",
+      "label": "project documentation",
+      "weight": 0.5
+    },
+    {
+      "source": "document:Boost.Asio对比ACE_wrappers有什么优势.md",
+      "target": "service:game_server",
+      "type": "documents",
+      "label": "project documentation",
+      "weight": 0.5
+    },
+    {
+      "source": "document:README.md",
+      "target": "service:game_server",
+      "type": "documents",
+      "label": "project documentation",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/ACE_wrappers_source_guide.md",
+      "target": "service:game_server",
+      "type": "documents",
+      "label": "project documentation",
+      "weight": 0.5
+    },
+    {
+      "source": "document:fastdb_redis.md",
+      "target": "service:game_server",
+      "type": "documents",
+      "label": "project documentation",
+      "weight": 0.5
+    },
+    {
+      "source": "document:mmorpg_demo/README.md",
+      "target": "service:game_server",
+      "type": "documents",
+      "label": "project documentation",
+      "weight": 0.5
+    },
+    {
+      "source": "document:mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs",
+      "target": "schema:json-line-protocol",
+      "type": "documents",
+      "label": "protocol reference",
+      "weight": 0.5
+    },
+    {
+      "source": "file:mmorpg_demo/build.bat",
+      "target": "config:mmorpg_demo/CMakeLists.txt",
+      "type": "triggers",
+      "label": "runs CMake build",
+      "weight": 0.6
+    },
+    {
+      "source": "file:mmorpg_demo/scripts/scripted_test.ps1",
+      "target": "service:game_server",
+      "type": "tested_by",
+      "label": "scripted TCP smoke test",
+      "weight": 0.5
+    },
+    {
+      "source": "file:mmorpg_demo/scripts/start_clients.bat",
+      "target": "service:game_client",
+      "type": "triggers",
+      "label": "starts GUI clients",
+      "weight": 0.6
+    },
+    {
+      "source": "file:mmorpg_demo/scripts/start_clients.ps1",
+      "target": "service:game_client",
+      "type": "triggers",
+      "label": "starts GUI clients",
+      "weight": 0.6
+    },
+    {
+      "source": "file:mmorpg_demo/scripts/start_demo.bat",
+      "target": "service:dbcache_server",
+      "type": "triggers",
+      "label": "starts process",
+      "weight": 0.6
+    },
+    {
+      "source": "file:mmorpg_demo/scripts/start_demo.bat",
+      "target": "service:inter_server",
+      "type": "triggers",
+      "label": "starts process",
+      "weight": 0.6
+    },
+    {
+      "source": "file:mmorpg_demo/scripts/start_demo.bat",
+      "target": "service:game_server",
+      "type": "triggers",
+      "label": "starts process",
+      "weight": 0.6
+    },
+    {
+      "source": "file:mmorpg_demo/scripts/start_demo.ps1",
+      "target": "service:dbcache_server",
+      "type": "triggers",
+      "label": "starts process",
+      "weight": 0.6
+    },
+    {
+      "source": "file:mmorpg_demo/scripts/start_demo.ps1",
+      "target": "service:inter_server",
+      "type": "triggers",
+      "label": "starts process",
+      "weight": 0.6
+    },
+    {
+      "source": "file:mmorpg_demo/scripts/start_demo.ps1",
+      "target": "service:game_server",
+      "type": "triggers",
+      "label": "starts process",
+      "weight": 0.6
+    },
+    {
+      "source": "file:mmorpg_demo/scripts/start_mysql.ps1",
+      "target": "resource:MySQL",
+      "type": "triggers",
+      "label": "starts local MySQL",
+      "weight": 0.6
+    }
+  ],
+  "layers": [
+    {
+      "id": "layer:project-documentation",
+      "name": "项目文档",
+      "description": "根文档、协议说明和技术背景文档。",
+      "nodeIds": [
+        "document:.gitignore",
+        "document:ACE_wrappers对比Boost.Asio有什么优势.md",
+        "document:Boost.Asio对比ACE_wrappers有什么优势.md",
+        "document:README.md",
+        "document:docs/ACE_wrappers_source_guide.md",
+        "document:fastdb_redis.md",
+        "document:mmorpg_demo/README.md",
+        "document:mmorpg_demo/docs/json_protocol.md"
+      ]
+    },
+    {
+      "id": "layer:build-and-operations",
+      "name": "构建与运维脚本",
+      "description": "CMake、构建脚本、启动/停止/测试脚本和本地 MySQL 管理。",
+      "nodeIds": [
+        "file:git.bat",
+        "config:mmorpg_demo/CMakeLists.txt",
+        "file:mmorpg_demo/build.bat",
+        "file:mmorpg_demo/scripts/run_with_tee.ps1",
+        "file:mmorpg_demo/scripts/scripted_test.ps1",
+        "file:mmorpg_demo/scripts/start_clients.bat",
+        "file:mmorpg_demo/scripts/start_clients.ps1",
+        "file:mmorpg_demo/scripts/start_demo.bat",
+        "file:mmorpg_demo/scripts/start_demo.ps1",
+        "file:mmorpg_demo/scripts/start_mysql.ps1",
+        "file:mmorpg_demo/scripts/stop_demo.bat",
+        "file:mmorpg_demo/scripts/stop_demo.ps1"
+      ]
+    },
+    {
+      "id": "layer:client-interfaces",
+      "name": "客户端接口",
+      "description": "Win32 GUI 客户端、plain JSON 客户端和 Unity 接入示例。",
+      "nodeIds": [
+        "document:mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs",
+        "file:mmorpg_demo/src/client/client_main.cpp",
+        "file:mmorpg_demo/src/plain_client/plain_json_client.cpp",
+        "class:mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs:UnityJsonTcpClientExample",
+        "class:mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs:LoginRequest",
+        "class:mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs:ListPlayersRequest",
+        "class:mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs:FriendAddRequest",
+        "class:mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs:FriendListRequest",
+        "class:mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs:SayRequest",
+        "class:mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs:QuitRequest",
+        "class:mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs:PlayerInfo",
+        "class:mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs:ServerEnvelope",
+        "function:mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs:ConnectAsync",
+        "function:mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs:LoginAsync",
+        "function:mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs:ListPlayersAsync",
+        "function:mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs:AddFriendAsync",
+        "function:mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs:FriendListAsync",
+        "function:mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs:SayAsync",
+        "function:mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs:DisconnectAsync",
+        "function:mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs:ReceiveLoopAsync",
+        "function:mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs:OnDestroy",
+        "class:mmorpg_demo/src/client/client_main.cpp:ClientState",
+        "function:mmorpg_demo/src/client/client_main.cpp:win_error_text",
+        "function:mmorpg_demo/src/client/client_main.cpp:file_log",
+        "function:mmorpg_demo/src/client/client_main.cpp:init_client_log",
+        "function:mmorpg_demo/src/client/client_main.cpp:append_log",
+        "function:mmorpg_demo/src/client/client_main.cpp:send_cmd",
+        "function:mmorpg_demo/src/client/client_main.cpp:request_friend_list",
+        "function:mmorpg_demo/src/client/client_main.cpp:update_friend_list",
+        "function:mmorpg_demo/src/client/client_main.cpp:handle_server_line",
+        "function:mmorpg_demo/src/client/client_main.cpp:recv_thread",
+        "function:mmorpg_demo/src/client/client_main.cpp:do_login",
+        "function:mmorpg_demo/src/client/client_main.cpp:fetch_server_players",
+        "function:mmorpg_demo/src/client/client_main.cpp:selected_player_name",
+        "function:mmorpg_demo/src/client/client_main.cpp:add_selected_player",
+        "function:mmorpg_demo/src/client/client_main.cpp:discover_wnd_proc",
+        "function:mmorpg_demo/src/client/client_main.cpp:choose_friend_for_chat",
+        "function:mmorpg_demo/src/client/client_main.cpp:send_chat",
+        "function:mmorpg_demo/src/client/client_main.cpp:main_wnd_proc",
+        "function:mmorpg_demo/src/client/client_main.cpp:WinMain",
+        "function:mmorpg_demo/src/plain_client/plain_json_client.cpp:trim",
+        "function:mmorpg_demo/src/plain_client/plain_json_client.cpp:parse_int",
+        "function:mmorpg_demo/src/plain_client/plain_json_client.cpp:json_escape",
+        "function:mmorpg_demo/src/plain_client/plain_json_client.cpp:json_string",
+        "function:mmorpg_demo/src/plain_client/plain_json_client.cpp:get_json_field",
+        "function:mmorpg_demo/src/plain_client/plain_json_client.cpp:send_line",
+        "function:mmorpg_demo/src/plain_client/plain_json_client.cpp:recv_line",
+        "function:mmorpg_demo/src/plain_client/plain_json_client.cpp:make_login",
+        "function:mmorpg_demo/src/plain_client/plain_json_client.cpp:make_list_players",
+        "function:mmorpg_demo/src/plain_client/plain_json_client.cpp:make_friend_add",
+        "function:mmorpg_demo/src/plain_client/plain_json_client.cpp:make_friend_list",
+        "function:mmorpg_demo/src/plain_client/plain_json_client.cpp:make_say",
+        "function:mmorpg_demo/src/plain_client/plain_json_client.cpp:make_exp",
+        "function:mmorpg_demo/src/plain_client/plain_json_client.cpp:print_help",
+        "function:mmorpg_demo/src/plain_client/plain_json_client.cpp:send_interactive",
+        "function:mmorpg_demo/src/plain_client/plain_json_client.cpp:main",
+        "function:mmorpg_demo/src/plain_client/plain_json_client.cpp:receiver",
+        "service:game_client",
+        "service:plain_json_client"
+      ]
+    },
+    {
+      "id": "layer:shared-networking",
+      "name": "共享网络基础",
+      "description": "demo_common 与 common.* 中的 ACE socket、日志、解析和请求工具。",
+      "nodeIds": [
+        "file:mmorpg_demo/src/common/common.cpp",
+        "file:mmorpg_demo/src/common/common.h",
+        "function:mmorpg_demo/src/common/common.cpp:trim",
+        "function:mmorpg_demo/src/common/common.cpp:split_ws",
+        "function:mmorpg_demo/src/common/common.cpp:join_from",
+        "function:mmorpg_demo/src/common/common.cpp:now_text",
+        "function:mmorpg_demo/src/common/common.cpp:log",
+        "function:mmorpg_demo/src/common/common.cpp:send_line",
+        "function:mmorpg_demo/src/common/common.cpp:recv_line",
+        "function:mmorpg_demo/src/common/common.cpp:request_line",
+        "function:mmorpg_demo/src/common/common.cpp:parse_int",
+        "function:mmorpg_demo/src/common/common.cpp:parse_endpoint",
+        "class:mmorpg_demo/src/common/common.h:Endpoint",
+        "module:demo_common",
+        "resource:ACE"
+      ]
+    },
+    {
+      "id": "layer:game-server",
+      "name": "游戏服",
+      "description": "game_server 的客户端会话、文本/JSON 协议处理和向 inter/dbcache 的业务转发。",
+      "nodeIds": [
+        "file:mmorpg_demo/src/game/game_main.cpp",
+        "class:mmorpg_demo/src/game/game_main.cpp:Session",
+        "class:mmorpg_demo/src/game/game_main.cpp:State",
+        "class:mmorpg_demo/src/game/game_main.cpp:ClientArg",
+        "class:mmorpg_demo/src/game/game_main.cpp:InterArg",
+        "function:mmorpg_demo/src/game/game_main.cpp:safe_send",
+        "function:mmorpg_demo/src/game/game_main.cpp:json_escape",
+        "function:mmorpg_demo/src/game/game_main.cpp:json_string",
+        "function:mmorpg_demo/src/game/game_main.cpp:json_error",
+        "function:mmorpg_demo/src/game/game_main.cpp:json_ack",
+        "function:mmorpg_demo/src/game/game_main.cpp:skip_json_ws",
+        "function:mmorpg_demo/src/game/game_main.cpp:parse_json_string_value",
+        "function:mmorpg_demo/src/game/game_main.cpp:parse_json_bare_value",
+        "function:mmorpg_demo/src/game/game_main.cpp:parse_json_object",
+        "function:mmorpg_demo/src/game/game_main.cpp:json_field",
+        "function:mmorpg_demo/src/game/game_main.cpp:publish_online",
+        "function:mmorpg_demo/src/game/game_main.cpp:publish_offline",
+        "function:mmorpg_demo/src/game/game_main.cpp:login_player",
+        "function:mmorpg_demo/src/game/game_main.cpp:check_friend",
+        "function:mmorpg_demo/src/game/game_main.cpp:route_social",
+        "function:mmorpg_demo/src/game/game_main.cpp:add_exp",
+        "function:mmorpg_demo/src/game/game_main.cpp:friend_add",
+        "function:mmorpg_demo/src/game/game_main.cpp:friend_list",
+        "function:mmorpg_demo/src/game/game_main.cpp:json_login",
+        "function:mmorpg_demo/src/game/game_main.cpp:json_friend_add",
+        "service:game_server",
+        "schema:json-line-protocol"
+      ]
+    },
+    {
+      "id": "layer:inter-server",
+      "name": "跨服社交路由",
+      "description": "inter_server 的在线路由、好友缓存和跨 game_server 消息分发。",
+      "nodeIds": [
+        "file:mmorpg_demo/src/inter/inter_main.cpp",
+        "class:mmorpg_demo/src/inter/inter_main.cpp:GameInfo",
+        "class:mmorpg_demo/src/inter/inter_main.cpp:State",
+        "class:mmorpg_demo/src/inter/inter_main.cpp:ClientArg",
+        "function:mmorpg_demo/src/inter/inter_main.cpp:are_friends_locked",
+        "function:mmorpg_demo/src/inter/inter_main.cpp:cache_friend_locked",
+        "function:mmorpg_demo/src/inter/inter_main.cpp:route_to_game",
+        "function:mmorpg_demo/src/inter/inter_main.cpp:add_friend",
+        "function:mmorpg_demo/src/inter/inter_main.cpp:list_friends",
+        "function:mmorpg_demo/src/inter/inter_main.cpp:is_friend",
+        "function:mmorpg_demo/src/inter/inter_main.cpp:handle_client",
+        "function:mmorpg_demo/src/inter/inter_main.cpp:client_thread",
+        "function:mmorpg_demo/src/inter/inter_main.cpp:main",
+        "service:inter_server"
+      ]
+    },
+    {
+      "id": "layer:dbcache-persistence",
+      "name": "缓存与持久化",
+      "description": "dbcache_server、FastDB 缓存、MySQL 存储和 players/friendships 表。",
+      "nodeIds": [
+        "file:mmorpg_demo/src/dbcache/dbcache_main.cpp",
+        "file:mmorpg_demo/src/dbcache/fastdb_cache.cpp",
+        "file:mmorpg_demo/src/dbcache/fastdb_cache.h",
+        "file:mmorpg_demo/src/dbcache/mysql_store.cpp",
+        "file:mmorpg_demo/src/dbcache/mysql_store.h",
+        "file:mmorpg_demo/src/dbcache/player_record.h",
+        "class:mmorpg_demo/src/dbcache/dbcache_main.cpp:State",
+        "class:mmorpg_demo/src/dbcache/dbcache_main.cpp:ClientArg",
+        "function:mmorpg_demo/src/dbcache/dbcache_main.cpp:player_line",
+        "function:mmorpg_demo/src/dbcache/dbcache_main.cpp:flush_loop",
+        "function:mmorpg_demo/src/dbcache/dbcache_main.cpp:handle_client",
+        "function:mmorpg_demo/src/dbcache/dbcache_main.cpp:client_thread",
+        "function:mmorpg_demo/src/dbcache/dbcache_main.cpp:main",
+        "class:mmorpg_demo/src/dbcache/fastdb_cache.cpp:CachedPlayer",
+        "class:mmorpg_demo/src/dbcache/fastdb_cache.cpp:DbThreadScope",
+        "function:mmorpg_demo/src/dbcache/fastdb_cache.cpp:unix_now",
+        "function:mmorpg_demo/src/dbcache/fastdb_cache.cpp:DbThreadScope",
+        "function:mmorpg_demo/src/dbcache/fastdb_cache.cpp:open",
+        "function:mmorpg_demo/src/dbcache/fastdb_cache.cpp:close",
+        "function:mmorpg_demo/src/dbcache/fastdb_cache.cpp:find_locked",
+        "function:mmorpg_demo/src/dbcache/fastdb_cache.cpp:upsert_locked",
+        "function:mmorpg_demo/src/dbcache/fastdb_cache.cpp:login",
+        "function:mmorpg_demo/src/dbcache/fastdb_cache.cpp:add_exp",
+        "function:mmorpg_demo/src/dbcache/fastdb_cache.cpp:flush_dirty",
+        "class:mmorpg_demo/src/dbcache/fastdb_cache.h:FastDbCache",
+        "class:mmorpg_demo/src/dbcache/mysql_store.cpp:Impl",
+        "function:mmorpg_demo/src/dbcache/mysql_store.cpp:escape",
+        "function:mmorpg_demo/src/dbcache/mysql_store.cpp:query",
+        "function:mmorpg_demo/src/dbcache/mysql_store.cpp:connect_from_env",
+        "function:mmorpg_demo/src/dbcache/mysql_store.cpp:ensure_schema",
+        "function:mmorpg_demo/src/dbcache/mysql_store.cpp:load_or_create_player",
+        "function:mmorpg_demo/src/dbcache/mysql_store.cpp:list_players",
+        "function:mmorpg_demo/src/dbcache/mysql_store.cpp:player_exists",
+        "function:mmorpg_demo/src/dbcache/mysql_store.cpp:save_player",
+        "function:mmorpg_demo/src/dbcache/mysql_store.cpp:add_friendship",
+        "function:mmorpg_demo/src/dbcache/mysql_store.cpp:are_friends",
+        "function:mmorpg_demo/src/dbcache/mysql_store.cpp:list_friends",
+        "class:mmorpg_demo/src/dbcache/mysql_store.h:MysqlStore",
+        "class:mmorpg_demo/src/dbcache/mysql_store.h:Impl",
+        "class:mmorpg_demo/src/dbcache/player_record.h:PlayerRecord",
+        "service:dbcache_server",
+        "resource:FastDB",
+        "resource:MySQL",
+        "table:players",
+        "table:friendships"
+      ]
+    }
+  ],
+  "tour": [
+    {
+      "order": 1,
+      "title": "项目入口",
+      "description": "从 README 和 demo README 开始，先建立进程类型、端口和运行方式的整体认识。",
+      "nodeIds": [
+        "document:README.md",
+        "document:mmorpg_demo/README.md"
+      ]
+    },
+    {
+      "order": 2,
+      "title": "构建目标",
+      "description": "查看 CMake 如何把共享库、三个服务进程和两个客户端组织起来。",
+      "nodeIds": [
+        "config:mmorpg_demo/CMakeLists.txt",
+        "module:demo_common",
+        "service:game_server",
+        "service:inter_server",
+        "service:dbcache_server"
+      ]
+    },
+    {
+      "order": 3,
+      "title": "客户端到游戏服",
+      "description": "理解 GUI 客户端、plain JSON 客户端和 Unity 示例如何连接 game_server，并对齐 JSON line 协议。",
+      "nodeIds": [
+        "service:game_client",
+        "service:plain_json_client",
+        "file:mmorpg_demo/src/game/game_main.cpp",
+        "schema:json-line-protocol",
+        "document:mmorpg_demo/docs/json_protocol.md"
+      ]
+    },
+    {
+      "order": 4,
+      "title": "社交流转",
+      "description": "沿着 friend add/list/say 路径看 game_server 如何调用 inter_server，再由 inter_server 做好友检查和跨服路由。",
+      "nodeIds": [
+        "file:mmorpg_demo/src/game/game_main.cpp",
+        "file:mmorpg_demo/src/inter/inter_main.cpp",
+        "service:inter_server"
+      ]
+    },
+    {
+      "order": 5,
+      "title": "缓存与落库",
+      "description": "查看 dbcache_server、FastDB 缓存和 MySQL Store 如何加载玩家、写 dirty 数据并保存好友关系。",
+      "nodeIds": [
+        "service:dbcache_server",
+        "file:mmorpg_demo/src/dbcache/dbcache_main.cpp",
+        "file:mmorpg_demo/src/dbcache/fastdb_cache.cpp",
+        "file:mmorpg_demo/src/dbcache/mysql_store.cpp",
+        "table:players",
+        "table:friendships"
+      ]
+    },
+    {
+      "order": 6,
+      "title": "本地运行链路",
+      "description": "最后看启动、停止和冒烟测试脚本，确认本地环境是如何拉起 MySQL、dbcache、inter、game1/game2 和客户端的。",
+      "nodeIds": [
+        "file:mmorpg_demo/scripts/start_demo.ps1",
+        "file:mmorpg_demo/scripts/scripted_test.ps1",
+        "file:mmorpg_demo/scripts/stop_demo.ps1"
+      ]
+    }
+  ]
+}

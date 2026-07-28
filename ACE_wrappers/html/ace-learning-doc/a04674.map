@@ -1,0 +1,54 @@
+<map id="ACE_Asynch_Result_Impl" name="ACE_Asynch_Result_Impl">
+<area shape="rect" id="Node000001" title="Abstract base class for the all the classes that provide concrete implementations for ACE_Asynch_Resu..." alt="" coords="5,309,183,336"/>
+<area shape="rect" id="Node000002" href="$a04719.html" title="Abstract base class for all the concrete implementation classes that provide different implementation..." alt="" coords="231,151,456,177"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="113,296,162,242,194,215,229,191,270,176,266,180,232,196,197,219,166,246,117,299"/>
+<area shape="rect" id="Node000004" href="$a04727.html" title="Abstract base class for all the concrete implementation classes that provide different implementation..." alt="" coords="265,205,422,248"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="134,300,230,258,267,246,263,250,232,262,138,304"/>
+<area shape="rect" id="Node000006" href="$a04743.html" title="Abstract base class for all the concrete implementation classes that provide different implementation..." alt="" coords="251,272,436,315"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="197,308,253,303,249,306,199,313"/>
+<area shape="rect" id="Node000008" href="$a04687.html" title="Abstract base class for all the concrete implementation classes that provide different implementation..." alt="" coords="250,72,437,115"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="106,295,154,217,189,174,229,137,273,113,270,117,232,141,193,178,159,221,111,297"/>
+<area shape="rect" id="Node000012" href="$a04735.html" title="Abstract base class for all the concrete implementation classes that provide different implementation..." alt="" coords="264,401,422,444"/>
+<area shape="poly" id="edge12_Node000001_Node000012" title=" " alt="" coords="143,340,290,399,286,402,144,345"/>
+<area shape="rect" id="Node000014" href="$a04751.html" title="Abstract base class for all the concrete implementation classes that provide different implementation..." alt="" coords="252,493,435,536"/>
+<area shape="poly" id="edge14_Node000001_Node000014" title=" " alt="" coords="117,345,168,399,232,454,296,492,290,493,229,458,165,402,117,351"/>
+<area shape="rect" id="Node000016" href="$a04695.html" title="Abstract base class for all the concrete implementation classes that provide different implementation..." alt="" coords="250,573,436,616"/>
+<area shape="poly" id="edge16_Node000001_Node000016" title=" " alt="" coords="105,348,126,392,153,444,188,498,232,546,274,573,268,573,229,550,184,502,148,447,121,394,105,353"/>
+<area shape="rect" id="Node000020" href="$a06831.html" title=" " alt="" coords="247,339,440,365"/>
+<area shape="poly" id="edge21_Node000001_Node000020" title=" " alt="" coords="197,332,249,339,244,342,199,337"/>
+<area shape="rect" id="Node000003" href="$a06871.html" title="This is that class which will be passed back to the handler when the asynchronous accept completes." alt="" coords="518,139,714,181"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="471,160,520,160,515,163,473,165"/>
+<area shape="rect" id="Node000005" href="$a06879.html" title="This is that class which will be passed back to the completion handler when the asynchronous connect ..." alt="" coords="514,205,718,248"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="436,224,516,225,511,228,438,229"/>
+<area shape="rect" id="Node000007" href="$a06907.html" title="This is class provides concrete implementation for ACE_Asynch_Read_Dgram::Result class." alt="" coords="523,272,709,315"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="451,291,525,292,520,294,452,296"/>
+<area shape="rect" id="Node000009" href="$a04703.html" title="This is the abstract base class for all the concrete implementation classes for ACE_Asynch_Read_File:..." alt="" coords="533,5,699,48"/>
+<area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="447,65,534,45,530,49,450,70"/>
+<area shape="rect" id="Node000011" href="$a06839.html" title="This class provides concrete implementation for &lt;ACE_Asynch_Read_Stream::Result&gt; class for POSIX plat..." alt="" coords="523,72,709,115"/>
+<area shape="poly" id="edge10_Node000008_Node000011" title=" " alt="" coords="452,91,525,92,520,95,454,96"/>
+<area shape="rect" id="Node000010" href="$a06855.html" title="This class provides concrete implementation for &lt;ACE_Asynch_Read_File::Result&gt; class for POSIX platfo..." alt="" coords="776,39,963,81"/>
+<area shape="poly" id="edge9_Node000009_Node000010" title=" " alt="" coords="714,37,778,47,773,49,716,42"/>
+<area shape="poly" id="edge11_Node000011_Node000010" title=" " alt="" coords="724,77,778,71,773,73,726,82"/>
+<area shape="rect" id="Node000013" href="$a06887.html" title="This is that class which will be passed back to the &lt;handler&gt; when the asynchronous transmit file com..." alt="" coords="513,440,719,483"/>
+<area shape="poly" id="edge13_Node000012_Node000013" title=" " alt="" coords="438,433,515,446,510,447,438,439"/>
+<area shape="rect" id="Node000015" href="$a06899.html" title=" " alt="" coords="524,507,709,549"/>
+<area shape="poly" id="edge15_Node000014_Node000015" title=" " alt="" coords="450,517,526,523,520,524,451,523"/>
+<area shape="rect" id="Node000017" href="$a04711.html" title="This is the abstract base class for all the concrete implementation classes that provide different im..." alt="" coords="534,640,699,683"/>
+<area shape="poly" id="edge17_Node000016_Node000017" title=" " alt="" coords="448,618,536,641,531,641,448,623"/>
+<area shape="rect" id="Node000019" href="$a06847.html" title="This class provides concrete implementation for &lt;ACE_Asynch_Write_Stream::Result&gt; on POSIX platforms." alt="" coords="524,573,709,616"/>
+<area shape="poly" id="edge19_Node000016_Node000019" title=" " alt="" coords="452,592,526,594,520,595,452,597"/>
+<area shape="rect" id="Node000018" href="$a06863.html" title="This class provides implementation for &lt;ACE_Asynch_Write_File_Result&gt; for POSIX platforms." alt="" coords="777,607,962,649"/>
+<area shape="poly" id="edge18_Node000017_Node000018" title=" " alt="" coords="714,646,774,640,779,640,714,651"/>
+<area shape="poly" id="edge20_Node000019_Node000018" title=" " alt="" coords="725,606,779,616,774,616,724,612"/>
+<area shape="poly" id="edge22_Node000020_Node000003" title=" " alt="" coords="450,328,454,325,467,309,474,294,478,260,481,226,488,208,502,191,522,180,517,183,506,195,493,211,486,227,483,261,480,295,472,312,458,329,453,332"/>
+<area shape="poly" id="edge23_Node000020_Node000005" title=" " alt="" coords="446,330,454,325,470,309,478,293,486,275,502,258,526,247,521,250,506,262,490,278,483,295,474,312,458,329,449,334"/>
+<area shape="poly" id="edge24_Node000020_Node000007" title=" " alt="" coords="423,332,525,312,521,315,425,337"/>
+<area shape="poly" id="edge25_Node000020_Node000011" title=" " alt="" coords="451,328,454,325,472,301,479,277,481,253,478,228,476,202,477,176,484,151,502,125,524,110,521,114,506,129,489,153,482,177,481,202,483,227,486,253,485,278,477,304,458,328,455,332"/>
+<area shape="poly" id="edge27_Node000020_Node000013" title=" " alt="" coords="413,368,457,387,482,407,505,426,533,439,527,440,503,430,478,411,455,392,413,373"/>
+<area shape="poly" id="edge28_Node000020_Node000015" title=" " alt="" coords="429,369,458,387,470,401,477,415,482,442,488,468,495,480,506,493,526,508,520,507,502,497,490,483,483,470,477,443,472,416,465,404,454,391,429,374"/>
+<area shape="poly" id="edge29_Node000020_Node000019" title=" " alt="" coords="433,370,458,387,474,410,481,432,482,476,483,518,491,539,506,559,526,576,521,575,502,563,486,541,478,519,477,476,476,433,469,412,454,391,433,375"/>
+<area shape="rect" id="Node000021" href="$a06931.html" title="This class is posted to the completion port when a timer expires. When the complete() method of this ..." alt="" coords="522,389,710,416"/>
+<area shape="poly" id="edge26_Node000020_Node000021" title=" " alt="" coords="434,366,543,388,538,390,434,371"/>
+<area shape="rect" id="Node000022" href="$a06915.html" title=" " alt="" coords="504,339,728,365"/>
+<area shape="poly" id="edge30_Node000020_Node000022" title=" " alt="" coords="455,349,506,351,501,353,456,355"/>
+</map>

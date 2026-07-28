@@ -1,0 +1,31 @@
+{
+    // LLVM clangd executable.
+    "clangd.path": "C:/Program Files/LLVM/bin/clangd.exe",
+
+    // Use the CMake-generated compilation database for mmorpg_demo.
+    "clangd.arguments": [
+        "--compile-commands-dir=E:/ace/mmorpg_demo/build-clangd-llvm",
+        "--background-index",
+        "--clang-tidy",
+        "--completion-style=detailed",
+        "--header-insertion=never",
+        "--query-driver=C:/Program Files/LLVM/bin/clang*.exe,C:/Program Files/LLVM/bin/clang++.exe,C:/Program Files/LLVM/bin/clang-cl.exe,C:/Program Files/Microsoft Visual Studio/2022/Professional/VC/Tools/MSVC/*/bin/Hostx64/x64/cl.exe",
+        "-j=8"
+    ],
+
+    // Let clangd provide IntelliSense to avoid duplicate diagnostics/completion.
+    "C_Cpp.intelliSenseEngine": "disabled",
+    "C_Cpp.default.compileCommands": "E:/ace/mmorpg_demo/build-clangd-llvm/compile_commands.json",
+
+    // CMake Tools can reuse the same build directory when you configure from VS Code.
+    "cmake.sourceDirectory": "E:/ace/mmorpg_demo",
+    "cmake.buildDirectory": "E:/ace/mmorpg_demo/build-clangd-llvm",
+    "cmake.generator": "Ninja",
+    "cmake.configureSettings": {
+        "CMAKE_BUILD_TYPE": "Debug",
+        "CMAKE_EXPORT_COMPILE_COMMANDS": "ON",
+        "CMAKE_CXX_COMPILER": "C:/Program Files/LLVM/bin/clang-cl.exe"
+    },
+
+    "debug.allowBreakpointsEverywhere": true
+}

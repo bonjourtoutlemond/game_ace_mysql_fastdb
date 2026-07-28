@@ -1,0 +1,7 @@
+<map id="ACE_Section_Key_Internal" name="ACE_Section_Key_Internal">
+<area shape="rect" id="Node000001" title="A base class for internal handles to section keys for configuration implementations." alt="" coords="109,5,289,32"/>
+<area shape="rect" id="Node000002" href="$a05263.html" title="Internal section key class for heap based configuration database." alt="" coords="5,80,190,123"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="173,41,125,82,122,77,169,43"/>
+<area shape="rect" id="Node000003" href="$a05239.html" title="The Win32 registry implementation of an internal section key." alt="" coords="214,88,389,115"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="228,39,288,88,283,88,226,44"/>
+</map>

@@ -1,0 +1,11 @@
+<map id="ACE_Configuration_Section_IntId" name="ACE_Configuration_Section_IntId">
+<area shape="rect" id="Node000001" title="The internal ID for a section hash table." alt="" coords="699,132,884,175"/>
+<area shape="rect" id="Node000002" href="$a05907.html" title=" " alt="" coords="307,53,527,112"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="543,104,701,136,696,136,542,109"/>
+<area shape="rect" id="Node000003" href="$a05887.html" title=" " alt="" coords="29,5,234,128"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="249,71,309,76,304,77,250,76"/>
+<area shape="rect" id="Node000004" href="$a05907.html" title=" " alt="" coords="309,168,525,211"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="540,182,675,171,696,171,701,170,676,176,541,187"/>
+<area shape="rect" id="Node000005" href="$a05887.html" title=" " alt="" coords="5,152,258,259"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="273,195,311,195,306,196,274,200"/>
+</map>

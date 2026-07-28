@@ -1,0 +1,7 @@
+<map id="ACE_Asynch_Connect_Result_Impl" name="ACE_Asynch_Connect_Result_Impl">
+<area shape="rect" id="Node000001" title="Abstract base class for all the concrete implementation classes that provide different implementation..." alt="" coords="29,80,186,123"/>
+<area shape="rect" id="Node000003" href="$a06879.html" title="This is that class which will be passed back to the completion handler when the asynchronous connect ..." alt="" coords="5,171,210,213"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="109,136,110,171,105,169,106,140"/>
+<area shape="rect" id="Node000002" href="$a04675.html" title="Abstract base class for the all the classes that provide concrete implementations for ACE_Asynch_Resu..." alt="" coords="19,5,196,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="109,45,110,80,105,79,106,50"/>
+</map>

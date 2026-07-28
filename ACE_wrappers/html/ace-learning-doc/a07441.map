@@ -1,0 +1,15 @@
+<map id="ACE_SPIPE_Stream" name="ACE_SPIPE_Stream">
+<area shape="rect" id="Node000001" title="Defines the methods in the ACE_SPIPE_Stream abstraction." alt="" coords="106,279,252,305"/>
+<area shape="rect" id="Node000002" href="$a07423.html" title="Defines the member functions for the base class of the ACE_SPIPE abstraction." alt="" coords="83,203,179,229"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="148,240,174,279,168,278,146,244"/>
+<area shape="rect" id="Node000003" href="$a05995.html" title="Defines the member functions for the base class of the ACE_IPC_SAP abstraction." alt="" coords="25,104,138,131"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="90,143,105,177,122,202,117,202,101,180,89,148"/>
+<area shape="rect" id="Node000004" href="$a07431.html" title="Defines the SVR4 STREAM pipe address family address format." alt="" coords="162,104,292,131"/>
+<area shape="poly" id="edge7_Node000001_Node000004" title=" " alt="" coords="222,145,185,280,180,277,217,147"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="150,140,137,156,129,179,131,203,126,202,124,178,132,153,154,136"/>
+<area shape="rect" id="Node000005" href="$a04539.html" title="Defines the base class for the &quot;address family independent&quot; address format." alt="" coords="5,5,89,32"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="84,37,206,102,201,105,84,42"/>
+<area shape="poly" id="edge5_Node000005_Node000005" title=" " alt="" coords="104,9,115,19,107,28,91,30,88,26,105,23,110,19,105,14"/>
+<area shape="rect" id="Node000006" href="$a07435.html" title="Contains security attributes." alt="" coords="194,5,406,32"/>
+<area shape="poly" id="edge6_Node000004_Node000006" title=" " alt="" coords="284,43,238,106,234,102,280,46"/>
+</map>

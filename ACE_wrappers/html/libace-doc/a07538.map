@@ -1,0 +1,5 @@
+<map id="ACE_NOOP_Creation_Strategy&lt; SVC_HANDLER &gt;" name="ACE_NOOP_Creation_Strategy&lt; SVC_HANDLER &gt;">
+<area shape="rect" id="Node000001" title="Implements a no&#45;op creation strategy in order to defer decisions regarding creation to some later poi..." alt="" coords="5,96,213,139"/>
+<area shape="rect" id="Node000002" href="$a07491.html" title="Defines the interface for specifying a creation strategy for a SVC_HANDLER." alt="" coords="28,5,190,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="111,62,111,97,107,95,107,66"/>
+</map>

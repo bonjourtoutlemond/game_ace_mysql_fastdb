@@ -1,0 +1,5 @@
+<map id="ACE_Shared_Memory_Pool" name="ACE_Shared_Memory_Pool">
+<area shape="rect" id="Node000001" title="Make a memory pool that is based on System V shared memory (shmget(2) etc.). This implementation allo..." alt="" coords="5,80,190,107"/>
+<area shape="rect" id="Node000002" href="$a05527.html" title="Provides an abstract interface for handling various types of I/O, timer, and signal events." alt="" coords="26,5,169,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="99,46,100,81,95,79,96,50"/>
+</map>

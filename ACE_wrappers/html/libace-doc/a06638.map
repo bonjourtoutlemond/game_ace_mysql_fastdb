@@ -1,0 +1,9 @@
+<map id="ACE_Null_Mutex" name="ACE_Null_Mutex">
+<area shape="rect" id="Node000001" title="Implement a do nothing ACE_Mutex, i.e., all the methods are no ops." alt="" coords="152,5,275,32"/>
+<area shape="rect" id="Node000002" href="$a07827.html" title=" " alt="" coords="149,80,278,107"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="215,46,216,81,211,78,212,50"/>
+<area shape="rect" id="Node000003" href="$a07043.html" title=" " alt="" coords="5,155,206,197"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="187,115,135,156,132,152,182,117"/>
+<area shape="rect" id="Node000004" href="$a07043.html" title=" " alt="" coords="229,155,414,197"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="244,114,296,154,291,154,242,119"/>
+</map>

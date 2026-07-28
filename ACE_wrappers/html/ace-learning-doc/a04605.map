@@ -1,0 +1,15 @@
+<map id="ACE_Asynch_Read_File::Result" name="ACE_Asynch_Read_File::Result">
+<area shape="rect" id="Node000001" title="This is that class which will be passed back to the {handler} when the asynchronous read completes...." alt="" coords="116,333,282,376"/>
+<area shape="rect" id="Node000002" href="$a04591.html" title="This is the class which will be passed back to the ACE_Handler::handle_read_stream when the asynchron..." alt="" coords="5,219,193,261"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="129,271,183,332,178,333,126,276"/>
+<area shape="rect" id="Node000003" href="$a04579.html" title="An interface base class which allows users access to common information related to an asynchronous op..." alt="" coords="26,112,172,139"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="100,151,102,219,96,218,98,156"/>
+<area shape="rect" id="Node000004" href="$a04675.html" title="Abstract base class for the all the classes that provide concrete implementations for ACE_Asynch_Resu..." alt="" coords="105,5,282,32"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="164,44,153,58,109,113,105,110,149,54,167,40"/>
+<area shape="rect" id="Node000005" href="$a04687.html" title="Abstract base class for all the concrete implementation classes that provide different implementation..." alt="" coords="196,104,383,147"/>
+<area shape="poly" id="edge5_Node000005_Node000004" title=" " alt="" coords="234,38,256,54,273,78,285,104,280,103,268,81,252,58,235,43"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="217,155,187,173,153,196,123,220,120,216,149,192,184,168,221,152"/>
+<area shape="rect" id="Node000006" href="$a04703.html" title="This is the abstract base class for all the concrete implementation classes for ACE_Asynch_Read_File:..." alt="" coords="217,219,384,261"/>
+<area shape="poly" id="edge7_Node000006_Node000005" title=" " alt="" coords="295,160,301,219,296,217,292,165"/>
+<area shape="poly" id="edge6_Node000001_Node000006" title=" " alt="" coords="274,272,219,335,216,331,269,274"/>
+</map>

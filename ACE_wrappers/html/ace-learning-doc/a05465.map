@@ -1,0 +1,6 @@
+<map id="ACE_DLL_Manager" name="ACE_DLL_Manager">
+<area shape="rect" id="Node000001" title="This class is a singleton and serves as a factory and repository for instances of ACE_DLL_Handle." alt="" coords="5,104,143,131"/>
+<area shape="poly" id="edge2_Node000001_Node000001" title=" " alt="" coords="159,108,169,117,161,126,143,129,143,124,159,121,164,117,157,113"/>
+<area shape="rect" id="Node000002" href="$a05463.html" title="Provides an abstract interface for handling various DLL operations." alt="" coords="10,5,138,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="76,46,77,104,71,103,72,49"/>
+</map>

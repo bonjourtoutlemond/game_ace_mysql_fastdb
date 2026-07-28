@@ -1,0 +1,5 @@
+<map id="ACE_File_Lock" name="ACE_File_Lock">
+<area shape="rect" id="Node000001" title="A wrapper around the UNIX file locking mechanism." alt="" coords="24,104,137,131"/>
+<area shape="rect" id="Node000002" href="$a06715.html" title="OS file locking structure." alt="" coords="5,5,156,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="83,46,83,104,78,103,78,49"/>
+</map>

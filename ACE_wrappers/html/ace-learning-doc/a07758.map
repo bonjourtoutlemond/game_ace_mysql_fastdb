@@ -1,0 +1,5 @@
+<map id="ACE_Timer_List_Iterator_T&lt; TYPE, FUNCTOR, ACE_LOCK, TIME_POLICY &gt;" name="ACE_Timer_List_Iterator_T&lt; TYPE, FUNCTOR, ACE_LOCK, TIME_POLICY &gt;">
+<area shape="rect" id="Node000001" title="Iterates over an ACE_Timer_List." alt="" coords="5,96,197,155"/>
+<area shape="rect" id="Node000002" href="$a04491.html" title="Generic interface for iterating over a subclass of ACE_Timer_Queue." alt="" coords="10,5,192,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="103,61,104,97,98,95,99,66"/>
+</map>

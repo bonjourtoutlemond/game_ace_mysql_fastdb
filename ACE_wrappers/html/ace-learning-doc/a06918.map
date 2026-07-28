@@ -1,0 +1,5 @@
+<map id="ACE_AIOCB_Notify_Pipe_Manager" name="ACE_AIOCB_Notify_Pipe_Manager">
+<area shape="rect" id="Node000001" title="This class manages the notify pipe of the AIOCB Proactor." alt="" coords="5,80,179,123"/>
+<area shape="rect" id="Node000002" href="$a04663.html" title="This base class defines the interface for receiving the results of asynchronous operations." alt="" coords="41,5,143,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="94,46,95,81,89,79,90,50"/>
+</map>

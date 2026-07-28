@@ -183,6 +183,37 @@ The JSON line protocol is also supported by `game_server`:
 - player mutation: update FastDB and mark record dirty.
 - periodic flush: every few seconds write dirty records back to MySQL and clear dirty flag.
 - manual flush: send `FLUSH` to `dbcache_server` port `9000`.
+- friend persistence: `inter_server` calls `dbcache_server`, and `dbcache_server`
+  stores bidirectional friend rows in MySQL.
+
+The MySQL schema currently contains:
+
+```text
+ace_game_demo.players
+ace_game_demo.friendships
+```
+
+`friendships` stores both directions:
+
+```text
+alice -> bob
+bob   -> alice
+```
+
+Friend flow:
+
+```text
+friend add:
+client -> game_server -> inter_server -> dbcache_server -> MySQL friendships
+
+friend list:
+client -> game_server -> inter_server -> dbcache_server -> MySQL friendships
+
+chat check:
+client -> game_server -> inter_server memory cache
+                              |
+                              +-> dbcache_server -> MySQL on cache miss
+```
 
 This is a learning pattern, not the final production pattern. For real game
 money/items/trading, write critical transactions synchronously to MySQL or

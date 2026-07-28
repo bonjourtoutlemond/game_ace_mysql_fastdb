@@ -1,0 +1,9 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="Node000000" href="$a04995.html" title="This class is the base class for all ACE Capabilities entry subclasses." alt="" coords="5,56,117,83"/>
+<area shape="rect" id="Node000001" href="$a05007.html" title="This class implement the ACE Bool Capability subclass." alt="" coords="169,5,306,32"/>
+<area shape="poly" id="edge185_Node000000_Node000001" title=" " alt="" coords="123,49,190,31,186,34,125,54"/>
+<area shape="rect" id="Node000002" href="$a04999.html" title="This class implement the ACE Integer Capability subclass." alt="" coords="174,56,300,83"/>
+<area shape="poly" id="edge186_Node000000_Node000002" title=" " alt="" coords="132,67,176,68,171,70,133,72"/>
+<area shape="rect" id="Node000003" href="$a05003.html" title="This class implement the ACE String Capability subclass." alt="" coords="165,107,310,133"/>
+<area shape="poly" id="edge187_Node000000_Node000003" title=" " alt="" coords="125,85,191,105,186,107,124,90"/>
+</map>

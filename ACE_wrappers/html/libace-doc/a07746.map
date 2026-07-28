@@ -1,0 +1,9 @@
+<map id="ACE_Timer_Heap_T&lt; TYPE, FUNCTOR, ACE_LOCK, TIME_POLICY &gt;" name="ACE_Timer_Heap_T&lt; TYPE, FUNCTOR, ACE_LOCK, TIME_POLICY &gt;">
+<area shape="rect" id="Node000001" title="Provides a very fast and predictable timer implementation." alt="" coords="5,309,214,368"/>
+<area shape="rect" id="Node000002" href="$a07779.html" title=" " alt="" coords="17,187,202,261"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="111,275,112,310,107,308,108,279"/>
+<area shape="rect" id="Node000003" href="$a07775.html" title=" " alt="" coords="14,96,205,139"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="110,152,112,187,107,186,109,157"/>
+<area shape="rect" id="Node000004" href="$a04499.html" title="Base class for all timer queues of a single type." alt="" coords="37,5,182,48"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="110,61,112,96,107,95,109,66"/>
+</map>

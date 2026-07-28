@@ -1,0 +1,21 @@
+<map id="ACE_Registry::Binding_Iterator::Iteration_State" name="ACE_Registry::Binding_Iterator::Iteration_State">
+<area shape="rect" id="Node000001" title=" " alt="" coords="231,118,393,161"/>
+<area shape="rect" id="Node000002" href="$a07091.html" title="An iterator." alt="" coords="842,146,998,189"/>
+<area shape="poly" id="edge11_Node000002_Node000001" title=" " alt="" coords="353,107,417,68,455,50,495,37,544,28,583,27,673,37,748,38,780,43,819,58,847,77,871,100,907,146,902,145,867,103,843,81,816,63,779,48,748,43,673,42,583,33,544,33,496,42,457,55,420,73,356,111"/>
+<area shape="rect" id="Node000006" href="$a07099.html" title=" " alt="" coords="499,51,669,94"/>
+<area shape="poly" id="edge6_Node000006_Node000001" title=" " alt="" coords="408,113,501,92,497,95,410,118"/>
+<area shape="rect" id="Node000007" href="$a07103.html" title=" " alt="" coords="495,118,673,161"/>
+<area shape="poly" id="edge8_Node000007_Node000001" title=" " alt="" coords="409,137,497,139,492,140,410,142"/>
+<area shape="rect" id="Node000008" href="$a07107.html" title=" " alt="" coords="506,185,662,243"/>
+<area shape="poly" id="edge10_Node000008_Node000001" title=" " alt="" coords="407,163,508,192,503,193,407,168"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="876,196,801,239,756,258,706,276,654,289,600,295,547,294,494,282,444,258,398,226,359,192,332,164,333,159,363,189,401,222,446,253,496,277,547,288,600,290,653,283,705,270,754,253,799,234,870,198"/>
+<area shape="rect" id="Node000003" href="$a07087.html" title="An context representation." alt="" coords="505,339,663,382"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="679,366,749,358,784,348,816,332,851,300,878,261,898,222,910,191,914,188,902,224,883,264,855,304,819,336,786,353,750,363,679,371"/>
+<area shape="rect" id="Node000004" href="$a07459.html" title=" " alt="" coords="224,347,400,374"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="416,358,507,361,502,361,416,363"/>
+<area shape="rect" id="Node000005" href="$a07571.html" title="This class defines a constant for ACE_String_Base which originally was there to circumvent a bug in S..." alt="" coords="5,347,175,374"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="190,358,226,361,221,361,190,363"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="684,84,751,98,819,117,881,146,876,145,817,122,750,103,684,90"/>
+<area shape="poly" id="edge7_Node000002_Node000007" title=" " alt="" coords="688,145,844,161,839,161,688,151"/>
+<area shape="poly" id="edge9_Node000002_Node000008" title=" " alt="" coords="677,203,817,185,844,183,839,184,818,190,678,208"/>
+</map>

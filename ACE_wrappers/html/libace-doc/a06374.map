@@ -1,0 +1,5 @@
+<map id="ACE_MEM_Addr" name="ACE_MEM_Addr">
+<area shape="rect" id="Node000001" title="Defines a C++ wrapper facade for the shared memory transport address family format." alt="" coords="5,80,127,107"/>
+<area shape="rect" id="Node000002" href="$a04539.html" title="Defines the base class for the &quot;address family independent&quot; address format." alt="" coords="24,5,108,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="68,46,69,80,63,79,64,50"/>
+</map>

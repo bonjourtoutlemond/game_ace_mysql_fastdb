@@ -97,6 +97,16 @@ bool MysqlStore::ensure_schema() {
         ") ENGINE=InnoDB")) {
         return false;
     }
+    if (!impl_->query(
+        "CREATE TABLE IF NOT EXISTS friendships ("
+        "player_name VARCHAR(64) NOT NULL,"
+        "friend_name VARCHAR(64) NOT NULL,"
+        "created_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,"
+        "PRIMARY KEY(player_name, friend_name),"
+        "INDEX idx_friend_name(friend_name)"
+        ") ENGINE=InnoDB")) {
+        return false;
+    }
 
     for (int i = 1; i <= 30; ++i) {
         std::ostringstream name;
@@ -199,6 +209,87 @@ bool MysqlStore::save_player(const PlayerRecord& player) {
         << escaped << "'," << player.level << "," << player.exp << ") "
         << "ON DUPLICATE KEY UPDATE level=VALUES(level), exp=VALUES(exp)";
     return impl_->query(sql.str());
+}
+
+bool MysqlStore::add_friendship(const std::string& player, const std::string& target) {
+    if (player.empty() || target.empty() || player == target) {
+        impl_->last_error = "invalid friendship";
+        return false;
+    }
+
+    const std::string player_escaped = impl_->escape(player);
+    const std::string target_escaped = impl_->escape(target);
+
+    if (!impl_->query("START TRANSACTION")) {
+        return false;
+    }
+
+    std::ostringstream first;
+    first << "INSERT IGNORE INTO friendships(player_name, friend_name) VALUES('"
+          << player_escaped << "','" << target_escaped << "')";
+    if (!impl_->query(first.str())) {
+        impl_->query("ROLLBACK");
+        return false;
+    }
+
+    std::ostringstream second;
+    second << "INSERT IGNORE INTO friendships(player_name, friend_name) VALUES('"
+           << target_escaped << "','" << player_escaped << "')";
+    if (!impl_->query(second.str())) {
+        impl_->query("ROLLBACK");
+        return false;
+    }
+
+    return impl_->query("COMMIT");
+}
+
+bool MysqlStore::are_friends(const std::string& player, const std::string& target) {
+    const std::string player_escaped = impl_->escape(player);
+    const std::string target_escaped = impl_->escape(target);
+    const std::string sql =
+        "SELECT 1 FROM friendships WHERE player_name='" + player_escaped +
+        "' AND friend_name='" + target_escaped + "' LIMIT 1";
+    if (!impl_->query(sql)) {
+        return false;
+    }
+
+    MYSQL_RES* res = mysql_store_result(impl_->mysql);
+    if (res == nullptr) {
+        impl_->last_error = mysql_error(impl_->mysql);
+        return false;
+    }
+    const bool exists = mysql_fetch_row(res) != nullptr;
+    mysql_free_result(res);
+    return exists;
+}
+
+int MysqlStore::list_friends(const std::string& player, std::vector<std::string>& out) {
+    out.clear();
+    const std::string player_escaped = impl_->escape(player);
+    const std::string sql =
+        "SELECT friend_name FROM friendships WHERE player_name='" + player_escaped +
+        "' ORDER BY friend_name ASC";
+    if (!impl_->query(sql)) {
+        return 0;
+    }
+
+    MYSQL_RES* res = mysql_store_result(impl_->mysql);
+    if (res == nullptr) {
+        impl_->last_error = mysql_error(impl_->mysql);
+        return 0;
+    }
+
+    int count = 0;
+    MYSQL_ROW row;
+    while ((row = mysql_fetch_row(res)) != nullptr) {
+        const std::string name = row[0] != nullptr ? row[0] : "";
+        if (!name.empty()) {
+            out.push_back(name);
+            ++count;
+        }
+    }
+    mysql_free_result(res);
+    return count;
 }
 
 }  // namespace demo

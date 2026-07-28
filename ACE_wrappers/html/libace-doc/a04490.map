@@ -1,0 +1,19 @@
+<map id="ACE_Timer_Queue_Iterator_T&lt; TYPE &gt;" name="ACE_Timer_Queue_Iterator_T&lt; TYPE &gt;">
+<area shape="rect" id="Node000001" title="Generic interface for iterating over a subclass of ACE_Timer_Queue." alt="" coords="5,303,188,345"/>
+<area shape="rect" id="Node000002" href="$a07743.html" title=" " alt="" coords="236,5,469,64"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="106,287,124,239,151,182,188,124,209,98,234,74,254,62,250,67,237,78,213,101,192,127,156,185,129,241,111,288"/>
+<area shape="rect" id="Node000003" href="$a07751.html" title=" " alt="" coords="257,88,448,147"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="116,288,165,222,198,187,234,156,258,144,255,148,237,161,201,191,169,225,121,291"/>
+<area shape="rect" id="Node000004" href="$a07759.html" title=" " alt="" coords="257,171,448,229"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="141,292,234,239,264,228,260,232,237,244,145,296"/>
+<area shape="rect" id="Node000005" href="$a07787.html" title=" " alt="" coords="257,253,448,312"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="202,305,259,296,254,300,204,309"/>
+<area shape="rect" id="Node000006" href="$a07743.html" title="Iterates over an ACE_Timer_Hash_T." alt="" coords="236,336,469,395"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="202,339,237,345,233,348,204,344"/>
+<area shape="rect" id="Node000007" href="$a07751.html" title="Iterates over an ACE_Timer_Heap_T." alt="" coords="257,419,448,477"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="143,351,237,404,265,418,260,419,234,409,143,357"/>
+<area shape="rect" id="Node000008" href="$a07759.html" title="Iterates over an ACE_Timer_List." alt="" coords="257,501,448,560"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="119,356,169,423,201,457,237,487,259,501,254,502,234,492,198,461,165,426,118,361"/>
+<area shape="rect" id="Node000009" href="$a07787.html" title="Iterates over an ACE_Timer_Wheel." alt="" coords="257,584,448,643"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="109,358,129,407,156,463,192,521,213,547,237,570,259,586,254,586,234,574,209,550,188,524,151,466,124,409,108,363"/>
+</map>

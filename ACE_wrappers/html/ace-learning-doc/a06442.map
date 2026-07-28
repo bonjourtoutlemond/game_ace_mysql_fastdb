@@ -1,0 +1,5 @@
+<map id="ACE_Message_Queue_NT" name="ACE_Message_Queue_NT">
+<area shape="rect" id="Node000001" title="Message Queue implementation using IO completion port on NT." alt="" coords="11,80,191,107"/>
+<area shape="rect" id="Node000002" href="$a06439.html" title="Base class for ACE_Message_Queue, which is the central queuing facility for messages in the ACE frame..." alt="" coords="5,5,197,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="103,46,103,81,99,79,99,50"/>
+</map>

@@ -1,0 +1,51 @@
+<map id="ACE_Stream_Iterator&lt; ACE_SYNCH_DECL, TIME_POLICY &gt;" name="ACE_Stream_Iterator&lt; ACE_SYNCH_DECL, TIME_POLICY &gt;">
+<area shape="rect" id="Node000001" title="Iterate through an ACE_Stream." alt="" coords="1340,468,1537,527"/>
+<area shape="rect" id="Node000002" href="$a06491.html" title=" " alt="" coords="1017,452,1210,511"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="1225,493,1234,493,1342,499,1337,499,1234,499,1225,498"/>
+<area shape="poly" id="edge27_Node000002_Node000002" title=" " alt="" coords="1086,435,1096,428,1113,425,1129,428,1140,433,1145,442,1146,453,1141,450,1140,444,1136,437,1127,433,1114,431,1098,433,1088,440"/>
+<area shape="rect" id="Node000004" href="$a07627.html" title=" " alt="" coords="1349,337,1528,396"/>
+<area shape="poly" id="edge25_Node000004_Node000002" title=" " alt="" coords="1176,442,1233,415,1290,396,1351,383,1346,384,1292,401,1235,420,1178,447"/>
+<area shape="rect" id="Node000003" href="$a06487.html" title="Workaround HP/C++ compiler bug with enums in templates." alt="" coords="660,496,796,523"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="811,501,1019,488,1014,489,812,506"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="1387,404,1353,427,1317,444,1264,461,1211,472,1210,467,1263,456,1315,439,1350,422,1382,406"/>
+<area shape="poly" id="edge26_Node000004_Node000004" title=" " alt="" coords="1410,320,1421,314,1438,311,1454,313,1465,319,1471,327,1471,339,1466,336,1466,329,1461,323,1452,318,1438,316,1423,318,1413,325"/>
+<area shape="rect" id="Node000005" href="$a07619.html" title="Direct base class for the ACE_Task template." alt="" coords="1053,331,1174,357"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="1189,347,1351,360,1346,361,1190,352"/>
+<area shape="rect" id="Node000006" href="$a07247.html" title="Provide the abstract base class common to all service implementations." alt="" coords="656,299,801,325"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="816,317,1055,338,1050,340,817,322"/>
+<area shape="rect" id="Node000007" href="$a05527.html" title="Provides an abstract interface for handling various types of I/O, timer, and signal events." alt="" coords="270,203,412,229"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="425,231,509,250,596,275,620,284,663,298,658,299,618,289,594,280,507,256,426,236"/>
+<area shape="rect" id="Node000035" href="$a06623.html" title="Abstract class used for notifying an interested party." alt="" coords="639,197,817,224"/>
+<area shape="poly" id="edge21_Node000035_Node000007" title=" " alt="" coords="427,212,641,211,636,214,429,218"/>
+<area shape="rect" id="Node000014" href="$a07307.html" title="Provide the abstract base class used to access dynamic linking facilities." alt="" coords="270,267,412,293"/>
+<area shape="poly" id="edge7_Node000006_Node000014" title=" " alt="" coords="428,285,657,305,653,308,429,290"/>
+<area shape="rect" id="Node000015" href="$a07675.html" title="Manages a pool of threads." alt="" coords="652,445,805,472"/>
+<area shape="poly" id="edge8_Node000005_Node000015" title=" " alt="" coords="790,438,1068,357,1063,359,791,443"/>
+<area shape="poly" id="edge16_Node000015_Node000015" title=" " alt="" coords="692,428,704,421,728,419,750,421,764,427,768,437,761,447,758,443,763,436,760,431,749,426,728,424,706,426,694,433"/>
+<area shape="rect" id="Node000016" href="$a05303.html" title=" " alt="" coords="248,605,434,648"/>
+<area shape="poly" id="edge9_Node000015_Node000016" title=" " alt="" coords="450,622,488,615,526,604,562,587,593,564,600,554,604,545,604,525,605,504,609,493,617,482,633,471,648,467,653,465,635,476,621,486,614,495,610,505,610,525,609,546,605,557,597,567,565,592,528,609,489,620,451,627"/>
+<area shape="rect" id="Node000025" href="$a05303.html" title=" " alt="" coords="254,672,428,731"/>
+<area shape="poly" id="edge10_Node000015_Node000025" title=" " alt="" coords="444,705,484,701,524,692,561,675,593,650,606,630,611,610,609,590,605,569,598,526,603,504,617,482,632,470,649,466,653,463,635,475,621,486,608,506,604,526,610,568,615,589,616,611,611,633,597,654,564,680,526,697,485,706,444,710"/>
+<area shape="rect" id="Node000026" href="$a06599.html" title=" " alt="" coords="244,317,439,360"/>
+<area shape="poly" id="edge11_Node000015_Node000026" title=" " alt="" coords="453,351,525,366,596,387,657,414,708,445,703,445,655,419,594,392,524,371,454,357"/>
+<area shape="rect" id="Node000028" href="$a07679.html" title="ACE_Thread_Mutex wrapper (only valid for threads in the same process)." alt="" coords="5,429,145,456"/>
+<area shape="poly" id="edge12_Node000015_Node000028" title=" " alt="" coords="159,425,169,424,220,424,408,424,490,425,595,434,660,444,654,445,595,439,490,431,408,429,220,429,169,429,162,430"/>
+<area shape="rect" id="Node000029" href="$a05223.html" title="ACE_Condition template specialization written using ACE_Mutexes. This allows threads to block until s..." alt="" coords="266,456,416,499"/>
+<area shape="poly" id="edge14_Node000029_Node000028" title=" " alt="" coords="160,451,268,466,264,469,161,456"/>
+<area shape="poly" id="edge13_Node000015_Node000029" title=" " alt="" coords="431,471,653,461,649,464,432,476"/>
+<area shape="rect" id="Node000030" href="$a05619.html" title=" " alt="" coords="252,523,430,581"/>
+<area shape="poly" id="edge15_Node000015_Node000030" title=" " alt="" coords="445,538,520,522,594,498,618,482,655,472,650,474,620,487,596,503,521,527,447,543"/>
+<area shape="rect" id="Node000032" href="$a06447.html" title=" " alt="" coords="1025,159,1202,217"/>
+<area shape="poly" id="edge17_Node000004_Node000032" title=" " alt="" coords="1182,223,1386,337,1381,337,1181,228"/>
+<area shape="rect" id="Node000033" href="$a06439.html" title="Base class for ACE_Message_Queue, which is the central queuing facility for messages in the ACE frame..." alt="" coords="632,248,824,275"/>
+<area shape="poly" id="edge18_Node000032_Node000033" title=" " alt="" coords="838,247,915,236,993,222,1027,215,1022,217,994,227,916,241,840,252"/>
+<area shape="rect" id="Node000034" href="$a08219.html" title="Stores messages for use throughout ACE (particularly in an ACE_Message_Queue)." alt="" coords="654,29,803,56"/>
+<area shape="poly" id="edge19_Node000032_Node000034" title=" " alt="" coords="818,43,906,55,951,66,994,83,1022,99,1047,117,1089,159,1084,158,1044,121,1019,103,992,88,950,72,905,60,819,48"/>
+<area shape="poly" id="edge20_Node000032_Node000035" title=" " alt="" coords="832,215,911,215,993,211,1027,208,1022,210,994,216,911,221,833,220"/>
+<area shape="rect" id="Node000036" href="$a05203.html" title=" " alt="" coords="619,80,837,123"/>
+<area shape="poly" id="edge22_Node000032_Node000036" title=" " alt="" coords="852,111,923,122,994,138,1049,158,1044,159,993,143,922,127,853,116"/>
+<area shape="rect" id="Node000037" href="$a05199.html" title=" " alt="" coords="254,88,428,115"/>
+<area shape="poly" id="edge23_Node000036_Node000037" title=" " alt="" coords="443,99,621,100,616,103,445,104"/>
+<area shape="rect" id="Node000038" href="$a07699.html" title="Implement the system time policy for ACE." alt="" coords="638,147,818,173"/>
+<area shape="poly" id="edge24_Node000032_Node000038" title=" " alt="" coords="834,165,1027,181,1022,183,834,170"/>
+</map>

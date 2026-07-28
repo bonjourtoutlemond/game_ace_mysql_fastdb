@@ -1,8 +1,10 @@
 #include "common.h"
 #include "fastdb_cache.h"
 
+#include <ace/Guard_T.h>
 #include <ace/OS_NS_unistd.h>
 #include <ace/Thread_Manager.h>
+#include <ace/Thread_Mutex.h>
 
 #include <atomic>
 #include <filesystem>
@@ -14,6 +16,7 @@ namespace {
 struct State {
     demo::FastDbCache cache;
     demo::MysqlStore mysql;
+    ACE_Thread_Mutex storage_mutex;
     std::atomic<bool> running{true};
     int flush_sec = 5;
 };
@@ -28,6 +31,7 @@ ACE_THR_FUNC_RETURN flush_loop(void* arg) {
     auto* state = static_cast<State*>(arg);
     while (state->running.load()) {
         ACE_OS::sleep(state->flush_sec);
+        ACE_Guard<ACE_Thread_Mutex> guard(state->storage_mutex);
         const int n = state->cache.flush_dirty(state->mysql);
         if (n > 0) {
             demo::log("dbcache", "flushed dirty players to MySQL: " + std::to_string(n));
@@ -48,6 +52,7 @@ void handle_client(State& state, ACE_SOCK_Stream& stream) {
     } else if (parts[0] == "PING") {
         demo::send_line(stream, "OK PONG");
     } else if (parts[0] == "LOGIN" && parts.size() >= 2) {
+        ACE_Guard<ACE_Thread_Mutex> guard(state.storage_mutex);
         demo::PlayerRecord player;
         if (state.cache.login(parts[1], state.mysql, player)) {
             demo::send_line(stream, player_line(player));
@@ -55,6 +60,7 @@ void handle_client(State& state, ACE_SOCK_Stream& stream) {
             demo::send_line(stream, "ERR mysql " + state.mysql.last_error());
         }
     } else if (parts[0] == "ADD_EXP" && parts.size() >= 3) {
+        ACE_Guard<ACE_Thread_Mutex> guard(state.storage_mutex);
         demo::PlayerRecord player;
         if (!state.cache.add_exp(parts[1], demo::parse_int(parts[2].c_str(), 0), player)) {
             state.cache.login(parts[1], state.mysql, player);
@@ -62,9 +68,11 @@ void handle_client(State& state, ACE_SOCK_Stream& stream) {
         }
         demo::send_line(stream, player_line(player));
     } else if (parts[0] == "FLUSH") {
+        ACE_Guard<ACE_Thread_Mutex> guard(state.storage_mutex);
         const int n = state.cache.flush_dirty(state.mysql);
         demo::send_line(stream, "OK FLUSHED " + std::to_string(n));
     } else if (parts[0] == "LIST_PLAYERS" && parts.size() >= 3) {
+        ACE_Guard<ACE_Thread_Mutex> guard(state.storage_mutex);
         const int offset = demo::parse_int(parts[1].c_str(), 0);
         const int limit = demo::parse_int(parts[2].c_str(), 10);
         std::vector<demo::PlayerRecord> players;
@@ -76,7 +84,30 @@ void handle_client(State& state, ACE_SOCK_Stream& stream) {
         }
         demo::send_line(stream, os.str());
     } else if (parts[0] == "PLAYER_EXISTS" && parts.size() >= 2) {
+        ACE_Guard<ACE_Thread_Mutex> guard(state.storage_mutex);
         demo::send_line(stream, state.mysql.player_exists(parts[1]) ? "OK EXISTS 1" : "OK EXISTS 0");
+    } else if (parts[0] == "FRIEND_ADD" && parts.size() >= 3) {
+        ACE_Guard<ACE_Thread_Mutex> guard(state.storage_mutex);
+        if (!state.mysql.player_exists(parts[1]) || !state.mysql.player_exists(parts[2])) {
+            demo::send_line(stream, "ERR player not found");
+        } else if (state.mysql.add_friendship(parts[1], parts[2])) {
+            demo::send_line(stream, "OK FRIEND_ADDED " + parts[2]);
+        } else {
+            demo::send_line(stream, "ERR mysql " + state.mysql.last_error());
+        }
+    } else if (parts[0] == "FRIEND_LIST" && parts.size() >= 2) {
+        ACE_Guard<ACE_Thread_Mutex> guard(state.storage_mutex);
+        std::vector<std::string> friends;
+        const int n = state.mysql.list_friends(parts[1], friends);
+        std::ostringstream os;
+        os << "OK FRIENDS " << n;
+        for (const auto& name : friends) {
+            os << " " << name;
+        }
+        demo::send_line(stream, os.str());
+    } else if (parts[0] == "IS_FRIEND" && parts.size() >= 3) {
+        ACE_Guard<ACE_Thread_Mutex> guard(state.storage_mutex);
+        demo::send_line(stream, state.mysql.are_friends(parts[1], parts[2]) ? "OK FRIEND YES" : "OK FRIEND NO");
     } else {
         demo::send_line(stream, "ERR unknown command");
     }
@@ -98,6 +129,7 @@ ACE_THR_FUNC_RETURN client_thread(void* arg) {
 
 int main(int argc, char* argv[]) {
     uint16_t port = 9000;
+    // fastdb 本地库文件路径：缓存数据以持久化方式落在该 .fdb 文件中（崩溃可恢复）
     std::string fastdb_file = "data/fastdb/player_cache.fdb";
     int flush_sec = 5;
 
@@ -120,6 +152,7 @@ int main(int argc, char* argv[]) {
         demo::log("dbcache", "MySQL connect/schema failed: " + state.mysql.last_error());
         return 2;
     }
+    // 打开 fastdb 缓存库（内部调用 dbDatabase::open 以文件持久化模式建立本地库）
     if (!state.cache.open(fastdb_file)) {
         demo::log("dbcache", "FastDB open failed: " + fastdb_file);
         return 3;

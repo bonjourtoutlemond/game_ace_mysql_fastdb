@@ -1,0 +1,9 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="Node000000" href="$a07267.html" title="The abstract base class of the hierarchy that defines the contents of the ACE_Service_Repository...." alt="" coords="5,56,173,83"/>
+<area shape="rect" id="Node000001" href="$a07275.html" title="Define the methods for handling the configuration of ACE_Modules." alt="" coords="244,5,378,32"/>
+<area shape="poly" id="edge443_Node000000_Node000001" title=" " alt="" coords="165,49,252,31,247,34,166,54"/>
+<area shape="rect" id="Node000002" href="$a07271.html" title="Define the methods for handling the configuration of ACE_Service_Objects." alt="" coords="221,56,401,83"/>
+<area shape="poly" id="edge444_Node000000_Node000002" title=" " alt="" coords="188,67,223,69,218,70,189,72"/>
+<area shape="rect" id="Node000003" href="$a07279.html" title="Define the methods for handling the configuration of ACE_Streams." alt="" coords="244,107,378,133"/>
+<area shape="poly" id="edge445_Node000000_Node000003" title=" " alt="" coords="166,84,252,105,247,107,165,89"/>
+</map>

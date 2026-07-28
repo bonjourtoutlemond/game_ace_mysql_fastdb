@@ -35,6 +35,9 @@ mmorpg_demo/data/
 # To version it, remove third_party/fastdb/.git first or convert it to a submodule.
 third_party/fastdb/
 
+# Legacy online project kept outside version control.
+mmorpg_demo_online/
+
 # OS/editor noise
 Thumbs.db
 Desktop.ini

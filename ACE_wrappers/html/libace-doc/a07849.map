@@ -1,0 +1,11 @@
+<map id="ACE_Token_Request" name="ACE_Token_Request">
+<area shape="rect" id="Node000001" title="Message format for delivering requests to the ACE_Token Server." alt="" coords="53,261,201,288"/>
+<area shape="rect" id="Node000002" href="$a07855.html" title=" " alt="" coords="5,135,161,177"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="98,190,125,261,120,261,94,194"/>
+<area shape="rect" id="Node000003" href="$a07603.html" title="Contains the values of options used to determine the synchronous and asynchronous behavior." alt="" coords="185,143,330,169"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="239,180,179,239,148,263,145,258,176,235,234,182"/>
+<area shape="poly" id="edge3_Node000003_Node000003" title=" " alt="" coords="346,144,354,149,357,156,349,166,331,171,330,166,346,162,352,156,350,153,345,150"/>
+<area shape="rect" id="Node000004" href="$a07723.html" title="Operations on &quot;timeval&quot; structures, which express time in seconds (secs) and microseconds (usecs)." alt="" coords="196,15,320,41"/>
+<area shape="poly" id="edge4_Node000003_Node000004" title=" " alt="" coords="259,55,260,143,255,141,256,59"/>
+<area shape="poly" id="edge5_Node000004_Node000004" title=" " alt="" coords="335,17,346,28,339,38,321,41,319,36,336,33,341,28,335,23"/>
+</map>

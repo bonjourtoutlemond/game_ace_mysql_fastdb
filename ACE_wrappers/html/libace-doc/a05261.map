@@ -1,0 +1,9 @@
+<map id="ACE_Configuration_Section_Key_Heap" name="ACE_Configuration_Section_Key_Heap">
+<area shape="rect" id="Node000001" title="Internal section key class for heap based configuration database." alt="" coords="597,35,782,77"/>
+<area shape="rect" id="Node000002" href="$a05227.html" title="A base class for internal handles to section keys for configuration implementations." alt="" coords="268,5,449,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="464,24,574,35,599,40,594,41,573,40,465,29"/>
+<area shape="rect" id="Node000003" href="$a05867.html" title="Forward iterator for the ACE_Hash_Map_Manager_Ex." alt="" coords="250,56,467,131"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="483,93,573,85,618,78,623,78,574,91,483,98"/>
+<area shape="rect" id="Node000004" href="$a05859.html" title="Base iterator for the ACE_Hash_Map_Manager_Ex." alt="" coords="5,56,201,131"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="216,91,252,93,247,94,216,96"/>
+</map>

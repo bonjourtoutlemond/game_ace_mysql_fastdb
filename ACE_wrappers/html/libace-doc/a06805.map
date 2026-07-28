@@ -1,0 +1,9 @@
+<map id="ACE_PI_Control_Block::ACE_Name_Node" name="ACE_PI_Control_Block::ACE_Name_Node">
+<area shape="rect" id="Node000001" title="This class supports &quot;named memory regions&quot; within ACE_Malloc." alt="" coords="60,233,218,276"/>
+<area shape="rect" id="Node000002" href="$a04907.html" title=" " alt="" coords="5,97,187,140"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="109,153,135,233,129,233,105,156"/>
+<area shape="rect" id="Node000003" href="$a04911.html" title=" " alt="" coords="211,97,360,140"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="255,150,163,235,160,231,249,151"/>
+<area shape="rect" id="Node000004" href="$a04907.html" title="A proxy that keeps track of the relative offset of a &quot;pointer&quot; from its base address...." alt="" coords="195,5,376,48"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="287,61,288,98,283,96,284,66"/>
+</map>

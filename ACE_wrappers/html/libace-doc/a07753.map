@@ -1,0 +1,21 @@
+<map id="ACE_Timer_List_T&lt; TYPE, FUNCTOR, ACE_LOCK, TIME_POLICY &gt;" name="ACE_Timer_List_T&lt; TYPE, FUNCTOR, ACE_LOCK, TIME_POLICY &gt;">
+<area shape="rect" id="Node000001" title="Provides a simple implementation of timers." alt="" coords="873,216,1082,275"/>
+<area shape="rect" id="Node000002" href="$a07779.html" title=" " alt="" coords="582,147,767,221"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="782,203,875,224,870,224,782,208"/>
+<area shape="rect" id="Node000003" href="$a07775.html" title=" " alt="" coords="260,5,450,48"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="432,51,451,57,504,74,556,96,630,146,624,146,554,101,503,79,449,63,432,56"/>
+<area shape="rect" id="Node000004" href="$a04499.html" title="Base class for all timer queues of a single type." alt="" coords="5,5,151,48"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="165,24,261,25,257,28,167,29"/>
+<area shape="rect" id="Node000005" href="$a05615.html" title=" " alt="" coords="263,72,447,115"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="448,117,585,157,579,158,447,122"/>
+<area shape="rect" id="Node000006" href="$a07707.html" title=" " alt="" coords="263,232,447,259"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="462,238,554,224,580,220,585,219,556,229,463,243"/>
+<area shape="rect" id="Node000007" href="$a07723.html" title="Operations on &quot;timeval&quot; structures, which express time in seconds (secs) and microseconds (usecs)." alt="" coords="16,196,140,223"/>
+<area shape="poly" id="edge8_Node000002_Node000007" title=" " alt="" coords="155,201,175,200,582,184,581,189,175,205,156,206"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="155,221,175,224,265,236,260,238,174,229,156,226"/>
+<area shape="poly" id="edge7_Node000007_Node000007" title=" " alt="" coords="53,179,62,172,78,169,93,172,102,178,104,187,101,197,96,194,99,187,97,181,91,177,78,175,64,177,58,182"/>
+<area shape="rect" id="Node000008" href="$a07759.html" title=" " alt="" coords="579,260,770,319"/>
+<area shape="poly" id="edge9_Node000001_Node000008" title=" " alt="" coords="786,271,870,261,876,260,786,276"/>
+<area shape="rect" id="Node000009" href="$a04491.html" title="Generic interface for iterating over a subclass of ACE_Timer_Queue." alt="" coords="264,283,446,325"/>
+<area shape="poly" id="edge10_Node000008_Node000009" title=" " alt="" coords="461,296,582,294,576,294,462,302"/>
+</map>

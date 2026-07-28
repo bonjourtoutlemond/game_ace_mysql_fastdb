@@ -1,0 +1,5 @@
+<map id="ACE_MMAP_Memory_Pool" name="ACE_MMAP_Memory_Pool">
+<area shape="rect" id="Node000001" title="Make a memory pool that is based on mmap(2). This implementation allows memory to be shared between p..." alt="" coords="5,80,189,107"/>
+<area shape="rect" id="Node000002" href="$a05527.html" title="Provides an abstract interface for handling various types of I/O, timer, and signal events." alt="" coords="26,5,168,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="99,46,99,81,95,79,95,50"/>
+</map>

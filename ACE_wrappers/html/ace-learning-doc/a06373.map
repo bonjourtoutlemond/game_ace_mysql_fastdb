@@ -1,0 +1,16 @@
+<map id="ACE_MEM_Addr" name="ACE_MEM_Addr">
+<area shape="rect" id="Node000001" title="Defines a C++ wrapper facade for the shared memory transport address family format." alt="" coords="814,84,936,111"/>
+<area shape="rect" id="Node000002" href="$a04539.html" title="Defines the base class for the &quot;address family independent&quot; address format." alt="" coords="310,53,394,80"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="408,64,580,66,685,71,791,80,816,86,811,86,790,85,685,77,579,72,409,69"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="326,36,335,29,352,27,368,29,378,35,380,45,376,55,372,51,375,44,373,38,366,34,352,32,337,34,329,40"/>
+<area shape="rect" id="Node000003" href="$a05967.html" title="Defines a C++ wrapper facade for the Internet domain address family format." alt="" coords="584,117,705,144"/>
+<area shape="poly" id="edge4_Node000003_Node000002" title=" " alt="" coords="409,76,586,117,581,118,409,82"/>
+<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="721,131,790,125,841,112,846,111,791,131,721,137"/>
+<area shape="rect" id="Node000004" href="$a05971.html" title=" " alt="" coords="5,152,159,179"/>
+<area shape="poly" id="edge5_Node000003_Node000004" title=" " alt="" coords="173,148,182,147,404,132,586,130,581,132,404,138,183,152,175,153"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="268,179,436,221"/>
+<area shape="poly" id="edge7_Node000005_Node000004" title=" " alt="" coords="174,174,270,188,265,190,174,180"/>
+<area shape="poly" id="edge6_Node000003_Node000005" title=" " alt="" coords="451,192,505,184,559,171,592,158,619,146,624,144,594,162,561,176,506,189,452,197"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="271,245,433,272"/>
+<area shape="poly" id="edge8_Node000003_Node000006" title=" " alt="" coords="448,253,504,242,559,220,583,203,603,183,633,146,637,143,608,186,586,207,561,225,506,247,449,258"/>
+</map>

@@ -1,0 +1,13 @@
+<map id="ACE_Handler" name="ACE_Handler">
+<area shape="rect" id="Node000001" title="This base class defines the interface for receiving the results of asynchronous operations." alt="" coords="5,147,107,173"/>
+<area shape="rect" id="Node000002" href="$a06919.html" title="This class manages the notify pipe of the AIOCB Proactor." alt="" coords="171,5,344,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="74,133,109,94,153,58,179,47,175,50,156,62,112,98,79,136"/>
+<area shape="rect" id="Node000003" href="$a04571.html" title="This class is an example of the Acceptor Pattern. This class will accept new connections and create n..." alt="" coords="178,72,338,115"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="110,139,154,124,191,114,187,117,156,129,113,144"/>
+<area shape="rect" id="Node000004" href="$a04575.html" title="This class is an example of the Connector pattern. This class will establish new connections and crea..." alt="" coords="174,139,342,181"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="122,157,176,159,171,161,123,163"/>
+<area shape="rect" id="Node000005" href="$a06827.html" title="Auxillary handler for doing &lt;Asynch_Transmit_File&gt; in Unix. &lt;ACE_POSIX_Asynch_Transmit_File&gt; internal..." alt="" coords="155,205,361,248"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="112,176,156,191,192,204,186,205,154,196,112,181"/>
+<area shape="rect" id="Node000006" href="$a04671.html" title="This base class defines the interface for the ACE_Asynch_Acceptor to call into when new connection ar..." alt="" coords="182,272,334,299"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="77,183,112,223,133,242,156,258,184,272,179,272,153,262,129,246,108,226,75,188"/>
+</map>

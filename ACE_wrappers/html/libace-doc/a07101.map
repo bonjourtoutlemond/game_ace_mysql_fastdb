@@ -1,0 +1,21 @@
+<map id="ACE_Registry::Binding_Iterator::Context_Iteration" name="ACE_Registry::Binding_Iterator::Context_Iteration">
+<area shape="rect" id="Node000001" title=" " alt="" coords="495,5,673,48"/>
+<area shape="rect" id="Node000003" href="$a07091.html" title="An iterator." alt="" coords="832,77,988,120"/>
+<area shape="poly" id="edge8_Node000003_Node000001" title=" " alt="" coords="688,49,697,51,834,83,829,83,696,56,687,54"/>
+<area shape="rect" id="Node000002" href="$a07095.html" title=" " alt="" coords="1169,92,1331,135"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="1180,86,1144,77,1051,56,978,45,808,32,673,28,673,23,808,27,978,40,1052,51,1146,72,1185,86"/>
+<area shape="poly" id="edge11_Node000003_Node000002" title=" " alt="" coords="1156,136,1145,140,1078,147,1011,140,957,123,958,118,1013,135,1078,141,1145,135,1151,136"/>
+<area shape="rect" id="Node000007" href="$a07099.html" title=" " alt="" coords="1381,143,1550,185"/>
+<area shape="poly" id="edge7_Node000007_Node000002" title=" " alt="" coords="1347,133,1383,144,1377,144,1346,139"/>
+<area shape="rect" id="Node000008" href="$a07107.html" title=" " alt="" coords="1387,43,1544,101"/>
+<area shape="poly" id="edge10_Node000008_Node000002" title=" " alt="" coords="1346,92,1384,87,1389,87,1347,97"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="1004,100,1171,110,1166,110,1004,105"/>
+<area shape="rect" id="Node000004" href="$a07087.html" title="An context representation." alt="" coords="505,88,663,131"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="678,108,808,105,834,106,829,107,808,111,679,113"/>
+<area shape="rect" id="Node000005" href="$a07459.html" title=" " alt="" coords="224,96,400,123"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="416,107,507,109,502,110,416,112"/>
+<area shape="rect" id="Node000006" href="$a07571.html" title="This class defines a constant for ACE_String_Base which originally was there to circumvent a bug in S..." alt="" coords="5,96,175,123"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="190,107,226,109,221,110,190,112"/>
+<area shape="poly" id="edge6_Node000003_Node000007" title=" " alt="" coords="1368,176,1287,182,1197,182,1103,172,1011,152,977,139,947,123,948,118,979,134,1013,147,1104,167,1198,176,1287,177,1362,176"/>
+<area shape="poly" id="edge9_Node000003_Node000008" title=" " alt="" coords="1369,67,1204,66,1108,69,1012,77,989,81,988,76,1012,72,1108,64,1204,61,1375,66"/>
+</map>

@@ -53,7 +53,7 @@ Set-Location '$($demoRoot -replace "'", "''")'
 
 Start-DemoProcess "dbcache" (Join-Path $bin "dbcache_server.exe") @("--port", "9000", "--fastdb", "data\fastdb\player_cache.fdb", "--flush-sec", "3")
 Start-Sleep -Milliseconds 500
-Start-DemoProcess "inter" (Join-Path $bin "inter_server.exe") @("--port", "7000")
+Start-DemoProcess "inter" (Join-Path $bin "inter_server.exe") @("--port", "7000", "--db-port", "9000")
 Start-Sleep -Milliseconds 500
 Start-DemoProcess "game1" (Join-Path $bin "game_server.exe") @("--id", "game1", "--client-port", "5001", "--intra-port", "6001", "--inter-port", "7000", "--db-port", "9000")
 Start-DemoProcess "game2" (Join-Path $bin "game_server.exe") @("--id", "game2", "--client-port", "5002", "--intra-port", "6002", "--inter-port", "7000", "--db-port", "9000")

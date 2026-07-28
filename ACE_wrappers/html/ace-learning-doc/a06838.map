@@ -1,0 +1,14 @@
+<map id="ACE_POSIX_Asynch_Read_Stream_Result" name="ACE_POSIX_Asynch_Read_Stream_Result">
+<area shape="rect" id="Node000001" title="This class provides concrete implementation for &lt;ACE_Asynch_Read_Stream::Result&gt; class for POSIX plat..." alt="" coords="112,171,299,213"/>
+<area shape="rect" id="Node000006" href="$a06855.html" title="This class provides concrete implementation for &lt;ACE_Asynch_Read_File::Result&gt; class for POSIX platfo..." alt="" coords="112,261,299,304"/>
+<area shape="poly" id="edge6_Node000001_Node000006" title=" " alt="" coords="208,227,208,262,203,260,204,231"/>
+<area shape="rect" id="Node000002" href="$a04687.html" title="Abstract base class for all the concrete implementation classes that provide different implementation..." alt="" coords="5,80,193,123"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="136,130,183,169,178,171,135,135"/>
+<area shape="rect" id="Node000003" href="$a04675.html" title="Abstract base class for the all the classes that provide concrete implementations for ACE_Asynch_Resu..." alt="" coords="49,5,226,32"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="124,48,111,81,106,79,126,44"/>
+<area shape="rect" id="Node000004" href="$a06831.html" title=" " alt="" coords="217,88,410,115"/>
+<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="179,36,289,86,284,89,179,41"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="289,123,232,172,229,168,284,126"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="288,5,340,32"/>
+<area shape="poly" id="edge5_Node000004_Node000005" title=" " alt="" coords="315,45,316,89,311,87,312,50"/>
+</map>

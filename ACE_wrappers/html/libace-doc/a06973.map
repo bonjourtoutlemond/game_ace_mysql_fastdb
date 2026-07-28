@@ -1,0 +1,5 @@
+<map id="ACE_Process_Mutex" name="ACE_Process_Mutex">
+<area shape="rect" id="Node000001" title="A wrapper for mutexes that can be used across processes on the same host machine, as well as within a..." alt="" coords="5,104,153,131"/>
+<area shape="rect" id="Node000002" href="$a06547.html" title="ACE_Mutex wrapper (valid in same process or across processes (depending on TYPE flag))...." alt="" coords="33,5,125,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="81,46,82,104,76,103,77,49"/>
+</map>

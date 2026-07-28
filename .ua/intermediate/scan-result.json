@@ -1,0 +1,218 @@
+{
+  "scriptCompleted": true,
+  "contentDigest": "62dac153be8c7967f9feb3ee3094393c22765d5cf9e2e4adcb7308d32ca463b0",
+  "files": [
+    {
+      "path": "ACE_wrappers对比Boost.Asio有什么优势.md",
+      "language": "markdown",
+      "sizeLines": 109,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "Boost.Asio对比ACE_wrappers有什么优势.md",
+      "language": "markdown",
+      "sizeLines": 107,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "README.md",
+      "language": "markdown",
+      "sizeLines": 2,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/ACE_wrappers_source_guide.md",
+      "language": "markdown",
+      "sizeLines": 845,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "fastdb_redis.md",
+      "language": "markdown",
+      "sizeLines": 200,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "git.bat",
+      "language": "batch",
+      "sizeLines": 174,
+      "fileCategory": "script"
+    },
+    {
+      "path": "mmorpg_demo/CMakeLists.txt",
+      "language": "txt",
+      "sizeLines": 115,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "mmorpg_demo/README.md",
+      "language": "markdown",
+      "sizeLines": 220,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "mmorpg_demo/build.bat",
+      "language": "batch",
+      "sizeLines": 144,
+      "fileCategory": "script"
+    },
+    {
+      "path": "mmorpg_demo/docs/json_protocol.md",
+      "language": "markdown",
+      "sizeLines": 147,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs",
+      "language": "csharp",
+      "sizeLines": 194,
+      "fileCategory": "code"
+    },
+    {
+      "path": "mmorpg_demo/scripts/run_with_tee.ps1",
+      "language": "powershell",
+      "sizeLines": 45,
+      "fileCategory": "script"
+    },
+    {
+      "path": "mmorpg_demo/scripts/scripted_test.ps1",
+      "language": "powershell",
+      "sizeLines": 60,
+      "fileCategory": "script"
+    },
+    {
+      "path": "mmorpg_demo/scripts/start_clients.bat",
+      "language": "batch",
+      "sizeLines": 10,
+      "fileCategory": "script"
+    },
+    {
+      "path": "mmorpg_demo/scripts/start_clients.ps1",
+      "language": "powershell",
+      "sizeLines": 42,
+      "fileCategory": "script"
+    },
+    {
+      "path": "mmorpg_demo/scripts/start_demo.bat",
+      "language": "batch",
+      "sizeLines": 10,
+      "fileCategory": "script"
+    },
+    {
+      "path": "mmorpg_demo/scripts/start_demo.ps1",
+      "language": "powershell",
+      "sizeLines": 61,
+      "fileCategory": "script"
+    },
+    {
+      "path": "mmorpg_demo/scripts/start_mysql.ps1",
+      "language": "powershell",
+      "sizeLines": 73,
+      "fileCategory": "script"
+    },
+    {
+      "path": "mmorpg_demo/scripts/stop_demo.bat",
+      "language": "batch",
+      "sizeLines": 10,
+      "fileCategory": "script"
+    },
+    {
+      "path": "mmorpg_demo/scripts/stop_demo.ps1",
+      "language": "powershell",
+      "sizeLines": 35,
+      "fileCategory": "script"
+    },
+    {
+      "path": "mmorpg_demo/src/client/client_main.cpp",
+      "language": "cpp",
+      "sizeLines": 565,
+      "fileCategory": "code"
+    },
+    {
+      "path": "mmorpg_demo/src/common/common.cpp",
+      "language": "cpp",
+      "sizeLines": 132,
+      "fileCategory": "code"
+    },
+    {
+      "path": "mmorpg_demo/src/common/common.h",
+      "language": "c",
+      "sizeLines": 36,
+      "fileCategory": "code"
+    },
+    {
+      "path": "mmorpg_demo/src/dbcache/dbcache_main.cpp",
+      "language": "cpp",
+      "sizeLines": 177,
+      "fileCategory": "code"
+    },
+    {
+      "path": "mmorpg_demo/src/dbcache/fastdb_cache.cpp",
+      "language": "cpp",
+      "sizeLines": 167,
+      "fileCategory": "code"
+    },
+    {
+      "path": "mmorpg_demo/src/dbcache/fastdb_cache.h",
+      "language": "c",
+      "sizeLines": 32,
+      "fileCategory": "code"
+    },
+    {
+      "path": "mmorpg_demo/src/dbcache/mysql_store.cpp",
+      "language": "cpp",
+      "sizeLines": 295,
+      "fileCategory": "code"
+    },
+    {
+      "path": "mmorpg_demo/src/dbcache/mysql_store.h",
+      "language": "c",
+      "sizeLines": 34,
+      "fileCategory": "code"
+    },
+    {
+      "path": "mmorpg_demo/src/dbcache/player_record.h",
+      "language": "c",
+      "sizeLines": 14,
+      "fileCategory": "code"
+    },
+    {
+      "path": "mmorpg_demo/src/game/game_main.cpp",
+      "language": "cpp",
+      "sizeLines": 774,
+      "fileCategory": "code"
+    },
+    {
+      "path": "mmorpg_demo/src/inter/inter_main.cpp",
+      "language": "cpp",
+      "sizeLines": 251,
+      "fileCategory": "code"
+    },
+    {
+      "path": "mmorpg_demo/src/plain_client/plain_json_client.cpp",
+      "language": "cpp",
+      "sizeLines": 346,
+      "fileCategory": "code"
+    }
+  ],
+  "totalFiles": 32,
+  "filteredByIgnore": 9062,
+  "estimatedComplexity": "moderate",
+  "stats": {
+    "filesScanned": 32,
+    "byCategory": {
+      "docs": 8,
+      "script": 11,
+      "code": 13
+    },
+    "byLanguage": {
+      "markdown": 7,
+      "batch": 5,
+      "txt": 1,
+      "csharp": 1,
+      "powershell": 6,
+      "cpp": 8,
+      "c": 4
+    }
+  }
+}

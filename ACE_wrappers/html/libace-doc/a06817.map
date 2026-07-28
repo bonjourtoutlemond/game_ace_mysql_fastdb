@@ -1,0 +1,12 @@
+<map id="ACE_Ping_Socket" name="ACE_Ping_Socket">
+<area shape="rect" id="Node000001" title="This class is useful to perform ICMP echo checks (pinging) on the party of your interest...." alt="" coords="87,275,217,301"/>
+<area shape="rect" id="Node000002" href="$a05951.html" title="An abstract class that forms the basis for usage of the ICMP protocol (that is, support for things su..." alt="" coords="5,167,144,193"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="94,204,145,274,140,275,91,208"/>
+<area shape="rect" id="Node000003" href="$a07367.html" title="An abstract class that forms the basis for more specific classes, such as ACE_SOCK_Acceptor and ACE_S..." alt="" coords="27,81,122,108"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="75,121,77,167,72,166,74,126"/>
+<area shape="rect" id="Node000004" href="$a05995.html" title="Defines the member functions for the base class of the ACE_IPC_SAP abstraction." alt="" coords="18,5,131,32"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="75,44,77,81,72,81,74,50"/>
+<area shape="rect" id="Node000005" href="$a07723.html" title="Operations on &quot;timeval&quot; structures, which express time in seconds (secs) and microseconds (usecs)." alt="" coords="168,167,293,193"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="215,205,163,276,159,272,210,207"/>
+<area shape="poly" id="edge5_Node000005_Node000005" title=" " alt="" coords="309,171,319,180,311,188,294,191,293,186,309,183,314,180,308,176"/>
+</map>

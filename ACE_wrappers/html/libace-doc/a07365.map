@@ -1,0 +1,5 @@
+<map id="ACE_SOCK" name="ACE_SOCK">
+<area shape="rect" id="Node000001" title="An abstract class that forms the basis for more specific classes, such as ACE_SOCK_Acceptor and ACE_S..." alt="" coords="15,80,109,107"/>
+<area shape="rect" id="Node000002" href="$a05995.html" title="Defines the member functions for the base class of the ACE_IPC_SAP abstraction." alt="" coords="5,5,119,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="64,46,65,80,59,79,60,50"/>
+</map>

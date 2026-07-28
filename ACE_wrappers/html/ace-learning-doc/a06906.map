@@ -1,0 +1,12 @@
+<map id="ACE_POSIX_Asynch_Read_Dgram_Result" name="ACE_POSIX_Asynch_Read_Dgram_Result">
+<area shape="rect" id="Node000001" title="This is class provides concrete implementation for ACE_Asynch_Read_Dgram::Result class." alt="" coords="111,171,297,213"/>
+<area shape="rect" id="Node000002" href="$a04743.html" title="Abstract base class for all the concrete implementation classes that provide different implementation..." alt="" coords="5,80,190,123"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="135,130,182,170,177,170,133,135"/>
+<area shape="rect" id="Node000003" href="$a04675.html" title="Abstract base class for the all the classes that provide concrete implementations for ACE_Asynch_Resu..." alt="" coords="46,5,224,32"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="124,44,109,81,105,79,121,48"/>
+<area shape="rect" id="Node000004" href="$a06831.html" title=" " alt="" coords="214,88,408,115"/>
+<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="176,36,286,86,281,89,176,41"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="286,124,230,173,228,168,281,126"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="285,5,337,32"/>
+<area shape="poly" id="edge5_Node000004_Node000005" title=" " alt="" coords="312,46,313,89,308,87,309,50"/>
+</map>

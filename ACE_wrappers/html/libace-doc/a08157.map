@@ -1,0 +1,8 @@
+<map id="ACE_WIN32_Asynch_Timer" name="ACE_WIN32_Asynch_Timer">
+<area shape="rect" id="Node000001" title="This class is posted to the completion port when a timer expires. When the complete method of this ob..." alt="" coords="64,123,252,149"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,15,199,41"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="117,53,154,122,149,122,114,57"/>
+<area shape="rect" id="Node000003" href="$a07723.html" title="Operations on &quot;timeval&quot; structures, which express time in seconds (secs) and microseconds (usecs)." alt="" coords="222,15,347,41"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="261,51,174,124,172,120,255,52"/>
+<area shape="poly" id="edge3_Node000003_Node000003" title=" " alt="" coords="363,17,373,28,366,38,348,41,347,36,363,33,368,28,362,23"/>
+</map>

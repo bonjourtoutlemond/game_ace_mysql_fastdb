@@ -1,0 +1,444 @@
+{
+  "schemaVersion": 1,
+  "algorithm": "louvain",
+  "totalFiles": 32,
+  "totalBatches": 4,
+  "exportsByPath": {
+    "mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs": [
+      "host",
+      "port",
+      "ConnectAsync",
+      "LoginAsync",
+      "ListPlayersAsync",
+      "AddFriendAsync",
+      "FriendListAsync",
+      "SayAsync",
+      "DisconnectAsync",
+      "UnityJsonTcpClientExample"
+    ],
+    "mmorpg_demo/src/client/client_main.cpp": [
+      "ClientState",
+      "win_error_text",
+      "file_log",
+      "init_client_log",
+      "append_log",
+      "send_cmd",
+      "request_friend_list",
+      "update_friend_list",
+      "handle_server_line",
+      "recv_thread",
+      "do_login",
+      "fetch_server_players",
+      "selected_player_name",
+      "add_selected_player",
+      "discover_wnd_proc",
+      "choose_friend_for_chat",
+      "send_chat",
+      "main_wnd_proc",
+      "WinMain"
+    ],
+    "mmorpg_demo/src/common/common.cpp": [
+      "trim",
+      "split_ws",
+      "join_from",
+      "now_text",
+      "log",
+      "send_line",
+      "recv_line",
+      "request_line",
+      "parse_int",
+      "parse_endpoint"
+    ],
+    "mmorpg_demo/src/common/common.h": [
+      "Endpoint"
+    ],
+    "mmorpg_demo/src/dbcache/dbcache_main.cpp": [
+      "State",
+      "player_line",
+      "flush_loop",
+      "handle_client",
+      "ClientArg",
+      "client_thread",
+      "main"
+    ],
+    "mmorpg_demo/src/dbcache/fastdb_cache.cpp": [
+      "open",
+      "close",
+      "find_locked",
+      "upsert_locked",
+      "login",
+      "add_exp",
+      "flush_dirty"
+    ],
+    "mmorpg_demo/src/dbcache/fastdb_cache.h": [
+      "open",
+      "close",
+      "login",
+      "add_exp",
+      "flush_dirty",
+      "FastDbCache"
+    ],
+    "mmorpg_demo/src/dbcache/mysql_store.cpp": [
+      "escape",
+      "query",
+      "MysqlStore::Impl",
+      "MysqlStore",
+      "~MysqlStore",
+      "connect_from_env",
+      "is_connected",
+      "last_error",
+      "ensure_schema",
+      "load_or_create_player",
+      "list_players",
+      "player_exists",
+      "save_player",
+      "add_friendship",
+      "are_friends",
+      "list_friends"
+    ],
+    "mmorpg_demo/src/dbcache/mysql_store.h": [
+      "connect_from_env",
+      "is_connected",
+      "last_error",
+      "ensure_schema",
+      "load_or_create_player",
+      "save_player",
+      "player_exists",
+      "list_players",
+      "add_friendship",
+      "are_friends",
+      "list_friends",
+      "MysqlStore"
+    ],
+    "mmorpg_demo/src/dbcache/player_record.h": [
+      "PlayerRecord"
+    ],
+    "mmorpg_demo/src/game/game_main.cpp": [
+      "Session",
+      "State",
+      "safe_send",
+      "json_escape",
+      "json_string",
+      "json_error",
+      "json_ack",
+      "skip_json_ws",
+      "parse_json_string_value",
+      "parse_json_bare_value",
+      "parse_json_object",
+      "json_field",
+      "publish_online",
+      "publish_offline",
+      "login_player",
+      "check_friend",
+      "route_social",
+      "add_exp",
+      "friend_add",
+      "friend_list",
+      "json_login",
+      "json_friend_add",
+      "json_friend_list",
+      "json_list_players",
+      "json_social",
+      "json_add_exp",
+      "handle_json_command",
+      "handle_client",
+      "ClientArg",
+      "client_thread",
+      "handle_inter_delivery",
+      "InterArg",
+      "inter_connection_thread",
+      "inter_listener_thread",
+      "main"
+    ],
+    "mmorpg_demo/src/inter/inter_main.cpp": [
+      "GameInfo",
+      "State",
+      "are_friends_locked",
+      "cache_friend_locked",
+      "route_to_game",
+      "add_friend",
+      "list_friends",
+      "is_friend",
+      "handle_client",
+      "ClientArg",
+      "client_thread",
+      "main"
+    ],
+    "mmorpg_demo/src/plain_client/plain_json_client.cpp": [
+      "trim",
+      "parse_int",
+      "json_escape",
+      "json_string",
+      "get_json_field",
+      "send_line",
+      "recv_line",
+      "make_login",
+      "make_list_players",
+      "make_friend_add",
+      "make_friend_list",
+      "make_say",
+      "make_exp",
+      "print_help",
+      "send_interactive",
+      "main"
+    ]
+  },
+  "batches": [
+    {
+      "batchIndex": 1,
+      "files": [
+        {
+          "path": "ACE_wrappers对比Boost.Asio有什么优势.md",
+          "language": "markdown",
+          "sizeLines": 109,
+          "fileCategory": "docs"
+        },
+        {
+          "path": "Boost.Asio对比ACE_wrappers有什么优势.md",
+          "language": "markdown",
+          "sizeLines": 107,
+          "fileCategory": "docs"
+        },
+        {
+          "path": "README.md",
+          "language": "markdown",
+          "sizeLines": 2,
+          "fileCategory": "docs"
+        },
+        {
+          "path": "fastdb_redis.md",
+          "language": "markdown",
+          "sizeLines": 200,
+          "fileCategory": "docs"
+        },
+        {
+          "path": "git.bat",
+          "language": "batch",
+          "sizeLines": 174,
+          "fileCategory": "script"
+        }
+      ],
+      "batchImportData": {
+        "ACE_wrappers对比Boost.Asio有什么优势.md": [],
+        "Boost.Asio对比ACE_wrappers有什么优势.md": [],
+        "README.md": [],
+        "fastdb_redis.md": [],
+        "git.bat": []
+      },
+      "neighborMap": {}
+    },
+    {
+      "batchIndex": 2,
+      "files": [
+        {
+          "path": "mmorpg_demo/CMakeLists.txt",
+          "language": "txt",
+          "sizeLines": 115,
+          "fileCategory": "docs"
+        },
+        {
+          "path": "mmorpg_demo/README.md",
+          "language": "markdown",
+          "sizeLines": 220,
+          "fileCategory": "docs"
+        },
+        {
+          "path": "mmorpg_demo/build.bat",
+          "language": "batch",
+          "sizeLines": 144,
+          "fileCategory": "script"
+        }
+      ],
+      "batchImportData": {
+        "mmorpg_demo/CMakeLists.txt": [],
+        "mmorpg_demo/README.md": [],
+        "mmorpg_demo/build.bat": []
+      },
+      "neighborMap": {}
+    },
+    {
+      "batchIndex": 3,
+      "files": [
+        {
+          "path": "mmorpg_demo/scripts/run_with_tee.ps1",
+          "language": "powershell",
+          "sizeLines": 45,
+          "fileCategory": "script"
+        },
+        {
+          "path": "mmorpg_demo/scripts/scripted_test.ps1",
+          "language": "powershell",
+          "sizeLines": 60,
+          "fileCategory": "script"
+        },
+        {
+          "path": "mmorpg_demo/scripts/start_clients.bat",
+          "language": "batch",
+          "sizeLines": 10,
+          "fileCategory": "script"
+        },
+        {
+          "path": "mmorpg_demo/scripts/start_clients.ps1",
+          "language": "powershell",
+          "sizeLines": 42,
+          "fileCategory": "script"
+        },
+        {
+          "path": "mmorpg_demo/scripts/start_demo.bat",
+          "language": "batch",
+          "sizeLines": 10,
+          "fileCategory": "script"
+        },
+        {
+          "path": "mmorpg_demo/scripts/start_demo.ps1",
+          "language": "powershell",
+          "sizeLines": 61,
+          "fileCategory": "script"
+        },
+        {
+          "path": "mmorpg_demo/scripts/start_mysql.ps1",
+          "language": "powershell",
+          "sizeLines": 73,
+          "fileCategory": "script"
+        },
+        {
+          "path": "mmorpg_demo/scripts/stop_demo.bat",
+          "language": "batch",
+          "sizeLines": 10,
+          "fileCategory": "script"
+        },
+        {
+          "path": "mmorpg_demo/scripts/stop_demo.ps1",
+          "language": "powershell",
+          "sizeLines": 35,
+          "fileCategory": "script"
+        }
+      ],
+      "batchImportData": {
+        "mmorpg_demo/scripts/run_with_tee.ps1": [],
+        "mmorpg_demo/scripts/scripted_test.ps1": [],
+        "mmorpg_demo/scripts/start_clients.bat": [],
+        "mmorpg_demo/scripts/start_clients.ps1": [],
+        "mmorpg_demo/scripts/start_demo.bat": [],
+        "mmorpg_demo/scripts/start_demo.ps1": [],
+        "mmorpg_demo/scripts/start_mysql.ps1": [],
+        "mmorpg_demo/scripts/stop_demo.bat": [],
+        "mmorpg_demo/scripts/stop_demo.ps1": []
+      },
+      "neighborMap": {}
+    },
+    {
+      "batchIndex": 4,
+      "files": [
+        {
+          "path": "docs/ACE_wrappers_source_guide.md",
+          "language": "markdown",
+          "sizeLines": 845,
+          "fileCategory": "docs"
+        },
+        {
+          "path": "mmorpg_demo/docs/json_protocol.md",
+          "language": "markdown",
+          "sizeLines": 147,
+          "fileCategory": "docs"
+        },
+        {
+          "path": "mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs",
+          "language": "csharp",
+          "sizeLines": 194,
+          "fileCategory": "code"
+        },
+        {
+          "path": "mmorpg_demo/src/client/client_main.cpp",
+          "language": "cpp",
+          "sizeLines": 565,
+          "fileCategory": "code"
+        },
+        {
+          "path": "mmorpg_demo/src/common/common.cpp",
+          "language": "cpp",
+          "sizeLines": 132,
+          "fileCategory": "code"
+        },
+        {
+          "path": "mmorpg_demo/src/common/common.h",
+          "language": "c",
+          "sizeLines": 36,
+          "fileCategory": "code"
+        },
+        {
+          "path": "mmorpg_demo/src/dbcache/dbcache_main.cpp",
+          "language": "cpp",
+          "sizeLines": 177,
+          "fileCategory": "code"
+        },
+        {
+          "path": "mmorpg_demo/src/dbcache/fastdb_cache.cpp",
+          "language": "cpp",
+          "sizeLines": 167,
+          "fileCategory": "code"
+        },
+        {
+          "path": "mmorpg_demo/src/dbcache/fastdb_cache.h",
+          "language": "c",
+          "sizeLines": 32,
+          "fileCategory": "code"
+        },
+        {
+          "path": "mmorpg_demo/src/dbcache/mysql_store.cpp",
+          "language": "cpp",
+          "sizeLines": 295,
+          "fileCategory": "code"
+        },
+        {
+          "path": "mmorpg_demo/src/dbcache/mysql_store.h",
+          "language": "c",
+          "sizeLines": 34,
+          "fileCategory": "code"
+        },
+        {
+          "path": "mmorpg_demo/src/dbcache/player_record.h",
+          "language": "c",
+          "sizeLines": 14,
+          "fileCategory": "code"
+        },
+        {
+          "path": "mmorpg_demo/src/game/game_main.cpp",
+          "language": "cpp",
+          "sizeLines": 774,
+          "fileCategory": "code"
+        },
+        {
+          "path": "mmorpg_demo/src/inter/inter_main.cpp",
+          "language": "cpp",
+          "sizeLines": 251,
+          "fileCategory": "code"
+        },
+        {
+          "path": "mmorpg_demo/src/plain_client/plain_json_client.cpp",
+          "language": "cpp",
+          "sizeLines": 346,
+          "fileCategory": "code"
+        }
+      ],
+      "batchImportData": {
+        "docs/ACE_wrappers_source_guide.md": [],
+        "mmorpg_demo/docs/json_protocol.md": [],
+        "mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs": [],
+        "mmorpg_demo/src/client/client_main.cpp": [],
+        "mmorpg_demo/src/common/common.cpp": [],
+        "mmorpg_demo/src/common/common.h": [],
+        "mmorpg_demo/src/dbcache/dbcache_main.cpp": [],
+        "mmorpg_demo/src/dbcache/fastdb_cache.cpp": [],
+        "mmorpg_demo/src/dbcache/fastdb_cache.h": [],
+        "mmorpg_demo/src/dbcache/mysql_store.cpp": [],
+        "mmorpg_demo/src/dbcache/mysql_store.h": [],
+        "mmorpg_demo/src/dbcache/player_record.h": [],
+        "mmorpg_demo/src/game/game_main.cpp": [],
+        "mmorpg_demo/src/inter/inter_main.cpp": [],
+        "mmorpg_demo/src/plain_client/plain_json_client.cpp": []
+      },
+      "neighborMap": {}
+    }
+  ]
+}

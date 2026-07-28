@@ -1,0 +1,5 @@
+<map id="ACE_Name_Proxy" name="ACE_Name_Proxy">
+<area shape="rect" id="Node000001" title="Proxy for dealing with remote server process managing NET_LOCAL NameBindings." alt="" coords="10,80,143,107"/>
+<area shape="rect" id="Node000002" href="$a05527.html" title="Provides an abstract interface for handling various types of I/O, timer, and signal events." alt="" coords="5,5,148,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="78,46,79,80,74,79,75,50"/>
+</map>

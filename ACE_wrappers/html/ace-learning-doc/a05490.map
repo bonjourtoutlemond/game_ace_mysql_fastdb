@@ -1,0 +1,7 @@
+<map id="ACE_Dynamic_Message_Strategy" name="ACE_Dynamic_Message_Strategy">
+<area shape="rect" id="Node000001" title="An abstract base class which provides dynamic priority evaluation methods for use by the ACE_Dynamic_..." alt="" coords="97,5,265,48"/>
+<area shape="rect" id="Node000002" href="$a05495.html" title="Deadline based message priority strategy." alt="" coords="5,96,173,139"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="151,58,112,98,109,94,146,60"/>
+<area shape="rect" id="Node000003" href="$a05499.html" title="Laxity based message priority strategy." alt="" coords="197,96,349,139"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="214,56,254,96,249,95,212,61"/>
+</map>

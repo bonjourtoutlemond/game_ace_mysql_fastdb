@@ -302,6 +302,13 @@ class ACE_Export ACE_Dev_Poll_Reactor : public ACE_Reactor_Impl
    *
    * @brief Used to map ACE_HANDLEs onto the appropriate Event_Tuple.
    *
+   * 用户回调映射仓库（“第二层回调注册”的落点）：以 ACE_HANDLE（fd）为下标，
+   * 直接索引一个 Event_Tuple 数组。每个 Event_Tuple 持有用户的 ACE_Event_Handler
+   * （回调对象）和其关注的事件 mask。register_handler_i 时通过 bind() 写入；
+   * epoll_wait 返回就绪 fd 后，dispatch 通过 find(handle) 用 fd 作下标找回
+   * event_handler 并调用其 handle_input/handle_output 等虚函数。
+   * 对应内核层面：fd 同时被 epoll_ctl(EPOLL_CTL_ADD) 挂进 poll_fd_（第一层注册）。
+   *
    * This class is simply a container that maps a handle to its
    * corresponding event tuple. It is not meant for use outside of
    * the Dev_Poll_Reactor.

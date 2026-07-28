@@ -1,0 +1,14 @@
+<map id="ACE_Asynch_Write_File" name="ACE_Asynch_Write_File">
+<area shape="rect" id="Node000001" title="This class is a factory for starting off asynchronous writes on a file. This class forwards all metho..." alt="" coords="122,279,288,305"/>
+<area shape="rect" id="Node000002" href="$a04595.html" title="This class is a factory for initiating asynchronous writes on a connected TCP/IP stream...." alt="" coords="5,180,192,207"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="125,215,194,277,189,279,123,220"/>
+<area shape="rect" id="Node000003" href="$a04583.html" title="This is an interface base class for all asynch operations. The resposiblility of this class is to for..." alt="" coords="17,81,180,108"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="100,121,101,180,96,179,97,126"/>
+<area shape="rect" id="Node000004" href="$a04691.html" title="Abstract base class for all the concrete implementation classes that provide different implementation..." alt="" coords="204,81,422,108"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="252,115,206,134,159,158,119,182,116,177,156,154,204,130,256,112"/>
+<area shape="rect" id="Node000006" href="$a04707.html" title="Abstract base class for all the concrete implementation classes that provide different implementation..." alt="" coords="216,180,413,207"/>
+<area shape="poly" id="edge6_Node000006_Node000004" title=" " alt="" coords="315,122,317,181,312,179,312,126"/>
+<area shape="rect" id="Node000005" href="$a04679.html" title="Abstract base class for all the concrete implementation classes that provide different implementation..." alt="" coords="216,5,411,32"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="314,45,316,82,311,80,312,49"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="292,216,221,280,218,276,287,218"/>
+</map>

@@ -1,0 +1,5 @@
+<map id="ACE_Noop_Command" name="ACE_Noop_Command">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,80,160,107"/>
+<area shape="rect" id="Node000002" href="$a05623.html" title="Defines an abstract class that allows us to invoke commands without knowing anything about the implem..." alt="" coords="6,5,159,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="84,46,85,81,80,79,81,50"/>
+</map>

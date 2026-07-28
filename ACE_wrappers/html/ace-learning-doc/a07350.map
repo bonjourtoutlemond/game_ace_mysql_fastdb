@@ -1,0 +1,7 @@
+<map id="ACE_TSS_Singleton&lt; TYPE, ACE_LOCK &gt;" name="ACE_TSS_Singleton&lt; TYPE, ACE_LOCK &gt;">
+<area shape="rect" id="Node000001" title="This class uses the Adapter pattern to turn ordinary classes into Thread&#45;specific Singletons optimize..." alt="" coords="40,80,191,123"/>
+<area shape="rect" id="Node000003" href="$a07355.html" title="Same as ACE_TSS_Singleton, except does not register with ACE_Object_Manager for destruction." alt="" coords="5,171,226,213"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="117,136,118,171,113,169,114,140"/>
+<area shape="rect" id="Node000002" href="$a05159.html" title="Base class for objects that are cleaned by ACE_Object_Manager." alt="" coords="63,5,168,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="117,45,118,80,113,79,114,50"/>
+</map>

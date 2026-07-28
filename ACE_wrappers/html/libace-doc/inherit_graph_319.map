@@ -1,0 +1,11 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="Node000000" href="$a06575.html" title="Abstract base class that provides an abstract interface to the database without exposing any implemen..." alt="" coords="5,145,141,172"/>
+<area shape="rect" id="Node000001" href="$a06019.html" title=" " alt="" coords="204,5,402,64"/>
+<area shape="poly" id="edge396_Node000000_Node000001" title=" " alt="" coords="100,133,141,103,187,74,215,63,210,66,190,78,144,107,104,137"/>
+<area shape="rect" id="Node000002" href="$a06019.html" title=" " alt="" coords="189,88,417,147"/>
+<area shape="poly" id="edge397_Node000000_Node000002" title=" " alt="" coords="155,141,191,137,186,139,157,146"/>
+<area shape="rect" id="Node000003" href="$a06019.html" title="Maintaining accesses Local Name Server Database. Allows to add NameBindings, change them,..." alt="" coords="208,171,398,229"/>
+<area shape="poly" id="edge398_Node000000_Node000003" title=" " alt="" coords="156,171,210,182,205,184,156,176"/>
+<area shape="rect" id="Node000004" href="$a07115.html" title="Maintaining accesses Remote Name Server Database. Allows to add NameBindings, change them,..." alt="" coords="209,253,397,280"/>
+<area shape="poly" id="edge399_Node000000_Node000004" title=" " alt="" coords="101,180,142,211,190,239,223,253,218,253,188,244,139,215,100,185"/>
+</map>

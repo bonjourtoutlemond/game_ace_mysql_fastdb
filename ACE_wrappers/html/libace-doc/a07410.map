@@ -1,0 +1,9 @@
+<map id="ACE_SOCK_SEQPACK_Association" name="ACE_SOCK_SEQPACK_Association">
+<area shape="rect" id="Node000001" title="Defines the methods in the ACE_SOCK_SEQPACK_Association abstraction." alt="" coords="5,229,246,256"/>
+<area shape="rect" id="Node000002" href="$a07403.html" title="Defines the methods for the ACE socket wrapper I/O routines described below." alt="" coords="68,155,183,181"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="127,195,128,230,123,228,124,199"/>
+<area shape="rect" id="Node000003" href="$a07367.html" title="An abstract class that forms the basis for more specific classes, such as ACE_SOCK_Acceptor and ACE_S..." alt="" coords="78,80,173,107"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="127,120,128,155,123,153,124,125"/>
+<area shape="rect" id="Node000004" href="$a05995.html" title="Defines the member functions for the base class of the ACE_IPC_SAP abstraction." alt="" coords="69,5,182,32"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="126,45,128,80,123,79,125,50"/>
+</map>

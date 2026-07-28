@@ -1,0 +1,14 @@
+<map id="ACE_Hash_Map_With_Allocator&lt; EXT_ID, INT_ID &gt;" name="ACE_Hash_Map_With_Allocator&lt; EXT_ID, INT_ID &gt;">
+<area shape="rect" id="Node000001" title="This class is a thin wrapper around ACE_Hash_Map_Manager, which comes handy when ACE_Hash_Map_Manager..." alt="" coords="580,128,792,171"/>
+<area shape="rect" id="Node000002" href="$a05887.html" title=" " alt="" coords="335,104,531,195"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="546,147,583,149,577,150,547,152"/>
+<area shape="rect" id="Node000003" href="$a06191.html" title="Interface for a dynamic memory allocator that uses inheritance and dynamic binding to provide extensi..." alt="" coords="42,53,150,80"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="165,71,236,82,311,99,337,108,332,109,310,104,235,87,166,77"/>
+<area shape="poly" id="edge3_Node000003_Node000003" title=" " alt="" coords="65,36,76,29,96,27,115,29,126,35,129,45,124,54,120,52,124,44,122,39,113,34,96,32,78,34,69,40"/>
+<area shape="rect" id="Node000004" href="$a06639.html" title="Implement a do nothing ACE_Mutex, i.e., all the methods are no ops." alt="" coords="35,108,157,135"/>
+<area shape="poly" id="edge4_Node000002_Node000004" title=" " alt="" coords="172,125,337,139,333,143,173,130"/>
+<area shape="rect" id="Node000005" href="$a05631.html" title=" " alt="" coords="17,163,175,189"/>
+<area shape="poly" id="edge5_Node000002_Node000005" title=" " alt="" coords="190,177,310,172,337,171,332,172,311,177,191,182"/>
+<area shape="rect" id="Node000006" href="$a05635.html" title=" " alt="" coords="5,217,187,244"/>
+<area shape="poly" id="edge6_Node000002_Node000006" title=" " alt="" coords="202,225,256,219,310,207,346,196,351,195,311,212,257,224,202,230"/>
+</map>

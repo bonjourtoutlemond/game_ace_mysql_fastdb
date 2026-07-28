@@ -1,0 +1,19 @@
+<map id="ACE_POSIX_Asynch_Read_Dgram_Result" name="ACE_POSIX_Asynch_Read_Dgram_Result">
+<area shape="rect" id="Node000001" title="This is class provides concrete implementation for ACE_Asynch_Read_Dgram::Result class." alt="" coords="676,97,862,140"/>
+<area shape="rect" id="Node000002" href="$a04743.html" title="Abstract base class for all the concrete implementation classes that provide different implementation..." alt="" coords="331,5,516,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="527,50,653,83,695,97,690,97,651,88,526,55"/>
+<area shape="rect" id="Node000003" href="$a04675.html" title="Abstract base class for the all the classes that provide concrete implementations for ACE_Asynch_Resu..." alt="" coords="5,20,183,47"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="198,29,333,27,329,30,199,34"/>
+<area shape="rect" id="Node000004" href="$a06831.html" title=" " alt="" coords="327,76,520,103"/>
+<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="192,47,343,74,339,77,192,53"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="535,96,678,110,673,111,535,101"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="68,79,120,105"/>
+<area shape="poly" id="edge5_Node000004_Node000005" title=" " alt="" coords="135,89,328,88,325,92,136,94"/>
+<area shape="rect" id="Node000006" href="$a07067.html" title=" " alt="" coords="15,129,173,188"/>
+<area shape="poly" id="edge6_Node000004_Node000006" title=" " alt="" coords="187,140,302,117,374,102,369,104,303,123,189,145"/>
+<area shape="rect" id="Node000007" href="$a08219.html" title="Stores messages for use throughout ACE (particularly in an ACE_Message_Queue)." alt="" coords="349,127,498,153"/>
+<area shape="poly" id="edge7_Node000001_Node000007" title=" " alt="" coords="513,138,652,133,678,133,673,134,652,139,514,144"/>
+<area shape="rect" id="Node000008" href="$a04539.html" title="Defines the base class for the &quot;address family independent&quot; address format." alt="" coords="382,225,465,252"/>
+<area shape="poly" id="edge8_Node000001_Node000008" title=" " alt="" coords="479,222,561,198,651,168,720,141,725,140,653,173,562,203,480,227"/>
+<area shape="poly" id="edge9_Node000008_Node000008" title=" " alt="" coords="393,208,403,201,423,199,442,201,454,207,458,217,452,227,449,223,452,216,450,211,441,206,423,204,405,206,394,213"/>
+</map>

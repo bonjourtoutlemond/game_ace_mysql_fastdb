@@ -1,0 +1,5 @@
+<map id="ACE_NonBlocking_Connect_Handler&lt; SVC_HANDLER &gt;" name="ACE_NonBlocking_Connect_Handler&lt; SVC_HANDLER &gt;">
+<area shape="rect" id="Node000001" title="Performs non&#45;blocking connects on behalf of the Connector." alt="" coords="5,80,203,123"/>
+<area shape="rect" id="Node000002" href="$a05527.html" title="Provides an abstract interface for handling various types of I/O, timer, and signal events." alt="" coords="33,5,175,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="106,46,106,81,102,79,102,50"/>
+</map>

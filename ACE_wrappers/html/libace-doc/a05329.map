@@ -1,0 +1,6 @@
+<map id="ACE_Ordered_MultiSet&lt; T &gt;" name="ACE_Ordered_MultiSet&lt; T &gt;">
+<area shape="rect" id="Node000001" title="Implement a simple ordered multiset of {T} of unbounded size that allows duplicates...." alt="" coords="5,104,194,131"/>
+<area shape="rect" id="Node000002" href="$a06191.html" title="Interface for a dynamic memory allocator that uses inheritance and dynamic binding to provide extensi..." alt="" coords="46,5,153,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="102,46,102,105,97,103,97,49"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="169,9,180,19,172,27,154,30,153,25,169,23,175,19,168,14"/>
+</map>

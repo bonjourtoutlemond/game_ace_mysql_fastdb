@@ -1,0 +1,7 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="Node000000" href="$a05887.html" title=" " alt="" coords="5,39,286,129"/>
+<area shape="rect" id="Node000001" href="$a06015.html" title=" " alt="" coords="334,5,524,80"/>
+<area shape="poly" id="edge291_Node000000_Node000001" title=" " alt="" coords="300,59,336,56,331,57,301,64"/>
+<area shape="rect" id="Node000002" href="$a06015.html" title="This class serves as a Proxy that ensures our process always has the appropriate allocator in place f..." alt="" coords="345,104,512,147"/>
+<area shape="poly" id="edge292_Node000000_Node000002" title=" " alt="" coords="301,104,347,113,342,113,301,109"/>
+</map>

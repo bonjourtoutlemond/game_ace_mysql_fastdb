@@ -1,0 +1,7 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="Node000000" href="$a07379.html" title="Defines a factory that actively connects to a remote IP address and TCP port, creating a new ACE_SOCK..." alt="" coords="5,31,167,57"/>
+<area shape="rect" id="Node000001" href="$a06155.html" title="Defines the format and interface for the connector side of the ACE_LSOCK_Stream." alt="" coords="215,5,383,32"/>
+<area shape="poly" id="edge449_Node000000_Node000001" title=" " alt="" coords="181,30,217,28,211,29,182,35"/>
+<area shape="rect" id="Node000002" href="$a06379.html" title="Defines the format and interface for connecting to a peer on a ACE_MEM_Stream object." alt="" coords="222,56,376,83"/>
+<area shape="poly" id="edge450_Node000000_Node000002" title=" " alt="" coords="182,53,224,60,218,60,182,58"/>
+</map>

@@ -547,6 +547,11 @@ ACE_Dev_Poll_Reactor::Handler_Repository::bind (
   if (this->invalid_handle (handle))
     return -1;
 
+  // 把“fd → Event_Tuple”的映射写入仓库数组：handlers_[handle] 直接以 fd 为
+  // 下标（Unix 专用，依赖 fd 是小整数）。Event_Tuple 内含 event_handler
+  // （用户回调对象）与 mask（关注的事件位）。这就是 epoll 就绪后 dispatch
+  // 时通过 find(handle) 找回用户回调的依据——ACE 用“fd 作下标”代替了
+  // Boost.Asio 用“data.ptr 存对象指针”的做法。
   this->handlers_[handle].event_handler = event_handler;
   this->handlers_[handle].mask = mask;
   event_handler->add_reference ();
@@ -735,6 +740,11 @@ ACE_Dev_Poll_Reactor::open (size_t size,
 
 #if defined (ACE_HAS_EVENT_POLL)
 
+  // 第一层“epoll 回调注册”（内核层面）的起点：
+  // 创建内核 epoll 实例，得到 poll_fd_（即 epoll 文件描述符）。
+  // 后续所有 fd 都用 epoll_ctl(EPOLL_CTL_ADD/MOD) 挂进这个 poll_fd_，
+  // 由它统一监听。注意 epoll 内核本身不保存任何“函数指针”回调，
+  // 它只关心 fd + 关注的 events，就绪后回带 epev.data.fd（见 register_handler_i）。
   // Initialize epoll:
   this->poll_fd_ = ::epoll_create (size);
   if (this->poll_fd_ == -1)
@@ -943,6 +953,12 @@ ACE_Dev_Poll_Reactor::work_pending_i (ACE_Time_Value * max_wait_time)
 
 #if defined (ACE_HAS_EVENT_POLL)
 
+  // 内核 epoll 真正阻塞等待：监听注册在 poll_fd_ 上的所有 fd。
+  // 返回时 this->event_ 里带有就绪的 fd（event_.data.fd）和触发事件位
+  // （event_.events）。注意这里一次性只取一个事件（第三个参数为 1），
+  // 外层 dispatch 循环会反复调用 wait 来逐个处理；超时 timeout 由上层
+  // （含定时器）换算得到，使 epoll_wait 在没有网络事件时也能及时醒来
+  // 处理定时器（Reactor 把定时器与 epoll 共用同一事件循环）。
   // Wait for an event.
   int const nfds = ::epoll_wait (this->poll_fd_,
                                  &this->event_,
@@ -1179,6 +1195,11 @@ ACE_Dev_Poll_Reactor::dispatch_io_event (Token_Guard &guard)
 #endif /* !ACE_HAS_DEV_POLL */
       {
         ACE_GUARD_RETURN (ACE_SYNCH_MUTEX, grd, this->repo_lock_, -1);
+        // 用户回调触发路径的起点：epoll_wait 返回就绪 fd 后，这里用
+        // event_.data.fd（即 handle）作为下标，从 handler_rep_ 仓库找回
+        // 当初 register_handler_i 时 bind 进去的 Event_Tuple。
+        // 这正是 ACE 与 Boost.Asio 的区别：Asio 靠 ev.data.ptr 存对象指针
+        // 直接回带；ACE 靠“fd 作数组下标”二次查表找回 event_handler。
         info = this->handler_rep_.find (handle);
         if (info == nullptr)   // No registered handler any longer
           return 0;
@@ -1196,6 +1217,8 @@ ACE_Dev_Poll_Reactor::dispatch_io_event (Token_Guard &guard)
         // Note that if there's an error (such as the handle was closed
         // without being removed from the event set) the EPOLLHUP and/or
         // EPOLLERR bits will be set in revents.
+        // 取出用户回调对象，并按触发事件位选定要调用的虚函数：
+        // EPOLLOUT → handle_output，否则后续分支会选 handle_input 等。
         eh = info->event_handler;
         if (ACE_BIT_ENABLED (revents, out_event))
           {
@@ -1434,6 +1457,11 @@ ACE_Dev_Poll_Reactor::register_handler_i (ACE_HANDLE handle,
  if (this->handler_rep_.find (handle) == nullptr)
    {
      // Handler not present in the repository.  Bind it.
+     // 第二层“回调注册”（用户态层面）：
+     // 把用户的 ACE_Event_Handler 与 handle、mask 绑定到 handler_rep_ 仓库
+     // （一个以 handle 为下标的 Event_Tuple 数组）。这就是用户回调的“登记”
+     // 落点——epoll_wait 返回后，dispatch 时通过 find(handle) 找回这个
+     // event_handler 并调用其 handle_input/handle_output 等虚函数。
      if (this->handler_rep_.bind (handle, event_handler, mask) != 0)
        return -1;
 
@@ -1445,6 +1473,11 @@ ACE_Dev_Poll_Reactor::register_handler_i (ACE_HANDLE handle,
      ACE_OS::memset (&epev, 0, sizeof (epev));
      static const int op = EPOLL_CTL_ADD;
 
+     // 第一层 epoll 内核注册的核心：把 fd 和它的关注事件挂进内核 epoll。
+     // 与 Boost.Asio 不同，这里回带的是 epev.data.fd（文件描述符本身），
+     // 而不是对象指针；dispatch 时再用这个 fd 作为下标去 handler_rep_ 找回
+     // Event_Tuple（即 event_handler）。EPOLLONESHOT 让事件一次性触发后可
+     // 自动挂起，便于 upcall 前做 auto-suspend（详见 dispatch_io_event）。
      epev.data.fd = handle;
      epev.events  = this->reactor_mask_to_poll_event (mask);
      // All but the notify handler get registered with oneshot to facilitate
@@ -1453,6 +1486,7 @@ ACE_Dev_Poll_Reactor::register_handler_i (ACE_HANDLE handle,
      if (event_handler != this->notify_handler_)
        epev.events |= EPOLLONESHOT;
 
+     // 内核注册：把该 fd 加入 epoll 的“interest set”。失败时回滚仓库绑定。
      if (::epoll_ctl (this->poll_fd_, op, handle, &epev) == -1)
        {
          ACELIB_ERROR ((LM_ERROR, ACE_TEXT("%p\n"), ACE_TEXT("epoll_ctl")));
@@ -2341,6 +2375,10 @@ ACE_Dev_Poll_Reactor::mask_ops_i (ACE_HANDLE handle,
       ACE_OS::memset (&epev, 0, sizeof (epev));
       int op;
 
+      // 第一层 epoll 内核注册的“变更/删除”路径，对应 handle 已存在、
+      // 用户又调用 register_handler/remove_handler 修改关注事件的情形：
+      //  - new_mask == 0：从 epoll 的 interest set 中删除该 fd（EPOLL_CTL_DEL）；
+      //  - 否则：用 EPOLL_CTL_MOD 更新该 fd 关注的事件位（仍为 EPOLLONESHOT）。
       // ACE_Event_Handler::NULL_MASK ???
       if (new_mask == 0)
         {
@@ -2353,6 +2391,8 @@ ACE_Dev_Poll_Reactor::mask_ops_i (ACE_HANDLE handle,
           epev.events = events | EPOLLONESHOT;
         }
 
+      // 与 register_handler_i 的 ADD 一致：回带 fd 本身（data.fd），
+      // dispatch 时再凭 fd 找回 event_handler。
       epev.data.fd = handle;
 
       if (::epoll_ctl (this->poll_fd_, op, handle, &epev) == -1)

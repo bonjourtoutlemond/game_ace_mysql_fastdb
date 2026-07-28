@@ -1,0 +1,14 @@
+<map id="ACE_PI_Control_Block" name="ACE_PI_Control_Block">
+<area shape="rect" id="Node000001" title="This information is stored in memory allocated by the Memory_Pool." alt="" coords="832,83,990,109"/>
+<area shape="rect" id="Node000002" href="$a04911.html" title=" " alt="" coords="548,5,697,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="712,45,855,82,849,82,712,51"/>
+<area shape="rect" id="Node000003" href="$a04907.html" title="A proxy that keeps track of the relative offset of a &quot;pointer&quot; from its base address...." alt="" coords="236,5,417,48"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="433,24,550,26,545,27,433,29"/>
+<area shape="rect" id="Node000004" href="$a04911.html" title=" " alt="" coords="248,103,406,145"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="421,113,441,112,834,97,829,99,441,117,421,119"/>
+<area shape="rect" id="Node000006" href="$a06803.html" title="This is the control block header. It&#39;s used by ACE_Malloc to keep track of each chunk of data when it..." alt="" coords="543,144,702,187"/>
+<area shape="poly" id="edge6_Node000006_Node000004" title=" " alt="" coords="421,134,545,154,540,154,421,140"/>
+<area shape="rect" id="Node000005" href="$a04907.html" title="A proxy that keeps track of the relative offset of a &quot;pointer&quot; from its base address...." alt="" coords="5,103,187,145"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="202,121,249,123,244,125,202,127"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="717,154,807,136,846,123,879,111,884,109,848,128,808,141,717,159"/>
+</map>

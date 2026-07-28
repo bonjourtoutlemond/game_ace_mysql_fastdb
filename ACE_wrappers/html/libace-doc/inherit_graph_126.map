@@ -1,0 +1,5 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="Node000000" href="$a05507.html" title="Base class for all ACE_Dynamic_Service instantiations." alt="" coords="5,13,202,40"/>
+<area shape="rect" id="Node000001" href="$a05503.html" title="Provides a general interface to retrieve arbitrary objects from the ACE service repository." alt="" coords="250,5,409,48"/>
+<area shape="poly" id="edge246_Node000000_Node000001" title=" " alt="" coords="217,24,252,27,247,27,217,29"/>
+</map>

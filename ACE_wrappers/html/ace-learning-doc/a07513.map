@@ -1,0 +1,21 @@
+<map id="ACE_Process_Strategy&lt; SVC_HANDLER &gt;" name="ACE_Process_Strategy&lt; SVC_HANDLER &gt;">
+<area shape="rect" id="Node000001" title="Defines the interface for specifying a concurrency strategy for a SVC_HANDLER based on multiprocessin..." alt="" coords="174,371,334,413"/>
+<area shape="rect" id="Node000002" href="$a07503.html" title="Defines the interface for specifying a concurrency strategy for a SVC_HANDLER." alt="" coords="19,256,206,299"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="151,306,231,370,225,371,149,311"/>
+<area shape="rect" id="Node000003" href="$a05527.html" title="Provides an abstract interface for handling various types of I/O, timer, and signal events." alt="" coords="357,264,500,291"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="399,299,287,373,284,368,393,300"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="603,120,761,163"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="659,173,628,207,591,234,547,254,501,267,499,262,545,249,588,230,625,203,654,176"/>
+<area shape="rect" id="Node000005" href="$a07023.html" title="This class forwards all methods to its delegation/implementation class, e.g., ACE_Select_Reactor or A..." alt="" coords="191,128,293,155"/>
+<area shape="poly" id="edge10_Node000001_Node000005" title=" " alt="" coords="245,169,255,371,250,370,241,171"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="272,161,413,263,408,264,271,166"/>
+<area shape="poly" id="edge7_Node000005_Node000005" title=" " alt="" coords="309,131,320,141,312,151,295,154,292,150,309,146,314,141,309,136"/>
+<area shape="rect" id="Node000006" href="$a07039.html" title="Interface for timer related methods on the Reactor." alt="" coords="164,13,365,40"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="260,53,247,129,242,127,258,58"/>
+<area shape="rect" id="Node000007" href="$a07031.html" title="An abstract class for implementing the Reactor Pattern." alt="" coords="5,13,140,40"/>
+<area shape="poly" id="edge6_Node000005_Node000007" title=" " alt="" coords="93,49,118,73,144,94,175,111,208,126,203,128,173,116,141,98,114,76,94,54"/>
+<area shape="rect" id="Node000008" href="$a05535.html" title="This policy dictates the reference counting requirements for the handler." alt="" coords="396,120,579,163"/>
+<area shape="poly" id="edge8_Node000003_Node000008" title=" " alt="" coords="474,175,436,265,432,262,470,178"/>
+<area shape="rect" id="Node000009" href="$a05531.html" title="Base class for all handler policies." alt="" coords="412,5,562,48"/>
+<area shape="poly" id="edge9_Node000008_Node000009" title=" " alt="" coords="489,61,490,121,485,118,486,66"/>
+</map>

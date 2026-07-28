@@ -1,0 +1,7 @@
+<map id="ACE_ICMP_Socket" name="ACE_ICMP_Socket">
+<area shape="rect" id="Node000001" title="An abstract class that forms the basis for usage of the ICMP protocol (that is, support for things su..." alt="" coords="5,155,144,181"/>
+<area shape="rect" id="Node000002" href="$a07367.html" title="An abstract class that forms the basis for more specific classes, such as ACE_SOCK_Acceptor and ACE_S..." alt="" coords="27,80,122,107"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="76,121,77,155,72,153,73,124"/>
+<area shape="rect" id="Node000003" href="$a05995.html" title="Defines the member functions for the base class of the ACE_IPC_SAP abstraction." alt="" coords="18,5,131,32"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="76,45,77,80,72,79,73,50"/>
+</map>

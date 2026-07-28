@@ -1,0 +1,9 @@
+<map id="ACE_Timer_Wheel_T&lt; TYPE, FUNCTOR, ACE_LOCK, TIME_POLICY &gt;" name="ACE_Timer_Wheel_T&lt; TYPE, FUNCTOR, ACE_LOCK, TIME_POLICY &gt;">
+<area shape="rect" id="Node000001" title="Provides a Timing Wheel version of ACE_Timer_Queue." alt="" coords="15,309,186,368"/>
+<area shape="rect" id="Node000002" href="$a07779.html" title=" " alt="" coords="8,187,193,261"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="102,275,103,310,98,308,99,279"/>
+<area shape="rect" id="Node000003" href="$a07775.html" title=" " alt="" coords="5,96,196,139"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="101,152,103,187,98,186,100,157"/>
+<area shape="rect" id="Node000004" href="$a04499.html" title="Base class for all timer queues of a single type." alt="" coords="28,5,173,48"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="101,61,103,96,98,95,100,66"/>
+</map>

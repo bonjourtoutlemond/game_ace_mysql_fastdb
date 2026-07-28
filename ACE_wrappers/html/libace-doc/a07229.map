@@ -1,0 +1,29 @@
+<map id="ACE_Service_Gestalt" name="ACE_Service_Gestalt">
+<area shape="rect" id="Node000001" title="Supplies common server operations for dynamic and static configuration of services." alt="" coords="985,193,1135,220"/>
+<area shape="rect" id="Node000002" href="$a06599.html" title=" " alt="" coords="599,20,766,63"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="781,60,872,88,963,127,1010,159,1047,193,1042,192,1007,163,960,132,870,93,781,65"/>
+<area shape="rect" id="Node000003" href="$a07259.html" title="Contains all the services offered by a Service Configurator&#45;based application." alt="" coords="598,135,768,161"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="783,152,871,161,962,176,1019,193,1013,193,961,181,870,167,783,157"/>
+<area shape="poly" id="edge4_Node000003_Node000003" title=" " alt="" coords="650,117,661,110,683,108,702,110,715,116,718,126,712,136,709,132,713,125,711,120,701,115,683,113,663,116,653,122"/>
+<area shape="rect" id="Node000004" href="$a04567.html" title=" " alt="" coords="267,103,422,161"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="437,134,600,143,595,145,438,139"/>
+<area shape="rect" id="Node000005" href="$a08055.html" title=" " alt="" coords="577,185,788,228"/>
+<area shape="poly" id="edge5_Node000001_Node000005" title=" " alt="" coords="804,204,987,206,982,207,804,209"/>
+<area shape="rect" id="Node000006" href="$a06587.html" title="Implement a simple unordered set of &lt;T&gt; of unbounded size." alt="" coords="258,185,430,228"/>
+<area shape="poly" id="edge6_Node000005_Node000006" title=" " alt="" coords="445,204,579,206,574,207,446,209"/>
+<area shape="rect" id="Node000007" href="$a06611.html" title=" " alt="" coords="5,176,141,203"/>
+<area shape="poly" id="edge7_Node000006_Node000007" title=" " alt="" coords="155,186,165,185,229,185,260,190,255,192,229,191,165,191,157,190"/>
+<area shape="rect" id="Node000010" href="$a06587.html" title="Implement a simple unordered set of &lt;T&gt; of unbounded size." alt="" coords="258,252,430,295"/>
+<area shape="poly" id="edge12_Node000010_Node000007" title=" " alt="" coords="133,205,275,250,271,253,133,210"/>
+<area shape="rect" id="Node000008" href="$a06191.html" title="Interface for a dynamic memory allocator that uses inheritance and dynamic binding to provide extensi..." alt="" coords="19,280,127,307"/>
+<area shape="poly" id="edge8_Node000006_Node000008" title=" " alt="" coords="141,288,185,279,227,263,239,251,251,238,271,230,276,227,254,242,243,255,230,267,187,284,143,293"/>
+<area shape="poly" id="edge9_Node000008_Node000008" title=" " alt="" coords="49,263,58,256,73,253,87,255,96,262,99,271,95,281,90,278,93,271,92,265,85,260,73,259,60,261,53,266"/>
+<area shape="poly" id="edge13_Node000010_Node000008" title=" " alt="" coords="120,310,173,322,201,323,228,319,240,312,251,304,276,296,281,294,254,309,242,317,230,324,201,328,172,327,120,315"/>
+<area shape="rect" id="Node000009" href="$a08055.html" title=" " alt="" coords="593,252,772,295"/>
+<area shape="poly" id="edge10_Node000001_Node000009" title=" " alt="" coords="787,261,872,249,961,233,1015,221,1020,220,962,239,873,255,788,266"/>
+<area shape="poly" id="edge11_Node000009_Node000010" title=" " alt="" coords="445,271,595,273,590,274,446,276"/>
+<area shape="rect" id="Node000011" href="$a04855.html" title=" " alt="" coords="596,319,770,361"/>
+<area shape="poly" id="edge14_Node000001_Node000011" title=" " alt="" coords="785,332,872,317,917,304,960,287,986,272,1009,253,1045,221,1049,219,1013,257,989,276,963,292,919,309,874,322,785,337"/>
+<area shape="rect" id="Node000012" href="$a04851.html" title=" " alt="" coords="253,319,436,361"/>
+<area shape="poly" id="edge15_Node000011_Node000012" title=" " alt="" coords="451,337,598,340,592,340,451,343"/>
+</map>

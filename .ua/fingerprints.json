@@ -1,0 +1,2282 @@
+{
+  "version": "1.0.0",
+  "gitCommitHash": "a95018d5c79934170ad1e9a29fa7de88b5d34b72",
+  "generatedAt": "2026-07-21T03:18:11.371Z",
+  "files": {
+    "mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs": {
+      "filePath": "mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs",
+      "contentHash": "9f37956a9f92290f7320b8b963f014d34ae0329c7418f275edd43cb23efa8a22",
+      "functions": [
+        {
+          "name": "ConnectAsync",
+          "params": [],
+          "returnType": "Task",
+          "exported": true,
+          "lineCount": 12
+        },
+        {
+          "name": "LoginAsync",
+          "params": [
+            "playerName"
+          ],
+          "returnType": "Task",
+          "exported": true,
+          "lineCount": 4
+        },
+        {
+          "name": "ListPlayersAsync",
+          "params": [
+            "offset",
+            "limit"
+          ],
+          "returnType": "Task",
+          "exported": true,
+          "lineCount": 4
+        },
+        {
+          "name": "AddFriendAsync",
+          "params": [
+            "target"
+          ],
+          "returnType": "Task",
+          "exported": true,
+          "lineCount": 4
+        },
+        {
+          "name": "FriendListAsync",
+          "params": [],
+          "returnType": "Task",
+          "exported": true,
+          "lineCount": 4
+        },
+        {
+          "name": "SayAsync",
+          "params": [
+            "target",
+            "message"
+          ],
+          "returnType": "Task",
+          "exported": true,
+          "lineCount": 4
+        },
+        {
+          "name": "DisconnectAsync",
+          "params": [],
+          "returnType": "Task",
+          "exported": true,
+          "lineCount": 12
+        },
+        {
+          "name": "SendJsonAsync",
+          "params": [
+            "request"
+          ],
+          "returnType": "Task",
+          "exported": false,
+          "lineCount": 6
+        },
+        {
+          "name": "ReceiveLoopAsync",
+          "params": [
+            "token"
+          ],
+          "returnType": "Task",
+          "exported": false,
+          "lineCount": 46
+        },
+        {
+          "name": "OnDestroy",
+          "params": [],
+          "returnType": "void",
+          "exported": false,
+          "lineCount": 4
+        }
+      ],
+      "classes": [
+        {
+          "name": "UnityJsonTcpClientExample",
+          "methods": [
+            "ConnectAsync",
+            "LoginAsync",
+            "ListPlayersAsync",
+            "AddFriendAsync",
+            "FriendListAsync",
+            "SayAsync",
+            "DisconnectAsync",
+            "SendJsonAsync",
+            "ReceiveLoopAsync",
+            "OnDestroy"
+          ],
+          "properties": [
+            "host",
+            "port",
+            "client",
+            "reader",
+            "writer",
+            "cts"
+          ],
+          "exported": true,
+          "lineCount": 186
+        }
+      ],
+      "imports": [
+        {
+          "source": "System",
+          "specifiers": [
+            "System"
+          ]
+        },
+        {
+          "source": "System.IO",
+          "specifiers": [
+            "IO"
+          ]
+        },
+        {
+          "source": "System.Net.Sockets",
+          "specifiers": [
+            "Sockets"
+          ]
+        },
+        {
+          "source": "System.Text",
+          "specifiers": [
+            "Text"
+          ]
+        },
+        {
+          "source": "System.Threading",
+          "specifiers": [
+            "Threading"
+          ]
+        },
+        {
+          "source": "System.Threading.Tasks",
+          "specifiers": [
+            "Tasks"
+          ]
+        },
+        {
+          "source": "UnityEngine",
+          "specifiers": [
+            "UnityEngine"
+          ]
+        }
+      ],
+      "exports": [
+        "host",
+        "port",
+        "ConnectAsync",
+        "LoginAsync",
+        "ListPlayersAsync",
+        "AddFriendAsync",
+        "FriendListAsync",
+        "SayAsync",
+        "DisconnectAsync",
+        "UnityJsonTcpClientExample"
+      ],
+      "totalLines": 195,
+      "hasStructuralAnalysis": true
+    },
+    "mmorpg_demo/src/client/client_main.cpp": {
+      "filePath": "mmorpg_demo/src/client/client_main.cpp",
+      "contentHash": "0597b1fdfeff81fdc286d799a6d48b93e97b0199f7cf4292b0be8205323b0b69",
+      "functions": [
+        {
+          "name": "win_error_text",
+          "params": [
+            "code"
+          ],
+          "returnType": "std::string",
+          "exported": true,
+          "lineCount": 10
+        },
+        {
+          "name": "file_log",
+          "params": [
+            "text"
+          ],
+          "returnType": "void",
+          "exported": true,
+          "lineCount": 7
+        },
+        {
+          "name": "init_client_log",
+          "params": [],
+          "returnType": "void",
+          "exported": true,
+          "lineCount": 10
+        },
+        {
+          "name": "append_log",
+          "params": [
+            "text"
+          ],
+          "returnType": "void",
+          "exported": true,
+          "lineCount": 24
+        },
+        {
+          "name": "send_cmd",
+          "params": [
+            "line"
+          ],
+          "returnType": "bool",
+          "exported": true,
+          "lineCount": 16
+        },
+        {
+          "name": "request_friend_list",
+          "params": [],
+          "returnType": "void",
+          "exported": true,
+          "lineCount": 7
+        },
+        {
+          "name": "update_friend_list",
+          "params": [
+            "parts"
+          ],
+          "returnType": "void",
+          "exported": true,
+          "lineCount": 20
+        },
+        {
+          "name": "handle_server_line",
+          "params": [
+            "line"
+          ],
+          "returnType": "void",
+          "exported": true,
+          "lineCount": 15
+        },
+        {
+          "name": "recv_thread",
+          "params": [
+            "arg"
+          ],
+          "returnType": "ACE_THR_FUNC_RETURN",
+          "exported": true,
+          "lineCount": 19
+        },
+        {
+          "name": "do_login",
+          "params": [
+            "name"
+          ],
+          "returnType": "void",
+          "exported": true,
+          "lineCount": 9
+        },
+        {
+          "name": "fetch_server_players",
+          "params": [
+            "hwnd",
+            "offset"
+          ],
+          "returnType": "void",
+          "exported": true,
+          "lineCount": 35
+        },
+        {
+          "name": "selected_player_name",
+          "params": [
+            "list"
+          ],
+          "returnType": "std::string",
+          "exported": true,
+          "lineCount": 18
+        },
+        {
+          "name": "add_selected_player",
+          "params": [
+            "hwnd"
+          ],
+          "returnType": "void",
+          "exported": true,
+          "lineCount": 20
+        },
+        {
+          "name": "discover_wnd_proc",
+          "params": [
+            "hwnd",
+            "msg",
+            "wparam",
+            "lparam"
+          ],
+          "returnType": "LRESULT",
+          "exported": true,
+          "lineCount": 43
+        },
+        {
+          "name": "choose_friend_for_chat",
+          "params": [
+            "hwnd"
+          ],
+          "returnType": "void",
+          "exported": true,
+          "lineCount": 13
+        },
+        {
+          "name": "send_chat",
+          "params": [
+            "hwnd"
+          ],
+          "returnType": "void",
+          "exported": true,
+          "lineCount": 18
+        },
+        {
+          "name": "main_wnd_proc",
+          "params": [
+            "hwnd",
+            "msg",
+            "wparam",
+            "lparam"
+          ],
+          "returnType": "LRESULT",
+          "exported": true,
+          "lineCount": 104
+        },
+        {
+          "name": "WinMain",
+          "params": [
+            "instance"
+          ],
+          "returnType": "int",
+          "exported": true,
+          "lineCount": 96
+        }
+      ],
+      "classes": [
+        {
+          "name": "ClientState",
+          "methods": [],
+          "properties": [
+            "stream",
+            "send_mutex",
+            "running",
+            "connected",
+            "game_host",
+            "game_port",
+            "dbcache_port",
+            "player",
+            "main_hwnd"
+          ],
+          "exported": true,
+          "lineCount": 11
+        }
+      ],
+      "imports": [
+        {
+          "source": "common/common.h",
+          "specifiers": [
+            "common/common.h"
+          ]
+        },
+        {
+          "source": "ace/Guard_T.h",
+          "specifiers": [
+            "ace/Guard_T.h"
+          ]
+        },
+        {
+          "source": "ace/OS_NS_sys_socket.h",
+          "specifiers": [
+            "ace/OS_NS_sys_socket.h"
+          ]
+        },
+        {
+          "source": "ace/Thread_Mutex.h",
+          "specifiers": [
+            "ace/Thread_Mutex.h"
+          ]
+        },
+        {
+          "source": "atomic",
+          "specifiers": [
+            "atomic"
+          ]
+        },
+        {
+          "source": "cstdlib",
+          "specifiers": [
+            "cstdlib"
+          ]
+        },
+        {
+          "source": "fstream",
+          "specifiers": [
+            "fstream"
+          ]
+        },
+        {
+          "source": "sstream",
+          "specifiers": [
+            "sstream"
+          ]
+        },
+        {
+          "source": "string",
+          "specifiers": [
+            "string"
+          ]
+        },
+        {
+          "source": "thread",
+          "specifiers": [
+            "thread"
+          ]
+        },
+        {
+          "source": "vector",
+          "specifiers": [
+            "vector"
+          ]
+        },
+        {
+          "source": "windows.h",
+          "specifiers": [
+            "windows.h"
+          ]
+        }
+      ],
+      "exports": [
+        "ClientState",
+        "win_error_text",
+        "file_log",
+        "init_client_log",
+        "append_log",
+        "send_cmd",
+        "request_friend_list",
+        "update_friend_list",
+        "handle_server_line",
+        "recv_thread",
+        "do_login",
+        "fetch_server_players",
+        "selected_player_name",
+        "add_selected_player",
+        "discover_wnd_proc",
+        "choose_friend_for_chat",
+        "send_chat",
+        "main_wnd_proc",
+        "WinMain"
+      ],
+      "totalLines": 566,
+      "hasStructuralAnalysis": true
+    },
+    "mmorpg_demo/src/common/common.cpp": {
+      "filePath": "mmorpg_demo/src/common/common.cpp",
+      "contentHash": "40beb0c9875c32b92dc3cf53d62d2963dab738210e728dc48736c81c14371990",
+      "functions": [
+        {
+          "name": "trim",
+          "params": [
+            "value"
+          ],
+          "returnType": "std::string",
+          "exported": true,
+          "lineCount": 8
+        },
+        {
+          "name": "split_ws",
+          "params": [
+            "line",
+            "max_parts"
+          ],
+          "returnType": "std::vector<std::string>",
+          "exported": true,
+          "lineCount": 23
+        },
+        {
+          "name": "join_from",
+          "params": [
+            "parts",
+            "begin"
+          ],
+          "returnType": "std::string",
+          "exported": true,
+          "lineCount": 10
+        },
+        {
+          "name": "now_text",
+          "params": [],
+          "returnType": "std::string",
+          "exported": true,
+          "lineCount": 10
+        },
+        {
+          "name": "log",
+          "params": [
+            "service",
+            "message"
+          ],
+          "returnType": "void",
+          "exported": true,
+          "lineCount": 4
+        },
+        {
+          "name": "send_line",
+          "params": [
+            "stream",
+            "line"
+          ],
+          "returnType": "bool",
+          "exported": true,
+          "lineCount": 5
+        },
+        {
+          "name": "recv_line",
+          "params": [
+            "stream",
+            "line",
+            "max_len"
+          ],
+          "returnType": "bool",
+          "exported": true,
+          "lineCount": 17
+        },
+        {
+          "name": "request_line",
+          "params": [
+            "endpoint",
+            "request",
+            "response"
+          ],
+          "returnType": "bool",
+          "exported": true,
+          "lineCount": 17
+        },
+        {
+          "name": "parse_int",
+          "params": [
+            "value",
+            "fallback"
+          ],
+          "returnType": "int",
+          "exported": true,
+          "lineCount": 8
+        },
+        {
+          "name": "parse_endpoint",
+          "params": [
+            "host",
+            "port_text",
+            "fallback_port"
+          ],
+          "returnType": "Endpoint",
+          "exported": true,
+          "lineCount": 6
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "common.h",
+          "specifiers": [
+            "common.h"
+          ]
+        },
+        {
+          "source": "ace/OS_NS_sys_time.h",
+          "specifiers": [
+            "ace/OS_NS_sys_time.h"
+          ]
+        },
+        {
+          "source": "chrono",
+          "specifiers": [
+            "chrono"
+          ]
+        },
+        {
+          "source": "cctype",
+          "specifiers": [
+            "cctype"
+          ]
+        },
+        {
+          "source": "cstdio",
+          "specifiers": [
+            "cstdio"
+          ]
+        },
+        {
+          "source": "cstdlib",
+          "specifiers": [
+            "cstdlib"
+          ]
+        },
+        {
+          "source": "iomanip",
+          "specifiers": [
+            "iomanip"
+          ]
+        },
+        {
+          "source": "sstream",
+          "specifiers": [
+            "sstream"
+          ]
+        }
+      ],
+      "exports": [
+        "trim",
+        "split_ws",
+        "join_from",
+        "now_text",
+        "log",
+        "send_line",
+        "recv_line",
+        "request_line",
+        "parse_int",
+        "parse_endpoint"
+      ],
+      "totalLines": 133,
+      "hasStructuralAnalysis": true
+    },
+    "mmorpg_demo/src/common/common.h": {
+      "filePath": "mmorpg_demo/src/common/common.h",
+      "contentHash": "32520280ac73406a5b68ea59c41eee89abfebac212f5a4a4fe473aad4dcd8ebf",
+      "functions": [],
+      "classes": [
+        {
+          "name": "Endpoint",
+          "methods": [],
+          "properties": [
+            "host",
+            "port"
+          ],
+          "exported": true,
+          "lineCount": 4
+        }
+      ],
+      "imports": [
+        {
+          "source": "ace/INET_Addr.h",
+          "specifiers": [
+            "ace/INET_Addr.h"
+          ]
+        },
+        {
+          "source": "ace/SOCK_Acceptor.h",
+          "specifiers": [
+            "ace/SOCK_Acceptor.h"
+          ]
+        },
+        {
+          "source": "ace/SOCK_Connector.h",
+          "specifiers": [
+            "ace/SOCK_Connector.h"
+          ]
+        },
+        {
+          "source": "ace/SOCK_Stream.h",
+          "specifiers": [
+            "ace/SOCK_Stream.h"
+          ]
+        },
+        {
+          "source": "atomic",
+          "specifiers": [
+            "atomic"
+          ]
+        },
+        {
+          "source": "cstdint",
+          "specifiers": [
+            "cstdint"
+          ]
+        },
+        {
+          "source": "mutex",
+          "specifiers": [
+            "mutex"
+          ]
+        },
+        {
+          "source": "string",
+          "specifiers": [
+            "string"
+          ]
+        },
+        {
+          "source": "vector",
+          "specifiers": [
+            "vector"
+          ]
+        }
+      ],
+      "exports": [
+        "Endpoint"
+      ],
+      "totalLines": 37,
+      "hasStructuralAnalysis": true
+    },
+    "mmorpg_demo/src/dbcache/dbcache_main.cpp": {
+      "filePath": "mmorpg_demo/src/dbcache/dbcache_main.cpp",
+      "contentHash": "d921a8117403b6f82c9afe34737bbc47f40dfa259bd029376673fd101b24fbb2",
+      "functions": [
+        {
+          "name": "player_line",
+          "params": [
+            "player"
+          ],
+          "returnType": "std::string",
+          "exported": true,
+          "lineCount": 5
+        },
+        {
+          "name": "flush_loop",
+          "params": [
+            "arg"
+          ],
+          "returnType": "ACE_THR_FUNC_RETURN",
+          "exported": true,
+          "lineCount": 12
+        },
+        {
+          "name": "handle_client",
+          "params": [
+            "state",
+            "stream"
+          ],
+          "returnType": "void",
+          "exported": true,
+          "lineCount": 73
+        },
+        {
+          "name": "client_thread",
+          "params": [
+            "arg"
+          ],
+          "returnType": "ACE_THR_FUNC_RETURN",
+          "exported": true,
+          "lineCount": 5
+        },
+        {
+          "name": "main",
+          "params": [
+            "argc",
+            "argv"
+          ],
+          "returnType": "int",
+          "exported": true,
+          "lineCount": 48
+        }
+      ],
+      "classes": [
+        {
+          "name": "State",
+          "methods": [],
+          "properties": [
+            "cache",
+            "mysql",
+            "storage_mutex",
+            "running",
+            "flush_sec"
+          ],
+          "exported": true,
+          "lineCount": 7
+        },
+        {
+          "name": "ClientArg",
+          "methods": [],
+          "properties": [
+            "state",
+            "stream"
+          ],
+          "exported": true,
+          "lineCount": 4
+        }
+      ],
+      "imports": [
+        {
+          "source": "common.h",
+          "specifiers": [
+            "common.h"
+          ]
+        },
+        {
+          "source": "fastdb_cache.h",
+          "specifiers": [
+            "fastdb_cache.h"
+          ]
+        },
+        {
+          "source": "ace/Guard_T.h",
+          "specifiers": [
+            "ace/Guard_T.h"
+          ]
+        },
+        {
+          "source": "ace/OS_NS_unistd.h",
+          "specifiers": [
+            "ace/OS_NS_unistd.h"
+          ]
+        },
+        {
+          "source": "ace/Thread_Manager.h",
+          "specifiers": [
+            "ace/Thread_Manager.h"
+          ]
+        },
+        {
+          "source": "ace/Thread_Mutex.h",
+          "specifiers": [
+            "ace/Thread_Mutex.h"
+          ]
+        },
+        {
+          "source": "atomic",
+          "specifiers": [
+            "atomic"
+          ]
+        },
+        {
+          "source": "filesystem",
+          "specifiers": [
+            "filesystem"
+          ]
+        },
+        {
+          "source": "memory",
+          "specifiers": [
+            "memory"
+          ]
+        },
+        {
+          "source": "sstream",
+          "specifiers": [
+            "sstream"
+          ]
+        }
+      ],
+      "exports": [
+        "State",
+        "player_line",
+        "flush_loop",
+        "handle_client",
+        "ClientArg",
+        "client_thread",
+        "main"
+      ],
+      "totalLines": 178,
+      "hasStructuralAnalysis": true
+    },
+    "mmorpg_demo/src/dbcache/fastdb_cache.cpp": {
+      "filePath": "mmorpg_demo/src/dbcache/fastdb_cache.cpp",
+      "contentHash": "f966b045269bcb399b7297009902a2fe8b04a67277992dfe2a589c4cfe1872b2",
+      "functions": [
+        {
+          "name": "open",
+          "params": [
+            "file_name"
+          ],
+          "returnType": "bool",
+          "exported": true,
+          "lineCount": 10
+        },
+        {
+          "name": "close",
+          "params": [],
+          "returnType": "void",
+          "exported": true,
+          "lineCount": 9
+        },
+        {
+          "name": "find_locked",
+          "params": [
+            "name",
+            "out",
+            "for_update"
+          ],
+          "returnType": "bool",
+          "exported": true,
+          "lineCount": 14
+        },
+        {
+          "name": "upsert_locked",
+          "params": [
+            "player",
+            "dirty"
+          ],
+          "returnType": "bool",
+          "exported": true,
+          "lineCount": 25
+        },
+        {
+          "name": "login",
+          "params": [
+            "name",
+            "mysql",
+            "out"
+          ],
+          "returnType": "bool",
+          "exported": true,
+          "lineCount": 11
+        },
+        {
+          "name": "add_exp",
+          "params": [
+            "name",
+            "amount",
+            "out"
+          ],
+          "returnType": "bool",
+          "exported": true,
+          "lineCount": 13
+        },
+        {
+          "name": "flush_dirty",
+          "params": [
+            "mysql"
+          ],
+          "returnType": "int",
+          "exported": true,
+          "lineCount": 23
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "fastdb_cache.h",
+          "specifiers": [
+            "fastdb_cache.h"
+          ]
+        },
+        {
+          "source": "common.h",
+          "specifiers": [
+            "common.h"
+          ]
+        },
+        {
+          "source": "ace/Guard_T.h",
+          "specifiers": [
+            "ace/Guard_T.h"
+          ]
+        },
+        {
+          "source": "fastdb.h",
+          "specifiers": [
+            "fastdb.h"
+          ]
+        },
+        {
+          "source": "filesystem",
+          "specifiers": [
+            "filesystem"
+          ]
+        }
+      ],
+      "exports": [
+        "open",
+        "close",
+        "find_locked",
+        "upsert_locked",
+        "login",
+        "add_exp",
+        "flush_dirty"
+      ],
+      "totalLines": 168,
+      "hasStructuralAnalysis": true
+    },
+    "mmorpg_demo/src/dbcache/fastdb_cache.h": {
+      "filePath": "mmorpg_demo/src/dbcache/fastdb_cache.h",
+      "contentHash": "2f2d36fc41199b2d6ec37eaf19c10d8a7a79fe5c23d9d0a2a839f8806da643f0",
+      "functions": [],
+      "classes": [
+        {
+          "name": "FastDbCache",
+          "methods": [
+            "open",
+            "close",
+            "login",
+            "add_exp",
+            "flush_dirty",
+            "find_locked",
+            "upsert_locked"
+          ],
+          "properties": [
+            "mutex_",
+            "db_"
+          ],
+          "exported": true,
+          "lineCount": 16
+        }
+      ],
+      "imports": [
+        {
+          "source": "mysql_store.h",
+          "specifiers": [
+            "mysql_store.h"
+          ]
+        },
+        {
+          "source": "player_record.h",
+          "specifiers": [
+            "player_record.h"
+          ]
+        },
+        {
+          "source": "ace/Thread_Mutex.h",
+          "specifiers": [
+            "ace/Thread_Mutex.h"
+          ]
+        },
+        {
+          "source": "chrono",
+          "specifiers": [
+            "chrono"
+          ]
+        },
+        {
+          "source": "string",
+          "specifiers": [
+            "string"
+          ]
+        },
+        {
+          "source": "vector",
+          "specifiers": [
+            "vector"
+          ]
+        }
+      ],
+      "exports": [
+        "open",
+        "close",
+        "login",
+        "add_exp",
+        "flush_dirty",
+        "FastDbCache"
+      ],
+      "totalLines": 33,
+      "hasStructuralAnalysis": true
+    },
+    "mmorpg_demo/src/dbcache/mysql_store.cpp": {
+      "filePath": "mmorpg_demo/src/dbcache/mysql_store.cpp",
+      "contentHash": "1d7d7ea9e624b558c0f8d569a433a768ac4ceb197b2d17a5fc06f3e0597d8ab6",
+      "functions": [
+        {
+          "name": "escape",
+          "params": [
+            "value"
+          ],
+          "returnType": "std::string",
+          "exported": true,
+          "lineCount": 7
+        },
+        {
+          "name": "query",
+          "params": [
+            "sql"
+          ],
+          "returnType": "bool",
+          "exported": true,
+          "lineCount": 7
+        },
+        {
+          "name": "MysqlStore",
+          "params": [],
+          "exported": true,
+          "lineCount": 1
+        },
+        {
+          "name": "~MysqlStore",
+          "params": [],
+          "exported": true,
+          "lineCount": 5
+        },
+        {
+          "name": "connect_from_env",
+          "params": [],
+          "returnType": "bool",
+          "exported": true,
+          "lineCount": 31
+        },
+        {
+          "name": "is_connected",
+          "params": [],
+          "returnType": "bool",
+          "exported": true,
+          "lineCount": 3
+        },
+        {
+          "name": "last_error",
+          "params": [],
+          "returnType": "std::string",
+          "exported": true,
+          "lineCount": 3
+        },
+        {
+          "name": "ensure_schema",
+          "params": [],
+          "returnType": "bool",
+          "exported": true,
+          "lineCount": 41
+        },
+        {
+          "name": "load_or_create_player",
+          "params": [
+            "name",
+            "out"
+          ],
+          "returnType": "bool",
+          "exported": true,
+          "lineCount": 27
+        },
+        {
+          "name": "list_players",
+          "params": [
+            "offset",
+            "limit",
+            "out"
+          ],
+          "returnType": "int",
+          "exported": true,
+          "lineCount": 33
+        },
+        {
+          "name": "player_exists",
+          "params": [
+            "name"
+          ],
+          "returnType": "bool",
+          "exported": true,
+          "lineCount": 16
+        },
+        {
+          "name": "save_player",
+          "params": [
+            "player"
+          ],
+          "returnType": "bool",
+          "exported": true,
+          "lineCount": 8
+        },
+        {
+          "name": "add_friendship",
+          "params": [
+            "player",
+            "target"
+          ],
+          "returnType": "bool",
+          "exported": true,
+          "lineCount": 31
+        },
+        {
+          "name": "are_friends",
+          "params": [
+            "player",
+            "target"
+          ],
+          "returnType": "bool",
+          "exported": true,
+          "lineCount": 19
+        },
+        {
+          "name": "list_friends",
+          "params": [
+            "player",
+            "out"
+          ],
+          "returnType": "int",
+          "exported": true,
+          "lineCount": 28
+        }
+      ],
+      "classes": [
+        {
+          "name": "MysqlStore::Impl",
+          "methods": [
+            "escape",
+            "query"
+          ],
+          "properties": [
+            "mysql",
+            "database",
+            "last_error"
+          ],
+          "exported": true,
+          "lineCount": 21
+        }
+      ],
+      "imports": [
+        {
+          "source": "mysql_store.h",
+          "specifiers": [
+            "mysql_store.h"
+          ]
+        },
+        {
+          "source": "common.h",
+          "specifiers": [
+            "common.h"
+          ]
+        },
+        {
+          "source": "mysql.h",
+          "specifiers": [
+            "mysql.h"
+          ]
+        },
+        {
+          "source": "algorithm",
+          "specifiers": [
+            "algorithm"
+          ]
+        },
+        {
+          "source": "cstdlib",
+          "specifiers": [
+            "cstdlib"
+          ]
+        },
+        {
+          "source": "sstream",
+          "specifiers": [
+            "sstream"
+          ]
+        }
+      ],
+      "exports": [
+        "escape",
+        "query",
+        "MysqlStore::Impl",
+        "MysqlStore",
+        "~MysqlStore",
+        "connect_from_env",
+        "is_connected",
+        "last_error",
+        "ensure_schema",
+        "load_or_create_player",
+        "list_players",
+        "player_exists",
+        "save_player",
+        "add_friendship",
+        "are_friends",
+        "list_friends"
+      ],
+      "totalLines": 296,
+      "hasStructuralAnalysis": true
+    },
+    "mmorpg_demo/src/dbcache/mysql_store.h": {
+      "filePath": "mmorpg_demo/src/dbcache/mysql_store.h",
+      "contentHash": "d8cc61aeb1f78a6b4dfacca78f4ec9d5a377d9c9f0ab1d23ad2d185c104899a3",
+      "functions": [],
+      "classes": [
+        {
+          "name": "MysqlStore",
+          "methods": [
+            "connect_from_env",
+            "is_connected",
+            "last_error",
+            "ensure_schema",
+            "load_or_create_player",
+            "save_player",
+            "player_exists",
+            "list_players",
+            "add_friendship",
+            "are_friends",
+            "list_friends"
+          ],
+          "properties": [
+            "impl_"
+          ],
+          "exported": true,
+          "lineCount": 22
+        }
+      ],
+      "imports": [
+        {
+          "source": "player_record.h",
+          "specifiers": [
+            "player_record.h"
+          ]
+        },
+        {
+          "source": "memory",
+          "specifiers": [
+            "memory"
+          ]
+        },
+        {
+          "source": "string",
+          "specifiers": [
+            "string"
+          ]
+        },
+        {
+          "source": "vector",
+          "specifiers": [
+            "vector"
+          ]
+        }
+      ],
+      "exports": [
+        "connect_from_env",
+        "is_connected",
+        "last_error",
+        "ensure_schema",
+        "load_or_create_player",
+        "save_player",
+        "player_exists",
+        "list_players",
+        "add_friendship",
+        "are_friends",
+        "list_friends",
+        "MysqlStore"
+      ],
+      "totalLines": 35,
+      "hasStructuralAnalysis": true
+    },
+    "mmorpg_demo/src/dbcache/player_record.h": {
+      "filePath": "mmorpg_demo/src/dbcache/player_record.h",
+      "contentHash": "16400ad11f16ce53f1c7e62cb94f9efbe0c4f190600b68e7468c80af00999c00",
+      "functions": [],
+      "classes": [
+        {
+          "name": "PlayerRecord",
+          "methods": [],
+          "properties": [
+            "name",
+            "level",
+            "exp"
+          ],
+          "exported": true,
+          "lineCount": 5
+        }
+      ],
+      "imports": [
+        {
+          "source": "string",
+          "specifiers": [
+            "string"
+          ]
+        }
+      ],
+      "exports": [
+        "PlayerRecord"
+      ],
+      "totalLines": 15,
+      "hasStructuralAnalysis": true
+    },
+    "mmorpg_demo/src/game/game_main.cpp": {
+      "filePath": "mmorpg_demo/src/game/game_main.cpp",
+      "contentHash": "d74813005ea393e09bf62946a32d0f83d7ed08bba694c712871e9f114000f211",
+      "functions": [
+        {
+          "name": "safe_send",
+          "params": [
+            "session",
+            "line"
+          ],
+          "returnType": "bool",
+          "exported": true,
+          "lineCount": 4
+        },
+        {
+          "name": "json_escape",
+          "params": [
+            "value"
+          ],
+          "returnType": "std::string",
+          "exported": true,
+          "lineCount": 20
+        },
+        {
+          "name": "json_string",
+          "params": [
+            "value"
+          ],
+          "returnType": "std::string",
+          "exported": true,
+          "lineCount": 3
+        },
+        {
+          "name": "json_error",
+          "params": [
+            "message"
+          ],
+          "returnType": "std::string",
+          "exported": true,
+          "lineCount": 3
+        },
+        {
+          "name": "json_ack",
+          "params": [
+            "type",
+            "message"
+          ],
+          "returnType": "std::string",
+          "exported": true,
+          "lineCount": 3
+        },
+        {
+          "name": "skip_json_ws",
+          "params": [
+            "text",
+            "pos"
+          ],
+          "returnType": "void",
+          "exported": true,
+          "lineCount": 5
+        },
+        {
+          "name": "parse_json_string_value",
+          "params": [
+            "text",
+            "pos",
+            "out"
+          ],
+          "returnType": "bool",
+          "exported": true,
+          "lineCount": 29
+        },
+        {
+          "name": "parse_json_bare_value",
+          "params": [
+            "text",
+            "pos",
+            "out"
+          ],
+          "returnType": "bool",
+          "exported": true,
+          "lineCount": 9
+        },
+        {
+          "name": "parse_json_object",
+          "params": [
+            "text",
+            "out"
+          ],
+          "returnType": "bool",
+          "exported": true,
+          "lineCount": 49
+        },
+        {
+          "name": "json_field",
+          "params": [
+            "object",
+            "name"
+          ],
+          "returnType": "std::string",
+          "exported": true,
+          "lineCount": 4
+        },
+        {
+          "name": "publish_online",
+          "params": [
+            "state",
+            "player"
+          ],
+          "returnType": "void",
+          "exported": true,
+          "lineCount": 4
+        },
+        {
+          "name": "publish_offline",
+          "params": [
+            "state",
+            "player"
+          ],
+          "returnType": "void",
+          "exported": true,
+          "lineCount": 4
+        },
+        {
+          "name": "login_player",
+          "params": [
+            "state",
+            "session",
+            "player"
+          ],
+          "returnType": "bool",
+          "exported": true,
+          "lineCount": 29
+        },
+        {
+          "name": "check_friend",
+          "params": [
+            "state",
+            "player",
+            "target",
+            "error"
+          ],
+          "returnType": "bool",
+          "exported": true,
+          "lineCount": 15
+        },
+        {
+          "name": "route_social",
+          "params": [
+            "state",
+            "session",
+            "verb",
+            "parts"
+          ],
+          "returnType": "void",
+          "exported": true,
+          "lineCount": 29
+        },
+        {
+          "name": "add_exp",
+          "params": [
+            "state",
+            "session",
+            "parts"
+          ],
+          "returnType": "void",
+          "exported": true,
+          "lineCount": 14
+        },
+        {
+          "name": "friend_add",
+          "params": [
+            "state",
+            "session",
+            "parts"
+          ],
+          "returnType": "void",
+          "exported": true,
+          "lineCount": 34
+        },
+        {
+          "name": "friend_list",
+          "params": [
+            "state",
+            "session"
+          ],
+          "returnType": "void",
+          "exported": true,
+          "lineCount": 13
+        },
+        {
+          "name": "json_login",
+          "params": [
+            "state",
+            "session",
+            "player"
+          ],
+          "returnType": "bool",
+          "exported": true,
+          "lineCount": 36
+        },
+        {
+          "name": "json_friend_add",
+          "params": [
+            "state",
+            "session",
+            "target"
+          ],
+          "returnType": "bool",
+          "exported": true,
+          "lineCount": 33
+        },
+        {
+          "name": "json_friend_list",
+          "params": [
+            "state",
+            "session"
+          ],
+          "returnType": "bool",
+          "exported": true,
+          "lineCount": 35
+        },
+        {
+          "name": "json_list_players",
+          "params": [
+            "state",
+            "session",
+            "offset",
+            "limit"
+          ],
+          "returnType": "bool",
+          "exported": true,
+          "lineCount": 38
+        },
+        {
+          "name": "json_social",
+          "params": [
+            "state",
+            "session",
+            "verb",
+            "target",
+            "body"
+          ],
+          "returnType": "bool",
+          "exported": true,
+          "lineCount": 31
+        },
+        {
+          "name": "json_add_exp",
+          "params": [
+            "state",
+            "session",
+            "amount"
+          ],
+          "returnType": "bool",
+          "exported": true,
+          "lineCount": 23
+        },
+        {
+          "name": "handle_json_command",
+          "params": [
+            "state",
+            "session",
+            "line"
+          ],
+          "returnType": "bool",
+          "exported": true,
+          "lineCount": 43
+        },
+        {
+          "name": "handle_client",
+          "params": [
+            "state",
+            "session"
+          ],
+          "returnType": "void",
+          "exported": true,
+          "lineCount": 57
+        },
+        {
+          "name": "client_thread",
+          "params": [
+            "arg"
+          ],
+          "returnType": "ACE_THR_FUNC_RETURN",
+          "exported": true,
+          "lineCount": 5
+        },
+        {
+          "name": "handle_inter_delivery",
+          "params": [
+            "state",
+            "stream"
+          ],
+          "returnType": "void",
+          "exported": true,
+          "lineCount": 58
+        },
+        {
+          "name": "inter_connection_thread",
+          "params": [
+            "arg"
+          ],
+          "returnType": "ACE_THR_FUNC_RETURN",
+          "exported": true,
+          "lineCount": 5
+        },
+        {
+          "name": "inter_listener_thread",
+          "params": [
+            "arg"
+          ],
+          "returnType": "ACE_THR_FUNC_RETURN",
+          "exported": true,
+          "lineCount": 19
+        },
+        {
+          "name": "main",
+          "params": [
+            "argc",
+            "argv"
+          ],
+          "returnType": "int",
+          "exported": true,
+          "lineCount": 44
+        }
+      ],
+      "classes": [
+        {
+          "name": "Session",
+          "methods": [],
+          "properties": [
+            "stream",
+            "write_mutex",
+            "player",
+            "json_mode"
+          ],
+          "exported": true,
+          "lineCount": 6
+        },
+        {
+          "name": "State",
+          "methods": [],
+          "properties": [
+            "game_id",
+            "public_host",
+            "client_port",
+            "intra_port",
+            "inter",
+            "dbcache",
+            "sessions_mutex",
+            "sessions"
+          ],
+          "exported": true,
+          "lineCount": 11
+        },
+        {
+          "name": "ClientArg",
+          "methods": [],
+          "properties": [
+            "state",
+            "session"
+          ],
+          "exported": true,
+          "lineCount": 4
+        },
+        {
+          "name": "InterArg",
+          "methods": [],
+          "properties": [
+            "state",
+            "stream"
+          ],
+          "exported": true,
+          "lineCount": 4
+        }
+      ],
+      "imports": [
+        {
+          "source": "common/common.h",
+          "specifiers": [
+            "common/common.h"
+          ]
+        },
+        {
+          "source": "ace/Guard_T.h",
+          "specifiers": [
+            "ace/Guard_T.h"
+          ]
+        },
+        {
+          "source": "ace/OS_NS_unistd.h",
+          "specifiers": [
+            "ace/OS_NS_unistd.h"
+          ]
+        },
+        {
+          "source": "ace/Thread_Manager.h",
+          "specifiers": [
+            "ace/Thread_Manager.h"
+          ]
+        },
+        {
+          "source": "ace/Thread_Mutex.h",
+          "specifiers": [
+            "ace/Thread_Mutex.h"
+          ]
+        },
+        {
+          "source": "map",
+          "specifiers": [
+            "map"
+          ]
+        },
+        {
+          "source": "memory",
+          "specifiers": [
+            "memory"
+          ]
+        },
+        {
+          "source": "cctype",
+          "specifiers": [
+            "cctype"
+          ]
+        },
+        {
+          "source": "sstream",
+          "specifiers": [
+            "sstream"
+          ]
+        },
+        {
+          "source": "vector",
+          "specifiers": [
+            "vector"
+          ]
+        }
+      ],
+      "exports": [
+        "Session",
+        "State",
+        "safe_send",
+        "json_escape",
+        "json_string",
+        "json_error",
+        "json_ack",
+        "skip_json_ws",
+        "parse_json_string_value",
+        "parse_json_bare_value",
+        "parse_json_object",
+        "json_field",
+        "publish_online",
+        "publish_offline",
+        "login_player",
+        "check_friend",
+        "route_social",
+        "add_exp",
+        "friend_add",
+        "friend_list",
+        "json_login",
+        "json_friend_add",
+        "json_friend_list",
+        "json_list_players",
+        "json_social",
+        "json_add_exp",
+        "handle_json_command",
+        "handle_client",
+        "ClientArg",
+        "client_thread",
+        "handle_inter_delivery",
+        "InterArg",
+        "inter_connection_thread",
+        "inter_listener_thread",
+        "main"
+      ],
+      "totalLines": 775,
+      "hasStructuralAnalysis": true
+    },
+    "mmorpg_demo/src/inter/inter_main.cpp": {
+      "filePath": "mmorpg_demo/src/inter/inter_main.cpp",
+      "contentHash": "2841875e79b6cd47b0c25c2be873027929e3ed50d3e21f0866588b8698873741",
+      "functions": [
+        {
+          "name": "are_friends_locked",
+          "params": [
+            "state",
+            "a",
+            "b"
+          ],
+          "returnType": "bool",
+          "exported": true,
+          "lineCount": 4
+        },
+        {
+          "name": "cache_friend_locked",
+          "params": [
+            "state",
+            "a",
+            "b"
+          ],
+          "returnType": "void",
+          "exported": true,
+          "lineCount": 4
+        },
+        {
+          "name": "route_to_game",
+          "params": [
+            "state",
+            "verb",
+            "parts"
+          ],
+          "returnType": "std::string",
+          "exported": true,
+          "lineCount": 30
+        },
+        {
+          "name": "add_friend",
+          "params": [
+            "state",
+            "parts"
+          ],
+          "returnType": "std::string",
+          "exported": true,
+          "lineCount": 22
+        },
+        {
+          "name": "list_friends",
+          "params": [
+            "state",
+            "parts"
+          ],
+          "returnType": "std::string",
+          "exported": true,
+          "lineCount": 35
+        },
+        {
+          "name": "is_friend",
+          "params": [
+            "state",
+            "parts"
+          ],
+          "returnType": "std::string",
+          "exported": true,
+          "lineCount": 24
+        },
+        {
+          "name": "handle_client",
+          "params": [
+            "state",
+            "stream"
+          ],
+          "returnType": "void",
+          "exported": true,
+          "lineCount": 55
+        },
+        {
+          "name": "client_thread",
+          "params": [
+            "arg"
+          ],
+          "returnType": "ACE_THR_FUNC_RETURN",
+          "exported": true,
+          "lineCount": 5
+        },
+        {
+          "name": "main",
+          "params": [
+            "argc",
+            "argv"
+          ],
+          "returnType": "int",
+          "exported": true,
+          "lineCount": 31
+        }
+      ],
+      "classes": [
+        {
+          "name": "GameInfo",
+          "methods": [],
+          "properties": [
+            "id",
+            "endpoint"
+          ],
+          "exported": true,
+          "lineCount": 4
+        },
+        {
+          "name": "State",
+          "methods": [],
+          "properties": [
+            "dbcache",
+            "mutex",
+            "games",
+            "player_game",
+            "friends"
+          ],
+          "exported": true,
+          "lineCount": 7
+        },
+        {
+          "name": "ClientArg",
+          "methods": [],
+          "properties": [
+            "state",
+            "stream"
+          ],
+          "exported": true,
+          "lineCount": 4
+        }
+      ],
+      "imports": [
+        {
+          "source": "common/common.h",
+          "specifiers": [
+            "common/common.h"
+          ]
+        },
+        {
+          "source": "ace/Guard_T.h",
+          "specifiers": [
+            "ace/Guard_T.h"
+          ]
+        },
+        {
+          "source": "ace/Thread_Manager.h",
+          "specifiers": [
+            "ace/Thread_Manager.h"
+          ]
+        },
+        {
+          "source": "ace/Thread_Mutex.h",
+          "specifiers": [
+            "ace/Thread_Mutex.h"
+          ]
+        },
+        {
+          "source": "map",
+          "specifiers": [
+            "map"
+          ]
+        },
+        {
+          "source": "memory",
+          "specifiers": [
+            "memory"
+          ]
+        },
+        {
+          "source": "set",
+          "specifiers": [
+            "set"
+          ]
+        },
+        {
+          "source": "sstream",
+          "specifiers": [
+            "sstream"
+          ]
+        }
+      ],
+      "exports": [
+        "GameInfo",
+        "State",
+        "are_friends_locked",
+        "cache_friend_locked",
+        "route_to_game",
+        "add_friend",
+        "list_friends",
+        "is_friend",
+        "handle_client",
+        "ClientArg",
+        "client_thread",
+        "main"
+      ],
+      "totalLines": 252,
+      "hasStructuralAnalysis": true
+    },
+    "mmorpg_demo/src/plain_client/plain_json_client.cpp": {
+      "filePath": "mmorpg_demo/src/plain_client/plain_json_client.cpp",
+      "contentHash": "7b79af0ab14bb6849270e9cac9dbbb54c50ecbdd38ed2ec5aff3cec102ed7fd4",
+      "functions": [
+        {
+          "name": "trim",
+          "params": [
+            "value"
+          ],
+          "returnType": "std::string",
+          "exported": true,
+          "lineCount": 8
+        },
+        {
+          "name": "parse_int",
+          "params": [
+            "value",
+            "fallback"
+          ],
+          "returnType": "int",
+          "exported": true,
+          "lineCount": 8
+        },
+        {
+          "name": "json_escape",
+          "params": [
+            "value"
+          ],
+          "returnType": "std::string",
+          "exported": true,
+          "lineCount": 16
+        },
+        {
+          "name": "json_string",
+          "params": [
+            "value"
+          ],
+          "returnType": "std::string",
+          "exported": true,
+          "lineCount": 3
+        },
+        {
+          "name": "get_json_field",
+          "params": [
+            "json",
+            "key"
+          ],
+          "returnType": "std::string",
+          "exported": true,
+          "lineCount": 49
+        },
+        {
+          "name": "send_line",
+          "params": [
+            "socket",
+            "line"
+          ],
+          "returnType": "bool",
+          "exported": true,
+          "lineCount": 14
+        },
+        {
+          "name": "recv_line",
+          "params": [
+            "socket",
+            "line"
+          ],
+          "returnType": "bool",
+          "exported": true,
+          "lineCount": 16
+        },
+        {
+          "name": "make_login",
+          "params": [
+            "name"
+          ],
+          "returnType": "std::string",
+          "exported": true,
+          "lineCount": 3
+        },
+        {
+          "name": "make_list_players",
+          "params": [
+            "offset",
+            "limit"
+          ],
+          "returnType": "std::string",
+          "exported": true,
+          "lineCount": 5
+        },
+        {
+          "name": "make_friend_add",
+          "params": [
+            "target"
+          ],
+          "returnType": "std::string",
+          "exported": true,
+          "lineCount": 3
+        },
+        {
+          "name": "make_friend_list",
+          "params": [],
+          "returnType": "std::string",
+          "exported": true,
+          "lineCount": 3
+        },
+        {
+          "name": "make_say",
+          "params": [
+            "target",
+            "message"
+          ],
+          "returnType": "std::string",
+          "exported": true,
+          "lineCount": 3
+        },
+        {
+          "name": "make_exp",
+          "params": [
+            "amount"
+          ],
+          "returnType": "std::string",
+          "exported": true,
+          "lineCount": 3
+        },
+        {
+          "name": "print_help",
+          "params": [],
+          "returnType": "void",
+          "exported": true,
+          "lineCount": 12
+        },
+        {
+          "name": "send_interactive",
+          "params": [
+            "socket",
+            "input"
+          ],
+          "returnType": "bool",
+          "exported": true,
+          "lineCount": 43
+        },
+        {
+          "name": "main",
+          "params": [
+            "argc",
+            "argv"
+          ],
+          "returnType": "int",
+          "exported": true,
+          "lineCount": 126
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "winsock2.h",
+          "specifiers": [
+            "winsock2.h"
+          ]
+        },
+        {
+          "source": "ws2tcpip.h",
+          "specifiers": [
+            "ws2tcpip.h"
+          ]
+        },
+        {
+          "source": "atomic",
+          "specifiers": [
+            "atomic"
+          ]
+        },
+        {
+          "source": "chrono",
+          "specifiers": [
+            "chrono"
+          ]
+        },
+        {
+          "source": "cctype",
+          "specifiers": [
+            "cctype"
+          ]
+        },
+        {
+          "source": "iostream",
+          "specifiers": [
+            "iostream"
+          ]
+        },
+        {
+          "source": "sstream",
+          "specifiers": [
+            "sstream"
+          ]
+        },
+        {
+          "source": "string",
+          "specifiers": [
+            "string"
+          ]
+        },
+        {
+          "source": "thread",
+          "specifiers": [
+            "thread"
+          ]
+        },
+        {
+          "source": "vector",
+          "specifiers": [
+            "vector"
+          ]
+        }
+      ],
+      "exports": [
+        "trim",
+        "parse_int",
+        "json_escape",
+        "json_string",
+        "get_json_field",
+        "send_line",
+        "recv_line",
+        "make_login",
+        "make_list_players",
+        "make_friend_add",
+        "make_friend_list",
+        "make_say",
+        "make_exp",
+        "print_help",
+        "send_interactive",
+        "main"
+      ],
+      "totalLines": 347,
+      "hasStructuralAnalysis": true
+    }
+  }
+}

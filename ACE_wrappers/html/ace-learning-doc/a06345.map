@@ -1,0 +1,14 @@
+<map id="ACE_Hash_Map_Manager_Ex_Iterator_Adapter&lt; T, KEY, VALUE, HASH_KEY, COMPARE_KEYS &gt;" name="ACE_Hash_Map_Manager_Ex_Iterator_Adapter&lt; T, KEY, VALUE, HASH_KEY, COMPARE_KEYS &gt;">
+<area shape="rect" id="Node000001" title="Defines a iterator implementation for the Hash_Map_Manager_Adapter." alt="" coords="956,44,1139,119"/>
+<area shape="rect" id="Node000002" href="$a06303.html" title="Defines a abstract iterator." alt="" coords="621,31,782,57"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="797,52,958,71,952,72,797,57"/>
+<area shape="rect" id="Node000003" href="$a05867.html" title=" " alt="" coords="598,81,805,156"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="820,106,931,95,958,94,953,95,932,100,820,111"/>
+<area shape="rect" id="Node000004" href="$a05859.html" title=" " alt="" coords="332,81,549,156"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="564,116,601,118,595,119,565,121"/>
+<area shape="rect" id="Node000005" href="$a05887.html" title=" " alt="" coords="5,5,212,80"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="227,67,334,93,329,95,227,72"/>
+<area shape="rect" id="Node000006" href="$a05855.html" title=" " alt="" coords="30,173,187,216"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="201,171,329,144,334,143,202,176"/>
+<area shape="poly" id="edge6_Node000006_Node000006" title=" " alt="" coords="80,156,91,149,108,147,125,149,136,155,141,163,140,174,135,171,136,164,133,158,124,154,109,152,92,154,83,160"/>
+</map>

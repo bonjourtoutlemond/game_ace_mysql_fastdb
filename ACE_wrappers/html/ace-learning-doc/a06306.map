@@ -1,0 +1,19 @@
+<map id="ACE_Reverse_Iterator_Impl&lt; T &gt;" name="ACE_Reverse_Iterator_Impl&lt; T &gt;">
+<area shape="rect" id="Node000001" title="Defines a abstract reverse iterator." alt="" coords="5,395,159,437"/>
+<area shape="rect" id="Node000002" href="$a06339.html" title=" " alt="" coords="226,5,453,80"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="85,378,96,317,118,240,133,200,153,160,176,123,205,90,227,75,224,79,209,94,181,126,157,163,138,202,123,242,101,318,90,379"/>
+<area shape="rect" id="Node000003" href="$a06351.html" title=" " alt="" coords="240,104,439,211"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="96,379,139,301,169,259,205,221,241,197,238,201,208,225,173,262,143,304,101,382"/>
+<area shape="rect" id="Node000004" href="$a06327.html" title=" " alt="" coords="207,235,472,309"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="117,383,158,350,205,319,231,308,228,312,208,324,161,354,121,386"/>
+<area shape="rect" id="Node000005" href="$a06363.html" title=" " alt="" coords="235,333,444,408"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="172,398,236,387,232,391,175,402"/>
+<area shape="rect" id="Node000006" href="$a06339.html" title="Defines a reverse iterator implementation for the Active_Map_Manager_Adapter." alt="" coords="248,432,430,491"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="173,430,250,444,245,447,175,435"/>
+<area shape="rect" id="Node000007" href="$a06351.html" title="Defines a reverse iterator implementation for the Hash_Map_Manager_Adapter." alt="" coords="227,515,452,589"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="121,444,163,473,208,500,233,513,228,515,205,505,160,478,122,449"/>
+<area shape="rect" id="Node000008" href="$a06327.html" title="Defines a reverse iterator implementation for the Map_Impl class." alt="" coords="236,613,443,672"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="98,449,118,486,142,526,172,565,208,599,238,618,233,618,205,603,168,569,138,529,113,488,98,454"/>
+<area shape="rect" id="Node000009" href="$a06363.html" title="Defines a reverse iterator implementation for the Map Manager." alt="" coords="242,696,436,755"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="91,450,106,504,129,565,163,628,184,657,208,682,244,706,239,706,205,686,180,660,158,631,124,568,101,505,90,455"/>
+</map>

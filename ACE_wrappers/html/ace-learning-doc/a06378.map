@@ -1,0 +1,5 @@
+<map id="ACE_MEM_Connector" name="ACE_MEM_Connector">
+<area shape="rect" id="Node000001" title="Defines the format and interface for connecting to a peer on a ACE_MEM_Stream object." alt="" coords="9,80,163,107"/>
+<area shape="rect" id="Node000002" href="$a07379.html" title="Defines a factory that actively connects to a remote IP address and TCP port, creating a new ACE_SOCK..." alt="" coords="5,5,167,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="88,46,88,81,84,79,84,50"/>
+</map>

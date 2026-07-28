@@ -1,0 +1,9 @@
+<map id="ACE_Refcounted_Auto_Ptr_Rep&lt; X, ACE_LOCK &gt;" name="ACE_Refcounted_Auto_Ptr_Rep&lt; X, ACE_LOCK &gt;">
+<area shape="rect" id="Node000001" title="An ACE_Refcounted_Auto_Ptr_Rep object encapsulates a pointer to an object of type X...." alt="" coords="12,235,200,277"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,128,146,155"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="85,168,103,234,98,234,81,172"/>
+<area shape="rect" id="Node000003" href="$a04855.html" title=" " alt="" coords="170,120,330,163"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="214,172,134,236,131,232,209,173"/>
+<area shape="rect" id="Node000004" href="$a04851.html" title=" " alt="" coords="158,5,342,48"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="252,61,253,121,248,119,249,66"/>
+</map>

@@ -1,0 +1,11 @@
+<map id="ACE_LSOCK_Dgram" name="ACE_LSOCK_Dgram">
+<area shape="rect" id="Node000001" title="Create a Local ACE_SOCK datagram." alt="" coords="74,229,221,256"/>
+<area shape="rect" id="Node000002" href="$a07383.html" title="Defines the member functions for the ACE_SOCK datagram abstraction." alt="" coords="5,155,146,181"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="100,190,138,229,132,229,98,195"/>
+<area shape="rect" id="Node000003" href="$a07367.html" title="An abstract class that forms the basis for more specific classes, such as ACE_SOCK_Acceptor and ACE_S..." alt="" coords="28,80,123,107"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="77,120,78,155,73,154,74,125"/>
+<area shape="rect" id="Node000004" href="$a05995.html" title="Defines the member functions for the base class of the ACE_IPC_SAP abstraction." alt="" coords="19,5,132,32"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="76,45,78,80,73,79,75,50"/>
+<area shape="rect" id="Node000005" href="$a06143.html" title="Create a Local ACE_SOCK, which is used for passing file descriptors." alt="" coords="170,155,272,181"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="200,192,162,231,159,227,195,193"/>
+</map>

@@ -1,0 +1,19 @@
+<map id="ACE_MEM_Stream" name="ACE_MEM_Stream">
+<area shape="rect" id="Node000001" title="Defines the methods in the ACE_MEM_Stream abstraction." alt="" coords="1061,72,1198,99"/>
+<area shape="rect" id="Node000002" href="$a06403.html" title="Defines the methods for the ACE shared memory wrapper I/O routines (e.g., send/recv)...." alt="" coords="904,72,1012,99"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="1028,83,1063,85,1058,85,1028,88"/>
+<area shape="rect" id="Node000003" href="$a07367.html" title="An abstract class that forms the basis for more specific classes, such as ACE_SOCK_Acceptor and ACE_S..." alt="" coords="622,11,716,37"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="731,27,803,37,880,53,927,72,922,71,879,59,802,43,731,33"/>
+<area shape="rect" id="Node000004" href="$a05995.html" title="Defines the member functions for the base class of the ACE_IPC_SAP abstraction." alt="" coords="290,5,403,32"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="418,17,624,22,619,24,419,23"/>
+<area shape="rect" id="Node000005" href="$a06415.html" title="Defines the methods of shared memory management for shared memory transport." alt="" coords="608,72,730,99"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="745,83,906,85,901,86,745,88"/>
+<area shape="rect" id="Node000006" href="$a06231.html" title=" " alt="" coords="236,56,456,115"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="472,83,610,85,605,86,472,88"/>
+<area shape="rect" id="Node000007" href="$a06411.html" title=" " alt="" coords="589,127,749,153"/>
+<area shape="poly" id="edge6_Node000002_Node000007" title=" " alt="" coords="764,131,821,124,879,112,923,100,928,99,880,117,822,129,765,136"/>
+<area shape="rect" id="Node000008" href="$a04911.html" title=" " alt="" coords="259,139,433,181"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="449,151,586,145,592,145,449,156"/>
+<area shape="rect" id="Node000009" href="$a04907.html" title="A proxy that keeps track of the relative offset of a &quot;pointer&quot; from its base address...." alt="" coords="5,139,187,181"/>
+<area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="202,157,261,160,256,160,202,163"/>
+</map>

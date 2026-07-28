@@ -1,0 +1,6 @@
+<map id="ACE_Adaptive_Lock" name="ACE_Adaptive_Lock">
+<area shape="rect" id="Node000001" title="An adaptive general locking class that defers the decision of lock type to run time." alt="" coords="5,104,148,131"/>
+<area shape="rect" id="Node000002" href="$a06075.html" title="This is the abstract base class that contains the uniform locking API that is supported by all the AC..." alt="" coords="34,5,119,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="75,45,76,56,76,80,78,104,73,102,71,80,71,56,73,50"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="79,46,79,104,74,103,74,49"/>
+</map>

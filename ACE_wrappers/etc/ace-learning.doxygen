@@ -1,0 +1,43 @@
+# Learning-friendly ACE Doxygen configuration.
+#
+# Usage from E:\ace\ACE_wrappers:
+#   doxygen etc\ace-learning.doxygen
+#
+# This keeps the official ACE settings but quiets legacy comment warnings
+# that are noisy with modern Doxygen, and writes output to a separate folder.
+
+@INCLUDE = etc/ace.doxygen
+
+OUTPUT_DIRECTORY       = .
+HTML_OUTPUT            = html/ace-learning-doc
+
+# ACE has many old comments whose @param names no longer exactly match modern
+# declarations, plus literal angle-bracket text that Doxygen treats as HTML.
+# These are documentation hygiene warnings, not generation failures.
+WARNINGS               = NO
+WARN_IF_UNDOCUMENTED   = NO
+WARN_IF_DOC_ERROR      = NO
+WARN_IF_INCOMPLETE_DOC = NO
+WARN_NO_PARAMDOC       = NO
+WARN_AS_ERROR          = NO
+WARN_LOGFILE           =
+
+# Make Graphviz explicit so this works even before a new shell refreshes PATH.
+DOT_PATH               = "C:/Program Files/Graphviz/bin"
+HAVE_DOT               = YES
+CLASS_GRAPH            = YES
+COLLABORATION_GRAPH    = YES
+
+# Helpful for learning: show source and lightweight symbol cross references.
+SOURCE_BROWSER         = YES
+INLINE_SOURCES         = YES
+REFERENCED_BY_RELATION = YES
+REFERENCES_RELATION    = YES
+SEARCHENGINE           = YES
+
+# Keep the huge global call graphs off by default; enable only for a smaller
+# INPUT scope when researching a specific subsystem.
+INCLUDE_GRAPH          = NO
+INCLUDED_BY_GRAPH      = NO
+CALL_GRAPH             = NO
+CALLER_GRAPH           = NO

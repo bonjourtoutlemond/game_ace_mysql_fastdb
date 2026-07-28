@@ -1,0 +1,7 @@
+<map id="ACE_Managed_Process" name="ACE_Managed_Process">
+<area shape="rect" id="Node000001" title="A process easily managed by ACE_Process_Manager." alt="" coords="5,201,170,228"/>
+<area shape="rect" id="Node000002" href="$a06959.html" title="A portable encapsulation for creating and managing new processes." alt="" coords="35,125,140,152"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="89,165,90,202,85,200,86,169"/>
+<area shape="rect" id="Node000003" href="$a05843.html" title="C++ wrapper facade for the socket fd_set abstraction." alt="" coords="25,5,150,32"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="89,46,90,125,85,124,86,50"/>
+</map>

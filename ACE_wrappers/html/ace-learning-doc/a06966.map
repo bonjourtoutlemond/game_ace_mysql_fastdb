@@ -1,0 +1,5 @@
+<map id="ACE_Process_Manager" name="ACE_Process_Manager">
+<area shape="rect" id="Node000001" title="Manages a group of processes." alt="" coords="5,80,167,107"/>
+<area shape="rect" id="Node000002" href="$a05527.html" title="Provides an abstract interface for handling various types of I/O, timer, and signal events." alt="" coords="15,5,157,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="88,46,88,81,84,79,84,50"/>
+</map>

@@ -1,0 +1,10 @@
+<map id="ACE_Locked_Data_Block&lt; ACE_LOCK &gt;" name="ACE_Locked_Data_Block&lt; ACE_LOCK &gt;">
+<area shape="rect" id="Node000001" title="A Data_Block with a concrete locking strategy." alt="" coords="76,223,250,265"/>
+<area shape="rect" id="Node000002" href="$a06423.html" title="Stores the data payload that is accessed via one or more ACE_Message_Block&#39;s." alt="" coords="101,147,225,173"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="165,187,165,224,161,221,161,191"/>
+<area shape="rect" id="Node000003" href="$a06191.html" title="Interface for a dynamic memory allocator that uses inheritance and dynamic binding to provide extensi..." alt="" coords="5,5,113,32"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="66,44,82,83,106,121,120,134,138,146,132,147,117,138,102,124,77,86,65,49"/>
+<area shape="poly" id="edge3_Node000003_Node000003" title=" " alt="" coords="127,6,136,11,139,19,131,30,115,34,111,30,128,26,134,18,132,14,128,11"/>
+<area shape="rect" id="Node000004" href="$a06075.html" title="This is the abstract base class that contains the uniform locking API that is supported by all the AC..." alt="" coords="225,5,309,32"/>
+<area shape="poly" id="edge4_Node000002_Node000004" title=" " alt="" coords="267,46,260,86,251,106,240,124,224,138,206,148,203,144,221,134,236,121,247,104,255,85,264,50"/>
+</map>

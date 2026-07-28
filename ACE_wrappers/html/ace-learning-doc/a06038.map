@@ -1,0 +1,7 @@
+<map id="ACE_Tokens" name="ACE_Tokens">
+<area shape="rect" id="Node000001" title="Abstract representation of ACE tokens." alt="" coords="99,5,198,32"/>
+<area shape="rect" id="Node000002" href="$a06043.html" title="Class that acquires, renews, and releases a process&#45;local synchronization token." alt="" coords="5,80,140,107"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="127,42,87,82,84,78,122,44"/>
+<area shape="rect" id="Node000003" href="$a06047.html" title="Class that acquires, renews, and releases a process&#45;local synchronization token." alt="" coords="164,80,285,107"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="174,40,214,80,209,79,172,45"/>
+</map>

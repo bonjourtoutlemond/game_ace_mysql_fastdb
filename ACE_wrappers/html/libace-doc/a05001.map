@@ -1,0 +1,9 @@
+<map id="ACE_StringCapEntry" name="ACE_StringCapEntry">
+<area shape="rect" id="Node000001" title="This class implement the ACE String Capability subclass." alt="" coords="10,180,155,207"/>
+<area shape="rect" id="Node000002" href="$a04995.html" title="This class is the base class for all ACE Capabilities entry subclasses." alt="" coords="5,81,117,108"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="69,121,82,180,77,180,65,125"/>
+<area shape="rect" id="Node000003" href="$a07459.html" title=" " alt="" coords="141,81,317,108"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="199,118,103,182,100,177,195,116"/>
+<area shape="rect" id="Node000004" href="$a07571.html" title="This class defines a constant for ACE_String_Base which originally was there to circumvent a bug in S..." alt="" coords="144,5,314,32"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="230,45,231,82,227,80,228,49"/>
+</map>

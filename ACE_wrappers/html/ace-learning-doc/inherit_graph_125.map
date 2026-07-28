@@ -1,0 +1,7 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="Node000000" href="$a05491.html" title="An abstract base class which provides dynamic priority evaluation methods for use by the ACE_Dynamic_..." alt="" coords="5,39,174,81"/>
+<area shape="rect" id="Node000001" href="$a05495.html" title="Deadline based message priority strategy." alt="" coords="222,5,389,48"/>
+<area shape="poly" id="edge244_Node000000_Node000001" title=" " alt="" coords="188,42,224,39,219,40,190,47"/>
+<area shape="rect" id="Node000002" href="$a05499.html" title="Laxity based message priority strategy." alt="" coords="230,72,381,115"/>
+<area shape="poly" id="edge245_Node000000_Node000002" title=" " alt="" coords="189,73,232,81,227,82,189,78"/>
+</map>

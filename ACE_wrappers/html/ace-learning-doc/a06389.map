@@ -1,0 +1,7 @@
+<map id="ACE_MT_MEM_IO::MQ_Struct" name="ACE_MT_MEM_IO::MQ_Struct">
+<area shape="rect" id="Node000001" title="Structure for a simple queue." alt="" coords="5,233,211,260"/>
+<area shape="rect" id="Node000002" href="$a04911.html" title=" " alt="" coords="21,97,195,140"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="110,154,111,234,105,232,106,157"/>
+<area shape="rect" id="Node000003" href="$a04907.html" title="A proxy that keeps track of the relative offset of a &quot;pointer&quot; from its base address...." alt="" coords="17,5,199,48"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="109,61,111,98,105,97,107,66"/>
+</map>

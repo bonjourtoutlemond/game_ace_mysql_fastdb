@@ -1,0 +1,49 @@
+[
+{
+  "directory": "E:/ace/mmorpg_demo/build-clangd",
+  "command": "C:\\PROGRA~1\\MIB055~1\\2022\\PROFES~1\\VC\\Tools\\MSVC\\1444~1.352\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -DACE_AS_STATIC_LIBS=0 -DACE_HAS_DLL=1 -DNOMINMAX -DWIN32_LEAN_AND_MEAN -D_CRT_SECURE_NO_WARNINGS -I..\\src -I..\\src\\common -I..\\..\\ACE_wrappers  /DWIN32 /D_WINDOWS /GR /EHsc /Zi /Ob0 /Od /RTC1 -MDd   -std:c++17 /FoCMakeFiles\\demo_common.dir\\src\\common\\common.cpp.obj /FdTARGET_COMPILE_PDB /FS -c E:\\ace\\mmorpg_demo\\src\\common\\common.cpp",
+  "file": "E:/ace/mmorpg_demo/src/common/common.cpp"
+},
+
+{
+  "directory": "E:/ace/mmorpg_demo/build-clangd",
+  "command": "C:\\PROGRA~1\\MIB055~1\\2022\\PROFES~1\\VC\\Tools\\MSVC\\1444~1.352\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -DACE_AS_STATIC_LIBS=0 -DACE_HAS_DLL=1 -DNOMINMAX -DWIN32_LEAN_AND_MEAN -D_CRT_SECURE_NO_WARNINGS -I..\\src -I..\\src\\common -I..\\..\\ACE_wrappers  /DWIN32 /D_WINDOWS /GR /EHsc /Zi /Ob0 /Od /RTC1 -MDd   -std:c++17 /FoCMakeFiles\\inter_server.dir\\src\\inter\\inter_main.cpp.obj /FdTARGET_COMPILE_PDB /FS -c E:\\ace\\mmorpg_demo\\src\\inter\\inter_main.cpp",
+  "file": "E:/ace/mmorpg_demo/src/inter/inter_main.cpp"
+},
+
+{
+  "directory": "E:/ace/mmorpg_demo/build-clangd",
+  "command": "C:\\PROGRA~1\\MIB055~1\\2022\\PROFES~1\\VC\\Tools\\MSVC\\1444~1.352\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -DACE_AS_STATIC_LIBS=0 -DACE_HAS_DLL=1 -DNOMINMAX -DWIN32_LEAN_AND_MEAN -D_CRT_SECURE_NO_WARNINGS -I..\\src\\dbcache -I..\\..\\third_party\\fastdb\\inc -I\"C:\\Program Files\\MySQL\\MySQL Server 8.4\\include\" -I..\\src -I..\\src\\common -I..\\..\\ACE_wrappers  /DWIN32 /D_WINDOWS /GR /EHsc /Zi /Ob0 /Od /RTC1 -MDd   -std:c++17 /FoCMakeFiles\\dbcache_server.dir\\src\\dbcache\\dbcache_main.cpp.obj /FdTARGET_COMPILE_PDB /FS -c E:\\ace\\mmorpg_demo\\src\\dbcache\\dbcache_main.cpp",
+  "file": "E:/ace/mmorpg_demo/src/dbcache/dbcache_main.cpp"
+},
+
+{
+  "directory": "E:/ace/mmorpg_demo/build-clangd",
+  "command": "C:\\PROGRA~1\\MIB055~1\\2022\\PROFES~1\\VC\\Tools\\MSVC\\1444~1.352\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -DACE_AS_STATIC_LIBS=0 -DACE_HAS_DLL=1 -DNOMINMAX -DWIN32_LEAN_AND_MEAN -D_CRT_SECURE_NO_WARNINGS -I..\\src\\dbcache -I..\\..\\third_party\\fastdb\\inc -I\"C:\\Program Files\\MySQL\\MySQL Server 8.4\\include\" -I..\\src -I..\\src\\common -I..\\..\\ACE_wrappers  /DWIN32 /D_WINDOWS /GR /EHsc /Zi /Ob0 /Od /RTC1 -MDd   -std:c++17 /FoCMakeFiles\\dbcache_server.dir\\src\\dbcache\\fastdb_cache.cpp.obj /FdTARGET_COMPILE_PDB /FS -c E:\\ace\\mmorpg_demo\\src\\dbcache\\fastdb_cache.cpp",
+  "file": "E:/ace/mmorpg_demo/src/dbcache/fastdb_cache.cpp"
+},
+
+{
+  "directory": "E:/ace/mmorpg_demo/build-clangd",
+  "command": "C:\\PROGRA~1\\MIB055~1\\2022\\PROFES~1\\VC\\Tools\\MSVC\\1444~1.352\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -DACE_AS_STATIC_LIBS=0 -DACE_HAS_DLL=1 -DNOMINMAX -DWIN32_LEAN_AND_MEAN -D_CRT_SECURE_NO_WARNINGS -I..\\src\\dbcache -I..\\..\\third_party\\fastdb\\inc -I\"C:\\Program Files\\MySQL\\MySQL Server 8.4\\include\" -I..\\src -I..\\src\\common -I..\\..\\ACE_wrappers  /DWIN32 /D_WINDOWS /GR /EHsc /Zi /Ob0 /Od /RTC1 -MDd   -std:c++17 /FoCMakeFiles\\dbcache_server.dir\\src\\dbcache\\mysql_store.cpp.obj /FdTARGET_COMPILE_PDB /FS -c E:\\ace\\mmorpg_demo\\src\\dbcache\\mysql_store.cpp",
+  "file": "E:/ace/mmorpg_demo/src/dbcache/mysql_store.cpp"
+},
+
+{
+  "directory": "E:/ace/mmorpg_demo/build-clangd",
+  "command": "C:\\PROGRA~1\\MIB055~1\\2022\\PROFES~1\\VC\\Tools\\MSVC\\1444~1.352\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -DACE_AS_STATIC_LIBS=0 -DACE_HAS_DLL=1 -DNOMINMAX -DWIN32_LEAN_AND_MEAN -D_CRT_SECURE_NO_WARNINGS -I..\\src -I..\\src\\common -I..\\..\\ACE_wrappers  /DWIN32 /D_WINDOWS /GR /EHsc /Zi /Ob0 /Od /RTC1 -MDd   -std:c++17 /FoCMakeFiles\\game_server.dir\\src\\game\\game_main.cpp.obj /FdTARGET_COMPILE_PDB /FS -c E:\\ace\\mmorpg_demo\\src\\game\\game_main.cpp",
+  "file": "E:/ace/mmorpg_demo/src/game/game_main.cpp"
+},
+
+{
+  "directory": "E:/ace/mmorpg_demo/build-clangd",
+  "command": "C:\\PROGRA~1\\MIB055~1\\2022\\PROFES~1\\VC\\Tools\\MSVC\\1444~1.352\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -DACE_AS_STATIC_LIBS=0 -DACE_HAS_DLL=1 -DNOMINMAX -DWIN32_LEAN_AND_MEAN -D_CRT_SECURE_NO_WARNINGS -I..\\src -I..\\src\\common -I..\\..\\ACE_wrappers  /DWIN32 /D_WINDOWS /GR /EHsc /Zi /Ob0 /Od /RTC1 -MDd   -std:c++17 /FoCMakeFiles\\game_client.dir\\src\\client\\client_main.cpp.obj /FdTARGET_COMPILE_PDB /FS -c E:\\ace\\mmorpg_demo\\src\\client\\client_main.cpp",
+  "file": "E:/ace/mmorpg_demo/src/client/client_main.cpp"
+},
+
+{
+  "directory": "E:/ace/mmorpg_demo/build-clangd",
+  "command": "C:\\PROGRA~1\\MIB055~1\\2022\\PROFES~1\\VC\\Tools\\MSVC\\1444~1.352\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -DNOMINMAX -DWIN32_LEAN_AND_MEAN -D_CRT_SECURE_NO_WARNINGS  /DWIN32 /D_WINDOWS /GR /EHsc /Zi /Ob0 /Od /RTC1 -MDd   -std:c++17 /FoCMakeFiles\\plain_json_client.dir\\src\\plain_client\\plain_json_client.cpp.obj /FdTARGET_COMPILE_PDB /FS -c E:\\ace\\mmorpg_demo\\src\\plain_client\\plain_json_client.cpp",
+  "file": "E:/ace/mmorpg_demo/src/plain_client/plain_json_client.cpp"
+}
+]

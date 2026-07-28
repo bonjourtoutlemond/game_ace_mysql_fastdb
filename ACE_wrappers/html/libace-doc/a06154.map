@@ -1,0 +1,5 @@
+<map id="ACE_LSOCK_Connector" name="ACE_LSOCK_Connector">
+<area shape="rect" id="Node000001" title="Defines the format and interface for the connector side of the ACE_LSOCK_Stream." alt="" coords="5,80,174,107"/>
+<area shape="rect" id="Node000002" href="$a07379.html" title="Defines a factory that actively connects to a remote IP address and TCP port, creating a new ACE_SOCK..." alt="" coords="9,5,170,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="91,46,92,81,87,79,88,50"/>
+</map>

@@ -1,0 +1,7 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="Node000000" href="$a07283.html" title="This base class adapts both System V shared memory and &quot;BSD&quot; mmap to a common API." alt="" coords="5,31,157,57"/>
+<area shape="rect" id="Node000001" href="$a07287.html" title="Shared memory wrapper based on MMAP." alt="" coords="205,5,385,32"/>
+<area shape="poly" id="edge446_Node000000_Node000001" title=" " alt="" coords="171,31,207,29,202,30,172,36"/>
+<area shape="rect" id="Node000002" href="$a07303.html" title="Shared memory wrapper based on System V shared memory." alt="" coords="207,56,383,83"/>
+<area shape="poly" id="edge447_Node000000_Node000002" title=" " alt="" coords="172,52,209,59,204,59,172,57"/>
+</map>

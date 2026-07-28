@@ -1,0 +1,7 @@
+<map id="ACE_Double_Linked_List_Iterator_Base&lt; T &gt;" name="ACE_Double_Linked_List_Iterator_Base&lt; T &gt;">
+<area shape="rect" id="Node000001" title="Implements a common base class for iterators for a double linked list ADT." alt="" coords="103,5,273,48"/>
+<area shape="rect" id="Node000002" href="$a05311.html" title="Implements an iterator for a double linked list ADT." alt="" coords="5,96,176,139"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="156,58,115,98,112,93,152,60"/>
+<area shape="rect" id="Node000003" href="$a05315.html" title="Implements a reverse iterator for a double linked list ADT." alt="" coords="200,96,370,139"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="223,56,265,96,260,95,221,61"/>
+</map>

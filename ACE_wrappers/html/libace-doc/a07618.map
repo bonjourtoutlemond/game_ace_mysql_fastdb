@@ -1,0 +1,35 @@
+<map id="ACE_Task_Base" name="ACE_Task_Base">
+<area shape="rect" id="Node000001" title="Direct base class for the ACE_Task template." alt="" coords="389,231,510,257"/>
+<area shape="rect" id="Node000005" href="$a07627.html" title=" " alt="" coords="572,5,763,32"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="456,214,469,176,489,129,518,82,557,42,580,31,576,34,560,46,522,85,494,131,474,177,460,217"/>
+<area shape="rect" id="Node000006" href="$a07627.html" title=" " alt="" coords="585,56,750,99"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="464,215,502,161,527,133,557,108,587,95,583,98,560,113,531,137,506,165,468,219"/>
+<area shape="rect" id="Node000009" href="$a07627.html" title=" " alt="" coords="578,123,757,181"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="491,221,557,191,589,181,584,183,559,196,494,226"/>
+<area shape="rect" id="Node000010" href="$a07627.html" title=" " alt="" coords="559,205,776,232"/>
+<area shape="poly" id="edge9_Node000001_Node000010" title=" " alt="" coords="525,233,561,231,556,232,527,238"/>
+<area shape="rect" id="Node000012" href="$a07627.html" title=" " alt="" coords="562,256,773,283"/>
+<area shape="poly" id="edge11_Node000001_Node000012" title=" " alt="" coords="526,250,564,257,559,257,526,255"/>
+<area shape="rect" id="Node000015" href="$a07627.html" title="Primary interface for application message processing, as well as input and output message queueing." alt="" coords="578,307,757,349"/>
+<area shape="poly" id="edge14_Node000001_Node000015" title=" " alt="" coords="492,262,559,292,593,306,588,306,557,297,491,267"/>
+<area shape="rect" id="Node000016" href="$a07623.html" title="Primary interface for application message processing, as well as input and output message queueing." alt="" coords="558,373,777,432"/>
+<area shape="poly" id="edge15_Node000001_Node000016" title=" " alt="" coords="470,268,509,314,533,338,560,359,581,373,575,372,557,364,530,342,505,318,468,273"/>
+<area shape="rect" id="Node000017" href="$a07767.html" title="Adapts an ACE timer queue using a separate thread for dispatching." alt="" coords="577,456,758,499"/>
+<area shape="poly" id="edge16_Node000001_Node000017" title=" " alt="" coords="460,270,474,310,495,356,523,402,560,442,579,456,574,455,557,446,519,405,490,358,469,312,457,274"/>
+<area shape="rect" id="Node000002" href="$a07247.html" title="Provide the abstract base class common to all service implementations." alt="" coords="196,231,341,257"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="356,241,391,243,386,245,357,247"/>
+<area shape="rect" id="Node000003" href="$a05527.html" title="Provides an abstract interface for handling various types of I/O, timer, and signal events." alt="" coords="5,205,148,232"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="162,228,198,233,193,236,164,233"/>
+<area shape="rect" id="Node000004" href="$a07307.html" title="Provide the abstract base class used to access dynamic linking facilities." alt="" coords="5,256,148,283"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="162,256,197,252,193,255,164,260"/>
+<area shape="rect" id="Node000007" href="$a04755.html" title=" " alt="" coords="835,35,1022,61"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="764,64,837,58,832,59,766,69"/>
+<area shape="rect" id="Node000008" href="$a06939.html" title="A Handler for timer. It helps in the management of timers registered with the Proactor." alt="" coords="856,85,1001,128"/>
+<area shape="poly" id="edge7_Node000006_Node000008" title=" " alt="" coords="765,86,858,98,853,99,765,91"/>
+<area shape="rect" id="Node000011" href="$a06627.html" title="Provide the base class which defines the interface for controlling an NT service." alt="" coords="866,201,991,228"/>
+<area shape="poly" id="edge10_Node000010_Node000011" title=" " alt="" coords="791,214,868,215,862,216,792,219"/>
+<area shape="rect" id="Node000013" href="$a07595.html" title="Defines the interface for a service that exchanges data with its connected peer." alt="" coords="825,252,1032,295"/>
+<area shape="poly" id="edge12_Node000012_Node000013" title=" " alt="" coords="788,269,827,271,822,272,789,274"/>
+<area shape="rect" id="Node000014" href="$a07599.html" title="Defines the interface for a service that exchanges data with its connected peer and supports bufferin..." alt="" coords="1080,252,1336,295"/>
+<area shape="poly" id="edge13_Node000013_Node000014" title=" " alt="" coords="1048,271,1082,273,1077,274,1048,276"/>
+</map>

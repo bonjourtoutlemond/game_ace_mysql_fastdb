@@ -1,0 +1,35 @@
+<map id="ACE_Select_Reactor_Handler_Repository" name="ACE_Select_Reactor_Handler_Repository">
+<area shape="rect" id="Node000001" title="Used to map ACE_HANDLEs onto the appropriate ACE_Event_Handler *." alt="" coords="1087,29,1233,72"/>
+<area shape="rect" id="Node000002" href="$a07195.html" title="This class simply defines how Select_Reactor&#39;s basic interface functions should look like and provide..." alt="" coords="1416,236,1594,263"/>
+<area shape="poly" id="edge3_Node000002_Node000001" title=" " alt="" coords="1248,38,1284,39,1322,44,1359,54,1393,70,1416,87,1436,108,1468,154,1490,200,1502,237,1497,234,1485,202,1463,157,1432,111,1412,91,1390,74,1357,59,1321,49,1284,45,1249,44"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="1483,222,1444,176,1419,150,1390,129,1365,116,1344,110,1293,99,1224,75,1224,70,1294,93,1345,105,1367,111,1393,124,1422,146,1448,172,1488,224"/>
+<area shape="rect" id="Node000003" href="$a07031.html" title="An abstract class for implementing the Reactor Pattern." alt="" coords="38,189,173,216"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="167,182,295,154,371,143,447,139,1161,139,1279,134,1330,138,1393,158,1424,174,1452,194,1494,236,1489,235,1449,198,1421,178,1391,162,1329,144,1279,139,1161,144,447,144,372,148,296,159,169,187"/>
+<area shape="rect" id="Node000010" href="$a07023.html" title="This class forwards all methods to its delegation/implementation class, e.g., ACE_Select_Reactor or A..." alt="" coords="397,321,500,348"/>
+<area shape="poly" id="edge12_Node000010_Node000003" title=" " alt="" coords="157,219,413,319,409,323,156,225"/>
+<area shape="rect" id="Node000004" href="$a07175.html" title="Track handles we are interested for various events." alt="" coords="1087,216,1233,259"/>
+<area shape="poly" id="edge4_Node000002_Node000004" title=" " alt="" coords="1249,243,1294,245,1418,250,1412,250,1294,251,1249,248"/>
+<area shape="rect" id="Node000005" href="$a05843.html" title="C++ wrapper facade for the socket fd_set abstraction." alt="" coords="740,224,864,251"/>
+<area shape="poly" id="edge5_Node000004_Node000005" title=" " alt="" coords="879,235,1089,237,1084,238,879,240"/>
+<area shape="rect" id="Node000006" href="$a04499.html" title=" " alt="" coords="1050,283,1270,325"/>
+<area shape="poly" id="edge6_Node000002_Node000006" title=" " alt="" coords="1285,292,1391,277,1457,264,1462,263,1392,283,1286,297"/>
+<area shape="rect" id="Node000007" href="$a07319.html" title="This is the main dispatcher of signals for ACE. It improves the existing UNIX signal handling mechani..." alt="" coords="1096,349,1224,376"/>
+<area shape="poly" id="edge7_Node000002_Node000007" title=" " alt="" coords="1239,354,1314,343,1391,320,1444,291,1485,264,1490,262,1447,296,1393,325,1315,348,1240,360"/>
+<area shape="rect" id="Node000008" href="$a05527.html" title="Provides an abstract interface for handling various types of I/O, timer, and signal events." alt="" coords="730,349,873,376"/>
+<area shape="poly" id="edge8_Node000007_Node000008" title=" " alt="" coords="889,360,1098,363,1093,363,889,365"/>
+<area shape="rect" id="Node000014" href="$a07027.html" title="Abstract class for unblocking an ACE_Reactor_Impl from its event loop." alt="" coords="1088,400,1232,427"/>
+<area shape="poly" id="edge17_Node000014_Node000008" title=" " alt="" coords="888,372,1090,403,1085,403,888,377"/>
+<area shape="rect" id="Node000009" title=" " alt="" coords="369,207,528,249"/>
+<area shape="poly" id="edge9_Node000008_Node000009" title=" " alt="" coords="523,252,541,259,683,312,769,349,764,349,681,317,539,264,523,258"/>
+<area shape="poly" id="edge10_Node000008_Node000010" title=" " alt="" coords="515,337,733,357,728,357,515,343"/>
+<area shape="poly" id="edge13_Node000010_Node000010" title=" " alt="" coords="418,304,428,297,448,295,467,297,479,303,482,313,477,323,473,319,477,312,475,307,466,302,448,300,430,302,420,309"/>
+<area shape="rect" id="Node000011" href="$a07039.html" title="Interface for timer related methods on the Reactor." alt="" coords="5,321,206,348"/>
+<area shape="poly" id="edge11_Node000010_Node000011" title=" " alt="" coords="221,332,399,333,395,336,222,337"/>
+<area shape="rect" id="Node000012" href="$a05535.html" title="This policy dictates the reference counting requirements for the handler." alt="" coords="357,389,540,432"/>
+<area shape="poly" id="edge14_Node000008_Node000012" title=" " alt="" coords="555,412,618,409,681,401,727,389,766,377,772,376,729,394,683,407,618,415,555,417"/>
+<area shape="rect" id="Node000013" href="$a05531.html" title="Base class for all handler policies." alt="" coords="30,389,181,432"/>
+<area shape="poly" id="edge15_Node000012_Node000013" title=" " alt="" coords="196,408,359,410,354,411,196,413"/>
+<area shape="poly" id="edge16_Node000002_Node000014" title=" " alt="" coords="1247,411,1320,401,1356,390,1390,375,1425,350,1455,318,1494,264,1498,262,1459,321,1429,354,1393,380,1358,395,1321,406,1248,416"/>
+<area shape="rect" id="Node000015" href="$a05887.html" title=" " alt="" coords="706,5,897,96"/>
+<area shape="poly" id="edge18_Node000001_Node000015" title=" " alt="" coords="913,48,1089,50,1084,51,913,53"/>
+</map>

@@ -1,0 +1,5 @@
+<map id="ACE_Select_Reactor_Handle_Set" name="ACE_Select_Reactor_Handle_Set">
+<area shape="rect" id="Node000001" title="Track handles we are interested for various events." alt="" coords="5,147,152,189"/>
+<area shape="rect" id="Node000002" href="$a05843.html" title="C++ wrapper facade for the socket fd_set abstraction." alt="" coords="16,5,141,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="81,47,81,147,76,146,76,49"/>
+</map>

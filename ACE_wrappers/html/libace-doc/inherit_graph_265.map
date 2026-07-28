@@ -1,0 +1,9 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="Node000000" href="$a06115.html" title="Defines the interface for ACE_Log_Msg back end processing." alt="" coords="5,56,173,83"/>
+<area shape="rect" id="Node000001" href="$a06123.html" title="Defines the interfaces for ACE_Log_Msg backend." alt="" coords="253,5,392,32"/>
+<area shape="poly" id="edge360_Node000000_Node000001" title=" " alt="" coords="168,50,260,31,255,34,169,55"/>
+<area shape="rect" id="Node000002" href="$a06127.html" title="Implements an ACE_Log_Msg_Backend that logs to the WinNT system event log." alt="" coords="221,56,424,83"/>
+<area shape="poly" id="edge361_Node000000_Node000002" title=" " alt="" coords="188,67,223,69,217,70,189,72"/>
+<area shape="rect" id="Node000003" href="$a06131.html" title="Implements an ACE_Log_Msg_Backend that logs messages to a UNIX system&#39;s syslog facility." alt="" coords="224,107,420,133"/>
+<area shape="poly" id="edge362_Node000000_Node000003" title=" " alt="" coords="169,84,260,105,255,107,168,89"/>
+</map>

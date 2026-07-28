@@ -1,0 +1,21 @@
+<map id="ACE_Asynch_Operation" name="ACE_Asynch_Operation">
+<area shape="rect" id="Node000001" title="This is an interface base class for all asynch operations. The resposiblility of this class is to for..." alt="" coords="5,157,169,184"/>
+<area shape="rect" id="Node000002" href="$a04619.html" title="This class is a factory for starting off asynchronous accepts on a listen handle. This class forwards..." alt="" coords="236,5,384,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="105,143,152,92,182,65,215,42,244,31,240,34,218,46,185,69,156,95,110,147"/>
+<area shape="rect" id="Node000003" href="$a04627.html" title="This class is a factory for starting off asynchronous connects This class forwards all methods to its..." alt="" coords="232,56,388,83"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="119,146,164,118,216,92,251,82,247,85,218,97,166,123,122,150"/>
+<area shape="rect" id="Node000004" href="$a04647.html" title="This class is a factory for starting off asynchronous reads on a UDP socket. This class forwards all ..." alt="" coords="218,107,402,133"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="163,151,250,132,246,136,165,156"/>
+<area shape="rect" id="Node000005" href="$a04587.html" title="This class is a factory for starting off asynchronous reads on a stream. This class forwards all meth..." alt="" coords="217,157,404,184"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="184,168,219,170,214,172,185,173"/>
+<area shape="rect" id="Node000007" href="$a04635.html" title="This class is a factory for starting off asynchronous transmit files on a stream." alt="" coords="217,208,404,235"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="164,185,251,206,246,209,164,191"/>
+<area shape="rect" id="Node000008" href="$a04655.html" title="This class is a factory for starting off asynchronous writes on a UDP socket. This class forwards all..." alt="" coords="219,259,402,285"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="121,190,166,218,218,244,252,258,246,258,216,249,164,223,120,196"/>
+<area shape="rect" id="Node000009" href="$a04595.html" title="This class is a factory for initiating asynchronous writes on a connected TCP/IP stream...." alt="" coords="217,309,404,336"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="108,194,156,246,185,272,218,295,245,309,240,309,215,300,182,277,152,250,107,199"/>
+<area shape="rect" id="Node000006" href="$a04603.html" title="This class is a factory for starting off asynchronous reads on a file. This class forwards all method..." alt="" coords="452,157,618,184"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="419,168,454,170,449,171,420,173"/>
+<area shape="rect" id="Node000010" href="$a04611.html" title="This class is a factory for starting off asynchronous writes on a file. This class forwards all metho..." alt="" coords="452,309,618,336"/>
+<area shape="poly" id="edge9_Node000009_Node000010" title=" " alt="" coords="419,320,455,323,449,323,419,325"/>
+</map>

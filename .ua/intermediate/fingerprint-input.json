@@ -1,0 +1,19 @@
+{
+  "projectRoot": "E:/ace",
+  "sourceFilePaths": [
+    "mmorpg_demo/docs/unity/UnityJsonTcpClientExample.cs",
+    "mmorpg_demo/src/client/client_main.cpp",
+    "mmorpg_demo/src/common/common.cpp",
+    "mmorpg_demo/src/common/common.h",
+    "mmorpg_demo/src/dbcache/dbcache_main.cpp",
+    "mmorpg_demo/src/dbcache/fastdb_cache.cpp",
+    "mmorpg_demo/src/dbcache/fastdb_cache.h",
+    "mmorpg_demo/src/dbcache/mysql_store.cpp",
+    "mmorpg_demo/src/dbcache/mysql_store.h",
+    "mmorpg_demo/src/dbcache/player_record.h",
+    "mmorpg_demo/src/game/game_main.cpp",
+    "mmorpg_demo/src/inter/inter_main.cpp",
+    "mmorpg_demo/src/plain_client/plain_json_client.cpp"
+  ],
+  "gitCommitHash": "a95018d5c79934170ad1e9a29fa7de88b5d34b72"
+}

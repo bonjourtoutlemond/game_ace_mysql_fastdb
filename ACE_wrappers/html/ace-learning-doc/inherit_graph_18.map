@@ -1,0 +1,17 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="Node000000" href="$a04539.html" title="Defines the base class for the &quot;address family independent&quot; address format." alt="" coords="5,132,89,159"/>
+<area shape="rect" id="Node000001" href="$a04763.html" title="Defines the ATM domain address family address format." alt="" coords="143,5,260,32"/>
+<area shape="poly" id="edge25_Node000000_Node000001" title=" " alt="" coords="64,118,94,79,135,42,159,31,155,35,138,46,98,83,68,120"/>
+<area shape="rect" id="Node000002" href="$a05415.html" title="Defines device address family address format." alt="" coords="143,56,261,83"/>
+<area shape="poly" id="edge26_Node000000_Node000002" title=" " alt="" coords="82,122,135,92,165,82,161,85,138,97,85,126"/>
+<area shape="rect" id="Node000003" href="$a05583.html" title="Defines the FILE address family address format." alt="" coords="143,107,261,133"/>
+<area shape="poly" id="edge27_Node000000_Node000003" title=" " alt="" coords="103,134,145,128,140,131,105,138"/>
+<area shape="rect" id="Node000004" href="$a05967.html" title="Defines a C++ wrapper facade for the Internet domain address family format." alt="" coords="141,157,262,184"/>
+<area shape="poly" id="edge28_Node000000_Node000004" title=" " alt="" coords="104,152,143,159,138,162,105,157"/>
+<area shape="rect" id="Node000006" href="$a06375.html" title="Defines a C++ wrapper facade for the shared memory transport address family format." alt="" coords="141,208,262,235"/>
+<area shape="poly" id="edge30_Node000000_Node000006" title=" " alt="" coords="84,164,138,194,165,207,160,208,135,198,83,170"/>
+<area shape="rect" id="Node000007" href="$a07431.html" title="Defines the SVR4 STREAM pipe address family address format." alt="" coords="137,259,267,285"/>
+<area shape="poly" id="edge31_Node000000_Node000007" title=" " alt="" coords="67,169,98,208,138,245,160,258,154,258,135,249,94,212,65,174"/>
+<area shape="rect" id="Node000005" href="$a06543.html" title="Extends ACE_INET_Addr with support for multi&#45;homed addresses." alt="" coords="315,157,510,184"/>
+<area shape="poly" id="edge29_Node000004_Node000005" title=" " alt="" coords="278,168,317,170,312,171,278,173"/>
+</map>

@@ -1,0 +1,10 @@
+<map id="ACE_FILE" name="ACE_FILE">
+<area shape="rect" id="Node000001" title="Defines the core methods of the ACE_FILE abstraction." alt="" coords="37,180,121,207"/>
+<area shape="rect" id="Node000002" href="$a05991.html" title="Defines the methods for the base class of the ACE_IO_SAP abstraction, which includes ACE_FILE and ACE..." alt="" coords="5,81,110,108"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="66,121,79,180,73,180,62,125"/>
+<area shape="rect" id="Node000003" href="$a05583.html" title="Defines the FILE address family address format." alt="" coords="134,81,253,108"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="170,119,95,182,92,177,164,118"/>
+<area shape="rect" id="Node000004" href="$a04539.html" title="Defines the base class for the &quot;address family independent&quot; address format." alt="" coords="152,5,235,32"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="195,45,196,82,191,80,192,49"/>
+<area shape="poly" id="edge4_Node000004_Node000004" title=" " alt="" coords="251,10,262,19,253,26,237,28,235,23,251,21,257,19,251,16"/>
+</map>

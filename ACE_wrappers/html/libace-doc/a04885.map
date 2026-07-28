@@ -1,0 +1,14 @@
+<map id="ACE_Thread_Barrier" name="ACE_Thread_Barrier">
+<area shape="rect" id="Node000001" title="Implements &quot;barrier synchronization&quot; using ACE_Thread_Mutexes!" alt="" coords="5,436,147,463"/>
+<area shape="rect" id="Node000002" href="$a04883.html" title="Implements &quot;barrier synchronization&quot;." alt="" coords="29,360,123,387"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="78,400,79,436,73,435,74,404"/>
+<area shape="rect" id="Node000003" href="$a07679.html" title="ACE_Thread_Mutex wrapper (only valid for threads in the same process)." alt="" coords="6,5,146,32"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="79,47,79,360,73,359,73,48"/>
+<area shape="rect" id="Node000005" href="$a05223.html" title="ACE_Condition template specialization written using ACE_Mutexes. This allows threads to block until s..." alt="" coords="92,104,242,147"/>
+<area shape="poly" id="edge5_Node000005_Node000003" title=" " alt="" coords="96,41,151,103,146,104,97,46"/>
+<area shape="rect" id="Node000004" href="$a04879.html" title=" " alt="" coords="104,219,229,245"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="153,257,86,361,82,358,148,260"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="168,160,169,219,164,217,166,165"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="266,112,390,139"/>
+<area shape="poly" id="edge6_Node000004_Node000006" title=" " alt="" coords="315,150,298,176,276,197,252,211,226,220,223,216,249,206,273,193,294,173,312,154"/>
+</map>

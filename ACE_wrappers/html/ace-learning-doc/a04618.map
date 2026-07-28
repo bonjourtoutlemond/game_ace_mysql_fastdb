@@ -1,0 +1,5 @@
+<map id="ACE_Asynch_Accept" name="ACE_Asynch_Accept">
+<area shape="rect" id="Node000001" title="This class is a factory for starting off asynchronous accepts on a listen handle. This class forwards..." alt="" coords="13,80,161,107"/>
+<area shape="rect" id="Node000002" href="$a04583.html" title="This is an interface base class for all asynch operations. The resposiblility of this class is to for..." alt="" coords="5,5,169,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="89,46,89,81,85,79,85,50"/>
+</map>

@@ -1,0 +1,7 @@
+<map id="ACE_FILE" name="ACE_FILE">
+<area shape="rect" id="Node000001" title="Defines the core methods of the ACE_FILE abstraction." alt="" coords="16,80,100,107"/>
+<area shape="rect" id="Node000003" href="$a05587.html" title="Read/Write operations on Files." alt="" coords="5,155,111,181"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="60,121,61,155,55,154,56,124"/>
+<area shape="rect" id="Node000002" href="$a05991.html" title="Defines the methods for the base class of the ACE_IO_SAP abstraction, which includes ACE_FILE and ACE..." alt="" coords="6,5,110,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="59,45,61,80,55,79,57,50"/>
+</map>

@@ -1,0 +1,5 @@
+<map id="ACE_Log_Msg_NT_Event_Log" name="ACE_Log_Msg_NT_Event_Log">
+<area shape="rect" id="Node000001" title="Implements an ACE_Log_Msg_Backend that logs to the WinNT system event log." alt="" coords="5,80,209,107"/>
+<area shape="rect" id="Node000002" href="$a06115.html" title="Defines the interface for ACE_Log_Msg back end processing." alt="" coords="23,5,191,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="109,46,109,81,105,79,105,50"/>
+</map>

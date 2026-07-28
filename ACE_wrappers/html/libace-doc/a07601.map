@@ -1,0 +1,7 @@
+<map id="ACE_Synch_Options" name="ACE_Synch_Options">
+<area shape="rect" id="Node000001" title="Contains the values of options used to determine the synchronous and asynchronous behavior." alt="" coords="5,143,151,169"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="166,144,174,149,177,156,169,166,151,171,150,166,167,162,172,156,170,153,165,150"/>
+<area shape="rect" id="Node000002" href="$a07723.html" title="Operations on &quot;timeval&quot; structures, which express time in seconds (secs) and microseconds (usecs)." alt="" coords="16,15,140,41"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="80,55,81,143,75,142,76,58"/>
+<area shape="poly" id="edge3_Node000002_Node000002" title=" " alt="" coords="155,17,167,28,159,38,142,41,140,36,156,33,162,28,155,23"/>
+</map>

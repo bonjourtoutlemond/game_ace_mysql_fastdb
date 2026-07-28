@@ -1,0 +1,73 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="Node000000" href="$a05995.html" title="Defines the member functions for the base class of the ACE_IPC_SAP abstraction." alt="" coords="5,436,119,463"/>
+<area shape="rect" id="Node000001" href="$a05555.html" title="Abstract base class for UNIX FIFOs." alt="" coords="172,56,258,83"/>
+<area shape="poly" id="edge309_Node000000_Node000001" title=" " alt="" coords="72,420,206,81,210,85,77,422"/>
+<area shape="rect" id="Node000006" href="$a07367.html" title="An abstract class that forms the basis for more specific classes, such as ACE_SOCK_Acceptor and ACE_S..." alt="" coords="168,360,262,387"/>
+<area shape="poly" id="edge314_Node000000_Node000006" title=" " alt="" coords="103,427,188,385,185,389,106,430"/>
+<area shape="rect" id="Node000027" href="$a07423.html" title="Defines the member functions for the base class of the ACE_SPIPE abstraction." alt="" coords="167,537,263,564"/>
+<area shape="poly" id="edge334_Node000000_Node000027" title=" " alt="" coords="96,469,195,536,191,538,96,474"/>
+<area shape="rect" id="Node000032" href="$a07791.html" title="Defines the member functions for the base class of the ACE_TLI abstraction." alt="" coords="177,664,252,691"/>
+<area shape="poly" id="edge339_Node000000_Node000032" title=" " alt="" coords="83,474,207,663,202,664,79,478"/>
+<area shape="rect" id="Node000002" href="$a05559.html" title="Receiver side of the bytestream C++ wrapper for UNIX FIFOs." alt="" coords="361,56,485,83"/>
+<area shape="poly" id="edge310_Node000001_Node000002" title=" " alt="" coords="272,67,363,68,359,71,275,72"/>
+<area shape="rect" id="Node000004" href="$a05567.html" title="Sender side for the bytestream C++ wrapper for UNIX FIFOs." alt="" coords="362,5,485,32"/>
+<area shape="poly" id="edge312_Node000001_Node000004" title=" " alt="" coords="272,52,310,41,363,30,359,34,312,47,275,56"/>
+<area shape="rect" id="Node000003" href="$a05563.html" title="Receiver side for the record oriented C++ wrapper for UNIX FIFOs." alt="" coords="625,56,782,83"/>
+<area shape="poly" id="edge311_Node000002_Node000003" title=" " alt="" coords="500,67,627,68,623,71,502,72"/>
+<area shape="rect" id="Node000005" href="$a05571.html" title="Sender side for the Record oriented C++ wrapper for UNIX FIFOs." alt="" coords="626,5,781,32"/>
+<area shape="poly" id="edge313_Node000004_Node000005" title=" " alt="" coords="499,16,628,17,623,20,501,21"/>
+<area shape="rect" id="Node000007" href="$a05951.html" title="An abstract class that forms the basis for usage of the ICMP protocol (that is, support for things su..." alt="" coords="354,360,492,387"/>
+<area shape="poly" id="edge315_Node000006_Node000007" title=" " alt="" coords="277,371,356,372,351,375,278,376"/>
+<area shape="rect" id="Node000009" href="$a06403.html" title="Defines the methods for the ACE shared memory wrapper I/O routines (e.g., send/recv)...." alt="" coords="369,411,477,437"/>
+<area shape="poly" id="edge317_Node000006_Node000009" title=" " alt="" coords="276,387,312,396,371,411,366,413,310,401,278,392"/>
+<area shape="rect" id="Node000011" href="$a07371.html" title="Defines a factory that creates new ACE_Streams passively." alt="" coords="346,461,500,488"/>
+<area shape="poly" id="edge319_Node000006_Node000011" title=" " alt="" coords="239,394,273,423,312,447,349,462,344,463,310,452,270,427,240,400"/>
+<area shape="rect" id="Node000015" href="$a07383.html" title="Defines the member functions for the ACE_SOCK datagram abstraction." alt="" coords="633,107,774,133"/>
+<area shape="poly" id="edge323_Node000006_Node000015" title=" " alt="" coords="224,344,255,281,280,248,309,219,348,194,389,174,476,145,560,128,635,121,630,124,561,133,477,150,391,179,350,199,313,223,284,251,260,284,228,347"/>
+<area shape="rect" id="Node000020" href="$a07403.html" title="Defines the methods for the ACE socket wrapper I/O routines described below." alt="" coords="366,233,481,260"/>
+<area shape="poly" id="edge327_Node000006_Node000020" title=" " alt="" coords="240,348,273,321,310,295,388,259,384,262,312,300,276,325,244,351"/>
+<area shape="rect" id="Node000026" href="$a07407.html" title="Defines a factory that creates new ACE_Associations passively." alt="" coords="311,309,535,336"/>
+<area shape="poly" id="edge333_Node000006_Node000026" title=" " alt="" coords="276,354,310,345,361,335,357,338,312,351,278,359"/>
+<area shape="rect" id="Node000008" href="$a06819.html" title="This class is useful to perform ICMP echo checks (pinging) on the party of your interest...." alt="" coords="638,360,769,387"/>
+<area shape="poly" id="edge316_Node000007_Node000008" title=" " alt="" coords="507,371,640,372,635,374,508,376"/>
+<area shape="rect" id="Node000010" href="$a06419.html" title="Defines the methods in the ACE_MEM_Stream abstraction." alt="" coords="635,411,772,437"/>
+<area shape="poly" id="edge318_Node000009_Node000010" title=" " alt="" coords="492,421,637,423,632,425,493,427"/>
+<area shape="rect" id="Node000012" href="$a06087.html" title="Specialize ACE_SOCK_Acceptor to lock around &lt;accept&gt;;." alt="" coords="605,563,802,605"/>
+<area shape="poly" id="edge320_Node000011_Node000012" title=" " alt="" coords="514,488,537,498,552,510,562,524,570,536,585,548,609,562,604,562,582,553,566,540,557,527,549,514,534,502,514,493"/>
+<area shape="rect" id="Node000013" href="$a06147.html" title="Defines the format and interface for the acceptor side of the local ACE_SOCK ACE_Stream." alt="" coords="623,461,784,488"/>
+<area shape="poly" id="edge321_Node000011_Node000013" title=" " alt="" coords="515,472,626,474,620,475,516,477"/>
+<area shape="rect" id="Node000014" href="$a06371.html" title="Defines the format and interface for the acceptor side of the local mmap stream." alt="" coords="630,512,777,539"/>
+<area shape="poly" id="edge322_Node000011_Node000014" title=" " alt="" coords="515,489,632,512,627,513,516,494"/>
+<area shape="rect" id="Node000016" href="$a06159.html" title="Create a Local ACE_SOCK datagram." alt="" coords="890,183,1037,209"/>
+<area shape="poly" id="edge324_Node000015_Node000016" title=" " alt="" coords="789,132,825,143,849,155,873,168,908,182,902,182,871,173,847,160,823,148,789,138"/>
+<area shape="rect" id="Node000024" href="$a07391.html" title="Defines the member functions for the ACE_SOCK datagram abstraction." alt="" coords="873,132,1054,159"/>
+<area shape="poly" id="edge325_Node000015_Node000024" title=" " alt="" coords="789,126,875,136,870,137,790,131"/>
+<area shape="rect" id="Node000025" href="$a07399.html" title="Defines the ACE socket wrapper for UDP/IP multicast." alt="" coords="872,81,1055,108"/>
+<area shape="poly" id="edge326_Node000015_Node000025" title=" " alt="" coords="788,109,874,103,869,105,790,114"/>
+<area shape="rect" id="Node000019" href="$a07375.html" title="Defines the member functions for the ACE_SOCK connected datagram abstraction." alt="" coords="623,309,784,336"/>
+<area shape="poly" id="edge328_Node000020_Node000019" title=" " alt="" coords="478,263,584,295,633,308,628,309,583,300,479,268"/>
+<area shape="rect" id="Node000021" href="$a07411.html" title="Defines the methods in the ACE_SOCK_SEQPACK_Association abstraction." alt="" coords="583,157,824,184"/>
+<area shape="poly" id="edge330_Node000020_Node000021" title=" " alt="" coords="477,226,583,193,633,183,629,186,584,199,480,230"/>
+<area shape="rect" id="Node000022" href="$a07419.html" title="Defines the methods in the ACE_SOCK_Stream abstraction." alt="" coords="632,208,775,235"/>
+<area shape="poly" id="edge331_Node000020_Node000022" title=" " alt="" coords="495,238,634,226,629,229,497,243"/>
+<area shape="rect" id="Node000018" href="$a06151.html" title="Defines a fully specified (sometimes called &quot;connected&quot;) UNIX&#45;domain datagram abstraction." alt="" coords="880,309,1047,336"/>
+<area shape="poly" id="edge329_Node000019_Node000018" title=" " alt="" coords="799,320,882,322,877,323,800,325"/>
+<area shape="rect" id="Node000023" href="$a06163.html" title="Create a Local ACE_SOCK stream." alt="" coords="888,233,1038,260"/>
+<area shape="poly" id="edge332_Node000022_Node000023" title=" " alt="" coords="790,227,890,239,885,240,791,232"/>
+<area shape="rect" id="Node000028" href="$a07427.html" title="A factory class that produces ACE_SPIPE_Stream objects." alt="" coords="346,512,501,539"/>
+<area shape="poly" id="edge335_Node000027_Node000028" title=" " alt="" coords="277,540,347,534,343,536,279,546"/>
+<area shape="rect" id="Node000030" href="$a07443.html" title="Defines the methods in the ACE_SPIPE_Stream abstraction." alt="" coords="350,563,496,589"/>
+<area shape="poly" id="edge337_Node000027_Node000030" title=" " alt="" coords="278,556,352,566,347,568,279,561"/>
+<area shape="rect" id="Node000031" href="$a08075.html" title="Defines the method that transfer data on a UPIPE." alt="" coords="350,613,496,640"/>
+<area shape="poly" id="edge338_Node000027_Node000031" title=" " alt="" coords="251,569,312,599,352,613,347,613,310,604,251,575"/>
+<area shape="rect" id="Node000029" href="$a08067.html" title="Defines the format and interface for the listener side of the ACE_UPIPE_Stream." alt="" coords="625,629,782,656"/>
+<area shape="poly" id="edge336_Node000028_Node000029" title=" " alt="" coords="516,538,537,549,554,565,562,583,569,600,585,615,627,635,622,635,582,620,565,603,557,585,549,568,534,553,516,543"/>
+<area shape="rect" id="Node000033" href="$a07803.html" title="Defines the member functions for ACE_TLI_Acceptor abstraction." alt="" coords="356,715,490,741"/>
+<area shape="poly" id="edge340_Node000032_Node000033" title=" " alt="" coords="268,689,312,700,362,714,356,714,310,705,267,694"/>
+<area shape="rect" id="Node000034" href="$a07811.html" title="Defines the member functions for ACE_TLI_Stream abstraction." alt="" coords="361,664,485,691"/>
+<area shape="poly" id="edge341_Node000032_Node000034" title=" " alt="" coords="268,675,363,677,358,678,268,680"/>
+<area shape="rect" id="Node000017" href="$a06143.html" title="Create a Local ACE_SOCK, which is used for passing file descriptors." alt="" coords="653,259,754,285"/>
+<area shape="poly" id="edge343_Node000017_Node000016" title=" " alt="" coords="768,259,823,244,847,232,871,219,907,209,903,211,873,224,849,237,825,249,770,264"/>
+<area shape="poly" id="edge342_Node000017_Node000018" title=" " alt="" coords="769,282,894,308,889,309,769,287"/>
+<area shape="poly" id="edge344_Node000017_Node000023" title=" " alt="" coords="769,263,890,253,885,255,770,268"/>
+</map>

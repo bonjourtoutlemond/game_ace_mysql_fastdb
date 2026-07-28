@@ -1,0 +1,15 @@
+<map id="ACE_Asynch_Write_File::Result" name="ACE_Asynch_Write_File::Result">
+<area shape="rect" id="Node000001" title="This is that class which will be passed back to the {handler} when the asynchronous write completes...." alt="" coords="114,333,280,376"/>
+<area shape="rect" id="Node000002" href="$a04599.html" title="This is that class which will be passed back to the ACE_Handler when the asynchronous write completes..." alt="" coords="5,219,192,261"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="128,271,182,332,177,333,125,276"/>
+<area shape="rect" id="Node000003" href="$a04579.html" title="An interface base class which allows users access to common information related to an asynchronous op..." alt="" coords="26,112,171,139"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="100,151,101,219,96,218,97,156"/>
+<area shape="rect" id="Node000004" href="$a04675.html" title="Abstract base class for the all the classes that provide concrete implementations for ACE_Asynch_Resu..." alt="" coords="104,5,282,32"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="162,44,151,58,127,87,109,113,104,110,122,84,147,54,166,40"/>
+<area shape="rect" id="Node000005" href="$a04695.html" title="Abstract base class for all the concrete implementation classes that provide different implementation..." alt="" coords="195,104,381,147"/>
+<area shape="poly" id="edge5_Node000005_Node000004" title=" " alt="" coords="233,38,254,54,271,78,283,104,278,103,266,81,250,58,233,43"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="215,155,185,173,151,196,123,220,119,216,148,192,182,168,219,152"/>
+<area shape="rect" id="Node000006" href="$a04711.html" title="This is the abstract base class for all the concrete implementation classes that provide different im..." alt="" coords="216,219,381,261"/>
+<area shape="poly" id="edge7_Node000006_Node000005" title=" " alt="" coords="293,160,299,219,294,217,290,165"/>
+<area shape="poly" id="edge6_Node000001_Node000006" title=" " alt="" coords="272,272,217,335,214,331,267,274"/>
+</map>

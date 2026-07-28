@@ -1,0 +1,9 @@
+<map id="ACE_DLL" name="ACE_DLL">
+<area shape="rect" id="Node000001" title="Provides an abstract interface for handling various DLL operations." alt="" coords="81,180,162,207"/>
+<area shape="rect" id="Node000002" href="$a05463.html" title="Provides an abstract interface for handling various DLL operations." alt="" coords="5,81,134,108"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="85,119,118,180,112,180,82,124"/>
+<area shape="rect" id="Node000003" href="$a07459.html" title=" " alt="" coords="157,81,334,108"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="225,118,182,158,145,182,143,177,179,154,220,120"/>
+<area shape="rect" id="Node000004" href="$a07571.html" title="This class defines a constant for ACE_String_Base which originally was there to circumvent a bug in S..." alt="" coords="161,5,330,32"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="247,45,248,82,243,80,244,49"/>
+</map>

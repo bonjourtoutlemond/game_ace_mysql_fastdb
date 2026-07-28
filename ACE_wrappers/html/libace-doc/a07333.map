@@ -1,0 +1,5 @@
+<map id="ACE_Sig_Guard" name="ACE_Sig_Guard">
+<area shape="rect" id="Node000001" title="Hold signals in MASK for duration of a C++ statement block. Note that a &quot;0&quot; for mask causes all signa..." alt="" coords="5,104,123,131"/>
+<area shape="rect" id="Node000002" href="$a07327.html" title="Provide a C++ wrapper for the C sigset_t interface." alt="" coords="13,5,115,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="66,46,67,104,61,103,62,49"/>
+</map>

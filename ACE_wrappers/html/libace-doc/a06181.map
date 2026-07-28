@@ -1,0 +1,6 @@
+<map id="ACE_New_Allocator" name="ACE_New_Allocator">
+<area shape="rect" id="Node000001" title="Defines a class that provided a simple implementation of memory allocation." alt="" coords="5,81,147,108"/>
+<area shape="rect" id="Node000002" href="$a06191.html" title="Interface for a dynamic memory allocator that uses inheritance and dynamic binding to provide extensi..." alt="" coords="22,5,130,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="78,45,79,82,73,80,74,49"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="145,11,156,19,148,26,131,28,129,23,146,21,151,19,145,16"/>
+</map>

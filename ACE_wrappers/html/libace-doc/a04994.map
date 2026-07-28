@@ -1,0 +1,9 @@
+<map id="ACE_CapEntry" name="ACE_CapEntry">
+<area shape="rect" id="Node000001" title="This class is the base class for all ACE Capabilities entry subclasses." alt="" coords="174,5,286,32"/>
+<area shape="rect" id="Node000002" href="$a05007.html" title="This class implement the ACE Bool Capability subclass." alt="" coords="5,80,143,107"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="192,40,102,82,100,77,187,38"/>
+<area shape="rect" id="Node000003" href="$a04999.html" title="This class implement the ACE Integer Capability subclass." alt="" coords="167,80,293,107"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="232,46,232,81,228,78,228,50"/>
+<area shape="rect" id="Node000004" href="$a05003.html" title="This class implement the ACE String Capability subclass." alt="" coords="317,80,463,107"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="272,36,365,79,359,80,271,41"/>
+</map>

@@ -1,0 +1,7 @@
+<map id="ACE_Dynamic_Message_Queue&lt; ACE_SYNCH_DECL, TIME_POLICY &gt;" name="ACE_Dynamic_Message_Queue&lt; ACE_SYNCH_DECL, TIME_POLICY &gt;">
+<area shape="rect" id="Node000001" title="A derived class which adapts the ACE_Message_Queue class in order to maintain dynamic priorities for ..." alt="" coords="5,187,213,245"/>
+<area shape="rect" id="Node000002" href="$a06447.html" title=" " alt="" coords="20,80,198,139"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="111,152,112,187,106,185,107,156"/>
+<area shape="rect" id="Node000003" href="$a06439.html" title="Base class for ACE_Message_Queue, which is the central queuing facility for messages in the ACE frame..." alt="" coords="13,5,205,32"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="110,45,112,80,106,79,108,50"/>
+</map>

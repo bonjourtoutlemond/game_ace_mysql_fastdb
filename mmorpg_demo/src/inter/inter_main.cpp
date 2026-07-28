@@ -17,6 +17,7 @@ struct GameInfo {
 };
 
 struct State {
+    demo::Endpoint dbcache{"127.0.0.1", 9000};
     ACE_Thread_Mutex mutex;
     std::map<std::string, GameInfo> games;
     std::map<std::string, std::string> player_game;
@@ -26,6 +27,11 @@ struct State {
 bool are_friends_locked(State& state, const std::string& a, const std::string& b) {
     const auto it = state.friends.find(a);
     return it != state.friends.end() && it->second.count(b) != 0;
+}
+
+void cache_friend_locked(State& state, const std::string& a, const std::string& b) {
+    state.friends[a].insert(b);
+    state.friends[b].insert(a);
 }
 
 std::string route_to_game(State& state, const std::string& verb, const std::vector<std::string>& parts) {
@@ -69,10 +75,17 @@ std::string add_friend(State& state, const std::vector<std::string>& parts) {
         return "ERR cannot add yourself";
     }
 
-    ACE_Guard<ACE_Thread_Mutex> guard(state.mutex);
-    state.friends[player].insert(target);
-    state.friends[target].insert(player);
-    return "OK FRIEND_ADDED " + target;
+    std::string response;
+    if (!demo::request_line(state.dbcache, "FRIEND_ADD " + player + " " + target, &response)) {
+        return "ERR dbcache offline";
+    }
+
+    const auto resp_parts = demo::split_ws(response);
+    if (!resp_parts.empty() && resp_parts[0] == "OK") {
+        ACE_Guard<ACE_Thread_Mutex> guard(state.mutex);
+        cache_friend_locked(state, player, target);
+    }
+    return response;
 }
 
 std::string list_friends(State& state, const std::vector<std::string>& parts) {
@@ -80,16 +93,35 @@ std::string list_friends(State& state, const std::vector<std::string>& parts) {
         return "ERR usage FRIEND_LIST <player>";
     }
 
-    ACE_Guard<ACE_Thread_Mutex> guard(state.mutex);
-    const auto it = state.friends.find(parts[1]);
-    std::ostringstream os;
-    os << "OK FRIENDS " << (it == state.friends.end() ? 0 : static_cast<int>(it->second.size()));
-    if (it != state.friends.end()) {
-        for (const auto& name : it->second) {
-            os << " " << name;
+    const std::string player = parts[1];
+    std::string response;
+    if (!demo::request_line(state.dbcache, "FRIEND_LIST " + player, &response)) {
+        ACE_Guard<ACE_Thread_Mutex> guard(state.mutex);
+        const auto it = state.friends.find(player);
+        std::ostringstream os;
+        os << "OK FRIENDS " << (it == state.friends.end() ? 0 : static_cast<int>(it->second.size()));
+        if (it != state.friends.end()) {
+            for (const auto& name : it->second) {
+                os << " " << name;
+            }
+        }
+        return os.str();
+    }
+
+    const auto db_parts = demo::split_ws(response);
+    if (db_parts.size() >= 3 && db_parts[0] == "OK" && db_parts[1] == "FRIENDS") {
+        ACE_Guard<ACE_Thread_Mutex> guard(state.mutex);
+        state.friends[player].clear();
+        const int count = demo::parse_int(db_parts[2].c_str(), 0);
+        for (int i = 0; i < count; ++i) {
+            const size_t index = static_cast<size_t>(3 + i);
+            if (index >= db_parts.size()) {
+                break;
+            }
+            cache_friend_locked(state, player, db_parts[index]);
         }
     }
-    return os.str();
+    return response;
 }
 
 std::string is_friend(State& state, const std::vector<std::string>& parts) {
@@ -97,8 +129,24 @@ std::string is_friend(State& state, const std::vector<std::string>& parts) {
         return "ERR usage IS_FRIEND <player> <target>";
     }
 
-    ACE_Guard<ACE_Thread_Mutex> guard(state.mutex);
-    return are_friends_locked(state, parts[1], parts[2]) ? "OK FRIEND YES" : "OK FRIEND NO";
+    {
+        ACE_Guard<ACE_Thread_Mutex> guard(state.mutex);
+        if (are_friends_locked(state, parts[1], parts[2])) {
+            return "OK FRIEND YES";
+        }
+    }
+
+    std::string response;
+    if (!demo::request_line(state.dbcache, "IS_FRIEND " + parts[1] + " " + parts[2], &response)) {
+        return "ERR dbcache offline";
+    }
+
+    const auto resp_parts = demo::split_ws(response);
+    if (resp_parts.size() >= 3 && resp_parts[0] == "OK" && resp_parts[1] == "FRIEND" && resp_parts[2] == "YES") {
+        ACE_Guard<ACE_Thread_Mutex> guard(state.mutex);
+        cache_friend_locked(state, parts[1], parts[2]);
+    }
+    return response;
 }
 
 void handle_client(State& state, ACE_SOCK_Stream& stream) {
@@ -172,14 +220,18 @@ ACE_THR_FUNC_RETURN client_thread(void* arg) {
 
 int main(int argc, char* argv[]) {
     uint16_t port = 7000;
+    State state;
     for (int i = 1; i < argc; ++i) {
         const std::string arg = argv[i];
         if (arg == "--port" && i + 1 < argc) {
             port = static_cast<uint16_t>(demo::parse_int(argv[++i], port));
+        } else if (arg == "--db-host" && i + 1 < argc) {
+            state.dbcache.host = argv[++i];
+        } else if (arg == "--db-port" && i + 1 < argc) {
+            state.dbcache.port = static_cast<uint16_t>(demo::parse_int(argv[++i], state.dbcache.port));
         }
     }
 
-    State state;
     ACE_INET_Addr listen_addr(port);
     ACE_SOCK_Acceptor acceptor;
     if (acceptor.open(listen_addr, 1) != 0) {

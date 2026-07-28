@@ -1,0 +1,31 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="Node000000" href="$a05159.html" title="Base class for objects that are cleaned by ACE_Object_Manager." alt="" coords="5,373,110,400"/>
+<area shape="rect" id="Node000001" href="$a06251.html" title=" " alt="" coords="186,5,359,64"/>
+<area shape="poly" id="edge190_Node000000_Node000001" title=" " alt="" coords="57,357,63,299,79,224,91,184,108,144,129,107,156,74,187,54,184,58,160,78,134,110,113,147,96,185,84,225,68,300,63,358"/>
+<area shape="rect" id="Node000002" href="$a06251.html" title=" " alt="" coords="194,88,350,131"/>
+<area shape="poly" id="edge191_Node000000_Node000002" title=" " alt="" coords="60,357,69,310,86,252,114,192,133,165,156,141,173,128,195,120,192,124,176,133,159,145,138,168,119,195,91,254,74,311,65,358"/>
+<area shape="rect" id="Node000004" href="$a07343.html" title=" " alt="" coords="158,155,387,213"/>
+<area shape="poly" id="edge193_Node000000_Node000004" title=" " alt="" coords="67,358,100,291,125,255,156,223,176,212,173,216,159,227,129,258,104,294,72,360"/>
+<area shape="rect" id="Node000005" href="$a07343.html" title=" " alt="" coords="163,237,382,296"/>
+<area shape="poly" id="edge194_Node000000_Node000005" title=" " alt="" coords="82,361,116,332,156,306,182,295,179,299,159,310,120,337,87,364"/>
+<area shape="rect" id="Node000006" href="$a07343.html" title=" " alt="" coords="172,320,372,379"/>
+<area shape="poly" id="edge195_Node000000_Node000006" title=" " alt="" coords="124,373,173,365,170,369,127,377"/>
+<area shape="rect" id="Node000007" href="$a06251.html" title="Adapter for ACE_Cleanup objects that allows them to be readily managed by the ACE_Object_Manager." alt="" coords="194,403,350,445"/>
+<area shape="poly" id="edge196_Node000000_Node000007" title=" " alt="" coords="124,396,196,409,191,412,126,401"/>
+<area shape="rect" id="Node000008" href="$a07343.html" title="A Singleton Adapter uses the Adapter pattern to turn ordinary classes into Singletons optimized with ..." alt="" coords="192,469,352,512"/>
+<area shape="poly" id="edge197_Node000000_Node000008" title=" " alt="" coords="85,407,121,432,159,455,194,470,189,472,156,460,118,437,86,412"/>
+<area shape="rect" id="Node000011" href="$a07351.html" title="This class uses the Adapter pattern to turn ordinary classes into Thread&#45;specific Singletons optimize..." alt="" coords="197,536,348,579"/>
+<area shape="poly" id="edge200_Node000000_Node000011" title=" " alt="" coords="72,411,108,468,131,497,159,522,199,542,194,544,156,526,127,501,103,471,71,416"/>
+<area shape="rect" id="Node000013" href="$a07843.html" title="Token Invariants." alt="" coords="198,603,346,645"/>
+<area shape="poly" id="edge202_Node000000_Node000013" title=" " alt="" coords="65,413,79,454,97,501,124,548,159,589,178,601,200,612,195,612,175,606,156,593,119,551,92,503,74,456,65,418"/>
+<area shape="rect" id="Node000014" href="$a07847.html" title="Manages all tokens in a process space." alt="" coords="198,669,346,696"/>
+<area shape="poly" id="edge203_Node000000_Node000014" title=" " alt="" coords="61,413,70,467,86,532,99,566,115,599,135,629,159,655,178,667,200,678,195,677,175,672,156,659,131,633,110,602,94,568,81,534,65,468,60,418"/>
+<area shape="rect" id="Node000003" href="$a06099.html" title=" " alt="" coords="483,96,647,123"/>
+<area shape="poly" id="edge192_Node000002_Node000003" title=" " alt="" coords="365,107,485,108,480,111,367,112"/>
+<area shape="rect" id="Node000009" href="$a07347.html" title=" " alt="" coords="435,387,695,445"/>
+<area shape="poly" id="edge198_Node000008_Node000009" title=" " alt="" coords="367,464,450,445,445,447,369,469"/>
+<area shape="rect" id="Node000010" href="$a07347.html" title="Same as ACE_Singleton, except does not register with ACE_Object_Manager for destruction." alt="" coords="472,469,659,512"/>
+<area shape="poly" id="edge199_Node000008_Node000010" title=" " alt="" coords="367,488,474,490,469,492,368,493"/>
+<area shape="rect" id="Node000012" href="$a07355.html" title="Same as ACE_TSS_Singleton, except does not register with ACE_Object_Manager for destruction." alt="" coords="455,536,675,579"/>
+<area shape="poly" id="edge201_Node000011_Node000012" title=" " alt="" coords="363,555,457,557,452,558,364,560"/>
+</map>

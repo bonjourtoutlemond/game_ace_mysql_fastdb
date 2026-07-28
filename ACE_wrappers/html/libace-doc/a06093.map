@@ -1,0 +1,5 @@
+<map id="ACE_Log_Category" name="ACE_Log_Category">
+<area shape="rect" id="Node000001" title="Provides a categorized message logging abstraction." alt="" coords="6,104,144,131"/>
+<area shape="rect" id="Node000002" href="$a07679.html" title="ACE_Thread_Mutex wrapper (only valid for threads in the same process)." alt="" coords="5,5,145,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="77,46,78,104,72,103,73,49"/>
+</map>

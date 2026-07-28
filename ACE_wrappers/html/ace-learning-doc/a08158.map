@@ -1,0 +1,5 @@
+<map id="ACE_WIN32_Asynch_Timer" name="ACE_WIN32_Asynch_Timer">
+<area shape="rect" id="Node000001" title="This class is posted to the completion port when a timer expires. When the complete method of this ob..." alt="" coords="8,80,196,107"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,5,199,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="104,46,104,81,100,79,100,50"/>
+</map>

@@ -1,0 +1,22 @@
+<map id="ACE_Remote_WLock" name="ACE_Remote_WLock">
+<area shape="rect" id="Node000001" title="Proxy for acquiring, renewing, and releasing a distributed writers lock." alt="" coords="23,224,173,251"/>
+<area shape="rect" id="Node000002" href="$a07119.html" title="Proxy for acquiring, renewing, and releasing a distributed synchronization token." alt="" coords="5,104,191,131"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="99,144,101,224,95,223,97,149"/>
+<area shape="rect" id="Node000003" href="$a06055.html" title="Abstract representation of ACE tokens." alt="" coords="382,5,515,32"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="365,27,291,39,211,59,159,81,118,105,115,102,157,77,209,53,290,34,369,24"/>
+<area shape="rect" id="Node000006" href="$a06023.html" title="Token Proxy Queue entry. Used in the ACE_Token_Proxy_Queue." alt="" coords="267,104,388,131"/>
+<area shape="poly" id="edge7_Node000006_Node000003" title=" " alt="" coords="423,40,345,106,342,101,419,43"/>
+<area shape="rect" id="Node000007" href="$a06027.html" title="ACE_TSS_TPQ_Entry." alt="" coords="518,323,672,349"/>
+<area shape="poly" id="edge12_Node000007_Node000003" title=" " alt="" coords="498,36,538,54,593,86,631,120,658,163,678,223,681,238,678,252,665,274,649,294,615,324,613,320,645,291,661,271,673,250,675,238,673,225,653,166,627,124,589,90,535,58,498,41"/>
+<area shape="rect" id="Node000008" href="$a06023.html" title="Token Proxy Queue entry. Used in the ACE_Token_Proxy_Queue." alt="" coords="528,224,663,251"/>
+<area shape="poly" id="edge11_Node000008_Node000003" title=" " alt="" coords="490,38,511,54,543,99,568,147,595,225,590,223,563,149,538,101,507,58,490,43"/>
+<area shape="rect" id="Node000004" href="$a06039.html" title="Abstract representation of ACE tokens." alt="" coords="222,323,320,349"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="257,307,243,267,232,213,230,184,232,156,239,128,252,102,278,74,311,52,346,37,384,28,380,31,348,42,313,57,281,78,256,106,244,130,237,157,235,184,237,212,248,265,262,309"/>
+<area shape="rect" id="Node000005" href="$a06035.html" title="Token waiter list." alt="" coords="267,224,444,251"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="337,262,284,325,281,320,332,263"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="330,144,340,199,351,225,346,223,335,201,327,149"/>
+<area shape="poly" id="edge6_Node000006_Node000006" title=" " alt="" coords="404,108,415,117,407,126,389,129,388,124,404,121,409,117,403,113"/>
+<area shape="poly" id="edge10_Node000008_Node000006" title=" " alt="" coords="361,137,383,153,402,177,409,188,422,198,474,219,530,232,524,232,472,224,419,202,406,192,397,181,379,157,361,142"/>
+<area shape="poly" id="edge8_Node000003_Node000007" title=" " alt="" coords="566,312,538,286,513,252,495,207,476,143,450,35,453,30,481,142,500,205,518,249,542,283,571,313"/>
+<area shape="poly" id="edge9_Node000007_Node000008" title=" " alt="" coords="597,265,597,324,593,321,593,268"/>
+</map>

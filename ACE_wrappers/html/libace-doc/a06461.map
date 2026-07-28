@@ -1,0 +1,29 @@
+<map id="ACE_Message_Queue_Ex_Reverse_Iterator&lt; ACE_MESSAGE_TYPE, ACE_SYNCH_DECL, TIME_POLICY &gt;" name="ACE_Message_Queue_Ex_Reverse_Iterator&lt; ACE_MESSAGE_TYPE, ACE_SYNCH_DECL, TIME_POLICY &gt;">
+<area shape="rect" id="Node000001" title=" " alt="" coords="1571,27,1797,101"/>
+<area shape="rect" id="Node000002" href="$a06435.html" title=" " alt="" coords="1280,35,1490,93"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="1505,61,1573,64,1568,64,1505,67"/>
+<area shape="rect" id="Node000003" href="$a06447.html" title=" " alt="" coords="1004,111,1182,169"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="1196,111,1277,92,1282,91,1197,116"/>
+<area shape="rect" id="Node000004" href="$a06439.html" title="Base class for ACE_Message_Queue, which is the central queuing facility for messages in the ACE frame..." alt="" coords="620,101,811,128"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="826,120,1007,134,1001,135,827,125"/>
+<area shape="rect" id="Node000005" href="$a08219.html" title="Stores messages for use throughout ACE (particularly in an ACE_Message_Queue)." alt="" coords="640,24,790,51"/>
+<area shape="poly" id="edge14_Node000002_Node000005" title=" " alt="" coords="805,28,848,25,980,25,1138,36,1282,52,1277,53,1137,41,980,31,848,31,806,33"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="782,53,849,71,981,107,1007,116,1001,116,980,112,848,76,781,58"/>
+<area shape="rect" id="Node000006" href="$a06623.html" title="Abstract class used for notifying an interested party." alt="" coords="626,203,804,229"/>
+<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="820,216,899,210,980,195,1012,183,1042,171,1047,169,1014,188,981,200,900,216,820,221"/>
+<area shape="rect" id="Node000007" href="$a05527.html" title="Provides an abstract interface for handling various types of I/O, timer, and signal events." alt="" coords="371,203,513,229"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="529,213,628,216,623,216,529,219"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="18,97,176,140"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="191,142,394,201,390,204,190,148"/>
+<area shape="rect" id="Node000009" href="$a07023.html" title="This class forwards all methods to its delegation/implementation class, e.g., ACE_Select_Reactor or A..." alt="" coords="46,212,148,239"/>
+<area shape="poly" id="edge8_Node000007_Node000009" title=" " alt="" coords="164,221,372,216,369,220,164,226"/>
+<area shape="poly" id="edge9_Node000009_Node000009" title=" " alt="" coords="64,195,76,188,97,185,117,188,129,194,132,203,127,213,123,210,127,203,125,197,115,193,97,191,78,193,68,199"/>
+<area shape="rect" id="Node000012" href="$a05535.html" title="This policy dictates the reference counting requirements for the handler." alt="" coords="5,271,189,313"/>
+<area shape="poly" id="edge10_Node000007_Node000012" title=" " alt="" coords="204,296,268,290,299,282,329,271,341,260,353,247,392,231,397,229,356,252,345,264,332,276,301,287,269,295,204,302"/>
+<area shape="rect" id="Node000014" href="$a05203.html" title=" " alt="" coords="606,253,824,296"/>
+<area shape="poly" id="edge11_Node000003_Node000014" title=" " alt="" coords="840,276,911,266,946,257,979,244,1006,229,1030,209,1068,171,1073,169,1033,213,1009,233,981,249,947,262,912,272,840,281"/>
+<area shape="rect" id="Node000015" href="$a05199.html" title=" " alt="" coords="355,261,529,288"/>
+<area shape="poly" id="edge12_Node000014_Node000015" title=" " alt="" coords="544,272,608,275,603,275,545,277"/>
+<area shape="rect" id="Node000016" href="$a07699.html" title="Implement the system time policy for ACE." alt="" coords="625,152,805,179"/>
+<area shape="poly" id="edge13_Node000003_Node000016" title=" " alt="" coords="820,165,899,164,980,159,1006,158,1001,159,981,164,899,170,821,171"/>
+</map>

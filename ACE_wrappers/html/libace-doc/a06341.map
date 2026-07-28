@@ -1,0 +1,22 @@
+<map id="ACE_Active_Map_Manager_Adapter&lt; KEY, VALUE, KEY_ADAPTER &gt;" name="ACE_Active_Map_Manager_Adapter&lt; KEY, VALUE, KEY_ADAPTER &gt;">
+<area shape="rect" id="Node000001" title="Defines a map implementation." alt="" coords="1512,63,1695,121"/>
+<area shape="rect" id="Node000002" href="$a06319.html" title="Defines a map interface." alt="" coords="1174,49,1356,76"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="1371,69,1515,84,1509,84,1371,75"/>
+<area shape="rect" id="Node000003" href="$a04535.html" title=" " alt="" coords="1169,100,1361,143"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="1376,116,1488,108,1510,108,1515,107,1489,113,1377,121"/>
+<area shape="rect" id="Node000004" href="$a06291.html" title=" " alt="" coords="932,84,1120,159"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="1135,119,1171,121,1166,121,1135,124"/>
+<area shape="rect" id="Node000005" href="$a06191.html" title="Interface for a dynamic memory allocator that uses inheritance and dynamic binding to provide extensi..." alt="" coords="640,53,747,80"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="762,72,909,93,935,100,929,100,908,99,762,77"/>
+<area shape="poly" id="edge5_Node000005_Node000005" title=" " alt="" coords="669,36,677,29,693,27,708,29,717,35,720,45,715,55,712,51,714,44,713,38,706,34,693,32,679,34,672,40"/>
+<area shape="rect" id="Node000006" href="$a06639.html" title="Implement a do nothing ACE_Mutex, i.e., all the methods are no ops." alt="" coords="632,108,754,135"/>
+<area shape="poly" id="edge6_Node000004_Node000006" title=" " alt="" coords="770,119,934,121,929,122,770,124"/>
+<area shape="rect" id="Node000007" href="$a06267.html" title=" " alt="" coords="614,181,772,256"/>
+<area shape="poly" id="edge7_Node000004_Node000007" title=" " alt="" coords="787,214,847,206,907,191,941,176,972,160,977,158,944,180,909,196,848,211,788,219"/>
+<area shape="rect" id="Node000008" href="$a04527.html" title="Key used in the Active Object Map." alt="" coords="304,177,516,204"/>
+<area shape="poly" id="edge8_Node000007_Node000008" title=" " alt="" coords="532,200,616,211,611,211,532,205"/>
+<area shape="rect" id="Node000009" href="$a04531.html" title="Data for the Active Object Map Key." alt="" coords="5,169,188,212"/>
+<area shape="poly" id="edge9_Node000008_Node000009" title=" " alt="" coords="203,188,306,190,301,191,203,193"/>
+<area shape="rect" id="Node000010" title=" " alt="" coords="326,232,494,259"/>
+<area shape="poly" id="edge10_Node000007_Node000010" title=" " alt="" coords="509,246,590,241,611,240,616,240,590,247,510,251"/>
+</map>

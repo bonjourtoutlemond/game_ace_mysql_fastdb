@@ -22,6 +22,9 @@ public:
     bool save_player(const PlayerRecord& player);
     bool player_exists(const std::string& name);
     int list_players(int offset, int limit, std::vector<PlayerRecord>& out);
+    bool add_friendship(const std::string& player, const std::string& target);
+    bool are_friends(const std::string& player, const std::string& target);
+    int list_friends(const std::string& player, std::vector<std::string>& out);
 
 private:
     struct Impl;

@@ -1,0 +1,33 @@
+<map id="ACE_Service_Manager" name="ACE_Service_Manager">
+<area shape="rect" id="Node000001" title="Provide a standard ACE service for managing all the services configured in an ACE_Service_Repository." alt="" coords="1336,209,1493,236"/>
+<area shape="rect" id="Node000002" href="$a07247.html" title="Provide the abstract base class common to all service implementations." alt="" coords="1050,159,1195,185"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="1211,177,1313,192,1371,209,1366,209,1311,197,1210,182"/>
+<area shape="rect" id="Node000003" href="$a05527.html" title="Provides an abstract interface for handling various types of I/O, timer, and signal events." alt="" coords="706,111,848,137"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="864,131,1026,152,1052,159,1047,158,1025,157,864,136"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="369,5,528,48"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="538,50,732,110,727,111,538,56"/>
+<area shape="rect" id="Node000005" href="$a07023.html" title="This class forwards all methods to its delegation/implementation class, e.g., ACE_Select_Reactor or A..." alt="" coords="397,120,500,147"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="515,129,708,125,703,127,515,134"/>
+<area shape="poly" id="edge7_Node000005_Node000005" title=" " alt="" coords="418,102,428,96,448,93,467,96,479,102,482,111,477,122,473,118,477,111,475,105,466,101,448,99,430,101,420,107"/>
+<area shape="rect" id="Node000006" href="$a07039.html" title="Interface for timer related methods on the Reactor." alt="" coords="5,77,206,104"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="221,95,333,107,399,121,394,122,332,112,222,100"/>
+<area shape="rect" id="Node000007" href="$a07031.html" title="An abstract class for implementing the Reactor Pattern." alt="" coords="38,128,173,155"/>
+<area shape="poly" id="edge6_Node000005_Node000007" title=" " alt="" coords="188,137,398,132,395,137,189,142"/>
+<area shape="rect" id="Node000008" href="$a05535.html" title="This policy dictates the reference counting requirements for the handler." alt="" coords="357,179,540,221"/>
+<area shape="poly" id="edge8_Node000003_Node000008" title=" " alt="" coords="555,207,620,200,651,192,681,179,688,173,692,165,696,156,704,147,724,139,729,137,708,151,701,159,697,167,692,176,683,184,653,197,620,206,556,212"/>
+<area shape="rect" id="Node000009" href="$a05531.html" title="Base class for all handler policies." alt="" coords="30,179,181,221"/>
+<area shape="poly" id="edge9_Node000008_Node000009" title=" " alt="" coords="196,197,359,198,354,202,196,203"/>
+<area shape="rect" id="Node000010" href="$a07307.html" title="Provide the abstract base class used to access dynamic linking facilities." alt="" coords="706,161,848,188"/>
+<area shape="poly" id="edge10_Node000002_Node000010" title=" " alt="" coords="864,171,1052,172,1047,173,864,177"/>
+<area shape="rect" id="Node000011" href="$a07419.html" title="Defines the methods in the ACE_SOCK_Stream abstraction." alt="" coords="1051,209,1194,236"/>
+<area shape="poly" id="edge11_Node000001_Node000011" title=" " alt="" coords="1209,220,1338,223,1333,223,1210,225"/>
+<area shape="rect" id="Node000012" href="$a07403.html" title="Defines the methods for the ACE socket wrapper I/O routines described below." alt="" coords="720,212,835,239"/>
+<area shape="poly" id="edge12_Node000011_Node000012" title=" " alt="" coords="851,222,1053,223,1048,223,851,227"/>
+<area shape="rect" id="Node000013" href="$a07367.html" title="An abstract class that forms the basis for more specific classes, such as ACE_SOCK_Acceptor and ACE_S..." alt="" coords="401,255,496,281"/>
+<area shape="poly" id="edge13_Node000012_Node000013" title=" " alt="" coords="511,257,717,233,722,233,511,263"/>
+<area shape="rect" id="Node000015" href="$a07371.html" title="Defines a factory that creates new ACE_Streams passively." alt="" coords="872,268,1026,295"/>
+<area shape="poly" id="edge16_Node000015_Node000013" title=" " alt="" coords="511,267,874,279,869,280,511,272"/>
+<area shape="rect" id="Node000014" href="$a05995.html" title="Defines the member functions for the base class of the ACE_IPC_SAP abstraction." alt="" coords="49,255,162,281"/>
+<area shape="poly" id="edge14_Node000013_Node000014" title=" " alt="" coords="178,265,402,265,400,271,178,271"/>
+<area shape="poly" id="edge15_Node000001_Node000015" title=" " alt="" coords="1041,279,1116,276,1195,269,1284,253,1361,237,1367,236,1286,258,1195,275,1117,282,1041,285"/>
+</map>

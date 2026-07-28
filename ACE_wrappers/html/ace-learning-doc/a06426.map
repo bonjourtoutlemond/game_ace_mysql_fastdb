@@ -1,0 +1,5 @@
+<map id="ACE_Locked_Data_Block&lt; ACE_LOCK &gt;" name="ACE_Locked_Data_Block&lt; ACE_LOCK &gt;">
+<area shape="rect" id="Node000001" title="A Data_Block with a concrete locking strategy." alt="" coords="5,80,179,123"/>
+<area shape="rect" id="Node000002" href="$a06423.html" title="Stores the data payload that is accessed via one or more ACE_Message_Block&#39;s." alt="" coords="30,5,154,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="94,46,95,81,89,79,90,50"/>
+</map>

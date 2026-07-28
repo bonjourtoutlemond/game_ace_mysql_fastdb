@@ -1,0 +1,13 @@
+<map id="ACE_Proactor_Impl" name="ACE_Proactor_Impl">
+<area shape="rect" id="Node000001" title="A manager for asynchronous event demultiplexing. This class is the base class for all the concrete im..." alt="" coords="126,80,263,107"/>
+<area shape="rect" id="Node000003" href="$a06923.html" title="POSIX implementation of the Proactor." alt="" coords="30,155,183,181"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="166,119,124,156,120,152,169,115"/>
+<area shape="rect" id="Node000006" href="$a08155.html" title="A manager for asynchronous event demultiplexing on Win32." alt="" coords="207,155,360,181"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="222,114,271,154,266,155,222,119"/>
+<area shape="rect" id="Node000002" href="$a05527.html" title="Provides an abstract interface for handling various types of I/O, timer, and signal events." alt="" coords="123,5,266,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="195,45,197,80,192,79,194,50"/>
+<area shape="rect" id="Node000004" href="$a06927.html" title="This Proactor makes use of Asynchronous I/O Control Blocks (AIOCB) to notify/get the completion statu..." alt="" coords="5,229,208,256"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="108,195,109,230,104,228,105,200"/>
+<area shape="rect" id="Node000005" href="$a06911.html" title="Implementation of Callback&#45;based Proactor." alt="" coords="17,304,196,331"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="108,270,109,305,104,303,105,274"/>
+</map>

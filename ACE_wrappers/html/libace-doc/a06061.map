@@ -1,0 +1,20 @@
+<map id="ACE_Local_Mutex" name="ACE_Local_Mutex">
+<area shape="rect" id="Node000001" title="Class that acquires, renews, and releases a synchronization token local to the process." alt="" coords="5,104,136,131"/>
+<area shape="rect" id="Node000002" href="$a06055.html" title="Abstract representation of ACE tokens." alt="" coords="234,5,366,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="217,36,156,58,117,82,86,105,82,102,114,77,153,54,221,32"/>
+<area shape="rect" id="Node000005" href="$a06023.html" title="Token Proxy Queue entry. Used in the ACE_Token_Proxy_Queue." alt="" coords="288,104,410,131"/>
+<area shape="poly" id="edge6_Node000005_Node000002" title=" " alt="" coords="314,44,346,104,340,104,312,49"/>
+<area shape="rect" id="Node000006" href="$a06027.html" title="ACE_TSS_TPQ_Entry." alt="" coords="435,323,589,349"/>
+<area shape="poly" id="edge11_Node000006_Node000002" title=" " alt="" coords="381,34,440,60,467,79,489,102,505,131,515,161,524,225,523,282,516,324,512,320,517,282,519,225,510,163,500,133,484,106,463,83,437,64,381,39"/>
+<area shape="rect" id="Node000007" href="$a06023.html" title="Token Proxy Queue entry. Used in the ACE_Token_Proxy_Queue." alt="" coords="550,224,685,251"/>
+<area shape="poly" id="edge10_Node000007_Node000002" title=" " alt="" coords="381,22,469,33,506,42,532,54,552,72,569,94,595,142,610,189,618,225,613,222,605,190,590,144,565,97,548,76,529,58,504,47,468,38,382,27"/>
+<area shape="rect" id="Node000003" href="$a06039.html" title="Abstract representation of ACE tokens." alt="" coords="219,323,317,349"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="240,312,214,284,188,245,171,201,168,178,172,154,181,123,192,99,207,78,230,54,270,31,266,34,234,58,211,81,197,101,186,124,177,155,174,178,176,200,192,243,218,281,246,313"/>
+<area shape="rect" id="Node000004" href="$a06035.html" title="Token waiter list." alt="" coords="288,224,466,251"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="354,260,283,324,281,320,349,262"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="352,144,362,199,372,225,367,223,357,201,349,149"/>
+<area shape="poly" id="edge5_Node000005_Node000005" title=" " alt="" coords="426,108,436,117,428,126,411,129,410,124,426,121,431,117,425,113"/>
+<area shape="poly" id="edge9_Node000007_Node000005" title=" " alt="" coords="383,137,404,153,423,177,431,188,444,198,496,219,552,232,546,232,494,224,441,202,427,192,419,181,401,157,383,142"/>
+<area shape="poly" id="edge7_Node000002_Node000006" title=" " alt="" coords="417,326,351,318,322,310,302,301,276,273,261,239,255,200,257,160,273,84,293,35,296,30,278,86,262,161,260,200,266,237,280,270,305,296,324,305,352,313,422,326"/>
+<area shape="poly" id="edge8_Node000006_Node000007" title=" " alt="" coords="595,261,527,324,524,320,590,262"/>
+</map>

@@ -1,0 +1,15 @@
+<map id="ACE_Connection_Recycling_Strategy" name="ACE_Connection_Recycling_Strategy">
+<area shape="rect" id="Node000001" title="Defines the interface for a connection recycler." alt="" coords="5,120,193,163"/>
+<area shape="rect" id="Node000002" href="$a07551.html" title=" " alt="" coords="244,5,446,80"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="167,111,252,79,248,82,170,116"/>
+<area shape="rect" id="Node000003" href="$a07551.html" title=" " alt="" coords="241,104,449,179"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="208,139,243,140,238,142,209,144"/>
+<area shape="rect" id="Node000007" href="$a07551.html" title="A connection strategy which caches connections to peers (represented by SVC_HANDLER instances),..." alt="" coords="241,203,449,277"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="169,166,253,201,247,203,168,172"/>
+<area shape="rect" id="Node000004" href="$a04943.html" title=" " alt="" coords="497,55,772,129"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="464,118,499,115,494,116,465,124"/>
+<area shape="rect" id="Node000006" href="$a04943.html" title="A connection strategy which caches connections to peers (represented by SVC_HANDLER instances),..." alt="" coords="497,153,772,228"/>
+<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="464,159,499,167,494,167,464,164"/>
+<area shape="rect" id="Node000005" href="$a04947.html" title="A connection strategy which caches connections to peers (represented by SVC_HANDLER instances),..." alt="" coords="820,47,1097,137"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="788,89,823,92,817,92,788,95"/>
+</map>

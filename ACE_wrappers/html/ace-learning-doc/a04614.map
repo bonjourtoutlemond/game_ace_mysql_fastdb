@@ -1,0 +1,7 @@
+<map id="ACE_Asynch_Write_File::Result" name="ACE_Asynch_Write_File::Result">
+<area shape="rect" id="Node000001" title="This is that class which will be passed back to the {handler} when the asynchronous write completes...." alt="" coords="16,171,181,213"/>
+<area shape="rect" id="Node000002" href="$a04599.html" title="This is that class which will be passed back to the ACE_Handler when the asynchronous write completes..." alt="" coords="5,80,192,123"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="100,136,101,171,96,169,97,140"/>
+<area shape="rect" id="Node000003" href="$a04579.html" title="An interface base class which allows users access to common information related to an asynchronous op..." alt="" coords="26,5,171,32"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="99,45,101,80,96,79,98,50"/>
+</map>

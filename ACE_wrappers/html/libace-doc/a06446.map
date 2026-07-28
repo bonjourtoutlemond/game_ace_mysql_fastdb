@@ -1,0 +1,5 @@
+<map id="ACE_Message_Queue&lt; ACE_SYNCH_DECL, TIME_POLICY &gt;" name="ACE_Message_Queue&lt; ACE_SYNCH_DECL, TIME_POLICY &gt;">
+<area shape="rect" id="Node000001" title="A message queuing facility with parameterized synchronization capability. ACE_Message_Queue is modele..." alt="" coords="6,80,196,139"/>
+<area shape="rect" id="Node000002" href="$a06439.html" title="Base class for ACE_Message_Queue, which is the central queuing facility for messages in the ACE frame..." alt="" coords="5,5,197,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="103,46,104,80,98,79,99,50"/>
+</map>

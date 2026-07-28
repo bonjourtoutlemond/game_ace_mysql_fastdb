@@ -1,0 +1,9 @@
+<map id="ACE_Module_Base" name="ACE_Module_Base">
+<area shape="rect" id="Node000001" title="Workaround HP/C++ compiler bug with enums in templates." alt="" coords="5,72,141,99"/>
+<area shape="rect" id="Node000002" href="$a06491.html" title=" " alt="" coords="189,5,393,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="123,64,188,41,232,31,228,34,189,47,125,69"/>
+<area shape="rect" id="Node000003" href="$a06491.html" title=" " alt="" coords="195,56,387,115"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="156,83,197,84,192,86,157,88"/>
+<area shape="rect" id="Node000004" href="$a06491.html" title="An abstraction for managing a bi&#45;directional flow of messages." alt="" coords="195,139,387,181"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="126,102,190,124,225,138,219,138,188,129,126,107"/>
+</map>

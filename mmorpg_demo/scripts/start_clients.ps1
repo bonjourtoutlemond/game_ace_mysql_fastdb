@@ -1,5 +1,5 @@
 param(
-    [int]$Game1Clients = 1,
+    [int]$Game1Clients = 2,
     [int]$Game2Clients = 1,
     [string]$NamePrefix = "player"
 )

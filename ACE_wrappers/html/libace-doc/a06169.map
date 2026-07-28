@@ -1,0 +1,9 @@
+<map id="ACE_Control_Block" name="ACE_Control_Block">
+<area shape="rect" id="Node000001" title="This information is stored in memory allocated by the &lt;Memory_Pool&gt;." alt="" coords="125,144,264,171"/>
+<area shape="rect" id="Node000002" href="$a06179.html" title="This class supports &quot;named memory regions&quot; within ACE_Malloc." alt="" coords="5,7,152,49"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="109,58,186,143,180,144,106,63"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="167,16,175,21,178,28,171,38,153,43,151,38,168,34,173,28,171,25,167,22"/>
+<area shape="rect" id="Node000003" href="$a06175.html" title="This is the control block header. It&#39;s used by &lt;ACE_Malloc&gt; to keep track of each chunk of data when ..." alt="" coords="240,7,386,49"/>
+<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="296,61,275,93,250,122,218,146,215,141,246,118,271,90,291,64"/>
+<area shape="poly" id="edge4_Node000003_Node000003" title=" " alt="" coords="402,16,410,21,413,28,405,38,388,43,386,38,402,34,408,28,406,25,401,22"/>
+</map>

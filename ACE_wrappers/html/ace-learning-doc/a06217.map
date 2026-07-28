@@ -1,0 +1,8 @@
+<map id="ACE_Static_Allocator&lt; POOL_SIZE &gt;" name="ACE_Static_Allocator&lt; POOL_SIZE &gt;">
+<area shape="rect" id="Node000001" title="Defines a class that provided a highly optimized memory management scheme for allocating memory stati..." alt="" coords="24,157,172,200"/>
+<area shape="rect" id="Node000002" href="$a06187.html" title="Defines a class that provided a highly optimized memory management scheme for allocating memory stati..." alt="" coords="5,81,191,108"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="100,122,101,158,95,156,96,125"/>
+<area shape="rect" id="Node000003" href="$a06191.html" title="Interface for a dynamic memory allocator that uses inheritance and dynamic binding to provide extensi..." alt="" coords="44,5,152,32"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="99,45,101,82,95,80,97,50"/>
+<area shape="poly" id="edge3_Node000003_Node000003" title=" " alt="" coords="167,11,178,19,170,26,153,28,151,23,168,21,173,19,168,16"/>
+</map>

@@ -1,0 +1,15 @@
+<map id="ACE_Malloc_LIFO_Iterator&lt; ACE_MEM_POOL_1, ACE_LOCK &gt;" name="ACE_Malloc_LIFO_Iterator&lt; ACE_MEM_POOL_1, ACE_LOCK &gt;">
+<area shape="rect" id="Node000001" title=" " alt="" coords="72,481,317,524"/>
+<area shape="rect" id="Node000002" href="$a06223.html" title=" " alt="" coords="92,373,297,432"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="196,445,197,483,192,480,193,449"/>
+<area shape="rect" id="Node000003" href="$a06231.html" title=" " alt="" coords="99,243,290,301"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="196,314,197,374,192,372,193,319"/>
+<area shape="rect" id="Node000004" href="$a06171.html" title="This information is stored in memory allocated by the &lt;Memory_Pool&gt;." alt="" coords="125,144,264,171"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="195,184,197,243,192,242,194,189"/>
+<area shape="rect" id="Node000005" href="$a06179.html" title="This class supports &quot;named memory regions&quot; within ACE_Malloc." alt="" coords="5,7,152,49"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="107,58,185,142,180,144,107,63"/>
+<area shape="poly" id="edge5_Node000005_Node000005" title=" " alt="" coords="166,16,175,21,178,28,171,38,154,42,150,38,168,34,173,28,171,25,168,21"/>
+<area shape="rect" id="Node000006" href="$a06175.html" title="This is the control block header. It&#39;s used by &lt;ACE_Malloc&gt; to keep track of each chunk of data when ..." alt="" coords="240,7,386,49"/>
+<area shape="poly" id="edge6_Node000004_Node000006" title=" " alt="" coords="292,65,275,93,250,122,219,145,215,142,246,118,271,90,295,60"/>
+<area shape="poly" id="edge7_Node000006_Node000006" title=" " alt="" coords="401,16,410,21,413,28,405,38,388,43,385,38,402,34,408,28,406,25,402,22"/>
+</map>

@@ -1,0 +1,5 @@
+<map id="ACE_TPQ_Entry" name="ACE_TPQ_Entry">
+<area shape="rect" id="Node000001" title="Token Proxy Queue entry. Used in the ACE_Token_Proxy_Queue." alt="" coords="22,5,143,32"/>
+<area shape="rect" id="Node000002" href="$a06027.html" title="ACE_TSS_TPQ_Entry." alt="" coords="5,80,160,107"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="84,46,85,81,80,79,81,50"/>
+</map>

@@ -1,0 +1,21 @@
+<map id="ACE_Single_Input_Reactor" name="ACE_Single_Input_Reactor">
+<area shape="rect" id="Node000001" title=" " alt="" coords="1238,17,1419,44"/>
+<area shape="rect" id="Node000002" href="$a07031.html" title="An abstract class for implementing the Reactor Pattern." alt="" coords="38,53,173,80"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="167,46,295,18,371,7,447,3,1011,3,1129,7,1240,19,1234,20,1129,13,1011,8,447,8,372,12,296,23,169,51"/>
+<area shape="rect" id="Node000006" href="$a07023.html" title="This class forwards all methods to its delegation/implementation class, e.g., ACE_Select_Reactor or A..." alt="" coords="397,157,500,184"/>
+<area shape="poly" id="edge7_Node000006_Node000002" title=" " alt="" coords="167,82,404,155,400,159,167,88"/>
+<area shape="rect" id="Node000003" href="$a05539.html" title="Auto pointer like class for Event Handlers." alt="" coords="926,44,1094,71"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="1109,52,1213,45,1245,44,1240,45,1214,51,1109,58"/>
+<area shape="rect" id="Node000004" href="$a05527.html" title="Provides an abstract interface for handling various types of I/O, timer, and signal events." alt="" coords="706,81,848,108"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="863,78,928,70,923,71,864,84"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="369,43,528,85"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="543,70,708,88,703,89,543,75"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="514,153,713,109,719,108,515,158"/>
+<area shape="poly" id="edge8_Node000006_Node000006" title=" " alt="" coords="418,140,428,133,448,131,467,133,479,139,482,149,477,159,473,155,477,148,475,143,466,138,448,136,430,138,420,145"/>
+<area shape="rect" id="Node000007" href="$a07039.html" title="Interface for timer related methods on the Reactor." alt="" coords="5,157,206,184"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="221,168,399,169,395,172,222,173"/>
+<area shape="rect" id="Node000008" href="$a05535.html" title="This policy dictates the reference counting requirements for the handler." alt="" coords="357,208,540,251"/>
+<area shape="poly" id="edge9_Node000004_Node000008" title=" " alt="" coords="555,226,619,215,651,205,681,192,708,174,732,150,765,110,770,107,736,154,712,178,683,197,653,210,620,220,556,231"/>
+<area shape="rect" id="Node000009" href="$a05531.html" title="Base class for all handler policies." alt="" coords="30,208,181,251"/>
+<area shape="poly" id="edge10_Node000008_Node000009" title=" " alt="" coords="196,227,359,229,354,230,196,232"/>
+</map>

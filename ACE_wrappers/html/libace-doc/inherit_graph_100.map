@@ -1,0 +1,9 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="Node000000" href="$a07491.html" title="Defines the interface for specifying a creation strategy for a SVC_HANDLER." alt="" coords="5,72,167,115"/>
+<area shape="rect" id="Node000001" href="$a07499.html" title="Defines the interface for specifying a creation strategy for a SVC_HANDLER based on dynamic linking o..." alt="" coords="230,5,406,48"/>
+<area shape="poly" id="edge233_Node000000_Node000001" title=" " alt="" coords="176,65,244,47,239,50,178,70"/>
+<area shape="rect" id="Node000002" href="$a07539.html" title="Implements a no&#45;op creation strategy in order to defer decisions regarding creation to some later poi..." alt="" coords="215,72,422,115"/>
+<area shape="poly" id="edge234_Node000000_Node000002" title=" " alt="" coords="182,91,217,93,212,94,183,96"/>
+<area shape="rect" id="Node000003" href="$a07495.html" title="Defines the interface for specifying a creation strategy for a SVC_HANDLER that always returns the sa..." alt="" coords="235,139,402,181"/>
+<area shape="poly" id="edge235_Node000000_Node000003" title=" " alt="" coords="177,117,244,138,239,138,177,122"/>
+</map>

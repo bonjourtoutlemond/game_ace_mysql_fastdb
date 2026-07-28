@@ -1,0 +1,10 @@
+<map id="ACE_POSIX_Asynch_Transmit_File" name="ACE_POSIX_Asynch_Transmit_File">
+<area shape="rect" id="Node000001" title="Implementation for transmit_file will make use of POSIX_Asynch_Transmit_Handler." alt="" coords="71,171,306,197"/>
+<area shape="rect" id="Node000002" href="$a04731.html" title="Abstract base class for all the concrete implementation classes that provide different implementation..." alt="" coords="5,80,164,123"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="124,130,175,170,170,171,122,135"/>
+<area shape="rect" id="Node000003" href="$a04679.html" title="Abstract base class for all the concrete implementation classes that provide different implementation..." alt="" coords="91,5,286,32"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="159,44,113,82,109,77,162,40"/>
+<area shape="rect" id="Node000004" href="$a06835.html" title="This class implements ACE_Asynch_Operation for all implementations of Proactor (AIOCB,..." alt="" coords="188,88,400,115"/>
+<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="217,39,280,87,275,88,216,44"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="268,123,206,173,204,168,263,125"/>
+</map>

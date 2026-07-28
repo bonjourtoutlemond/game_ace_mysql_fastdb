@@ -1,0 +1,14 @@
+<map id="ACE_POSIX_Asynch_Connect_Result" name="ACE_POSIX_Asynch_Connect_Result">
+<area shape="rect" id="Node000001" title="This is that class which will be passed back to the completion handler when the asynchronous connect ..." alt="" coords="80,228,284,271"/>
+<area shape="rect" id="Node000002" href="$a04727.html" title="Abstract base class for all the concrete implementation classes that provide different implementation..." alt="" coords="5,136,162,179"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="118,187,162,227,157,228,116,192"/>
+<area shape="rect" id="Node000003" href="$a04675.html" title="Abstract base class for the all the classes that provide concrete implementations for ACE_Asynch_Resu..." alt="" coords="39,21,216,48"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="119,60,93,137,89,134,116,65"/>
+<area shape="rect" id="Node000004" href="$a06831.html" title=" " alt="" coords="186,144,379,171"/>
+<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="156,55,269,142,264,145,155,60"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="260,180,207,230,204,225,255,182"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="248,21,300,48"/>
+<area shape="poly" id="edge5_Node000004_Node000005" title=" " alt="" coords="278,61,284,144,279,143,274,65"/>
+<area shape="rect" id="Node000006" href="$a07067.html" title=" " alt="" coords="325,5,482,64"/>
+<area shape="poly" id="edge6_Node000004_Node000006" title=" " alt="" coords="366,74,296,146,293,142,362,76"/>
+</map>

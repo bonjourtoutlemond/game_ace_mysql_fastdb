@@ -1,0 +1,5 @@
+<map id="ACE_Event_Handler::Policy" name="ACE_Event_Handler::Policy">
+<area shape="rect" id="Node000001" title="Base class for all handler policies." alt="" coords="22,5,172,48"/>
+<area shape="rect" id="Node000002" href="$a05535.html" title="This policy dictates the reference counting requirements for the handler." alt="" coords="5,96,189,139"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="99,62,100,97,94,95,95,66"/>
+</map>

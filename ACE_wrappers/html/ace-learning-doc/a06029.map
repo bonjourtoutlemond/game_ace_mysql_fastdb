@@ -1,0 +1,20 @@
+<map id="ACE_TPQ_Iterator" name="ACE_TPQ_Iterator">
+<area shape="rect" id="Node000001" title="Iterates through ACE_Token_Proxy_Queues." alt="" coords="5,125,137,152"/>
+<area shape="rect" id="Node000002" href="$a06023.html" title="Token Proxy Queue entry. Used in the ACE_Token_Proxy_Queue." alt="" coords="176,5,297,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="159,29,129,40,102,58,90,73,82,91,75,125,69,124,77,90,85,71,98,54,127,35,162,25"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="312,8,324,19,316,28,299,32,296,27,313,24,318,19,313,13"/>
+<area shape="rect" id="Node000005" href="$a06035.html" title="Token waiter list." alt="" coords="212,125,389,152"/>
+<area shape="poly" id="edge6_Node000005_Node000002" title=" " alt="" coords="251,43,296,125,291,125,250,48"/>
+<area shape="rect" id="Node000007" href="$a06023.html" title="Token Proxy Queue entry. Used in the ACE_Token_Proxy_Queue." alt="" coords="359,421,495,448"/>
+<area shape="poly" id="edge9_Node000007_Node000002" title=" " alt="" coords="311,32,353,47,391,69,407,82,419,98,427,117,430,137,430,337,429,422,425,420,424,337,424,138,422,118,414,101,403,86,388,73,351,52,313,38"/>
+<area shape="rect" id="Node000003" href="$a06055.html" title="Abstract representation of ACE tokens." alt="" coords="220,323,352,349"/>
+<area shape="poly" id="edge3_Node000002_Node000003" title=" " alt="" coords="265,309,231,252,209,204,196,152,196,117,204,83,228,35,230,30,209,85,201,118,202,152,214,202,236,249,271,309"/>
+<area shape="rect" id="Node000006" href="$a06027.html" title="ACE_TSS_TPQ_Entry." alt="" coords="208,497,363,524"/>
+<area shape="poly" id="edge11_Node000006_Node000003" title=" " alt="" coords="267,360,250,391,236,422,233,435,236,447,252,474,273,498,268,496,248,477,231,449,228,435,231,421,245,388,263,363"/>
+<area shape="poly" id="edge10_Node000007_Node000003" title=" " alt="" coords="312,357,363,395,405,421,399,421,360,400,310,362"/>
+<area shape="rect" id="Node000004" href="$a06039.html" title="Abstract representation of ACE tokens." alt="" coords="246,224,344,251"/>
+<area shape="poly" id="edge4_Node000003_Node000004" title=" " alt="" coords="294,264,289,324,284,321,291,269"/>
+<area shape="poly" id="edge5_Node000004_Node000005" title=" " alt="" coords="300,165,298,225,293,223,298,170"/>
+<area shape="poly" id="edge7_Node000003_Node000006" title=" " alt="" coords="283,481,284,351,288,348,288,483"/>
+<area shape="poly" id="edge8_Node000006_Node000007" title=" " alt="" coords="392,455,311,499,309,494,387,456"/>
+</map>

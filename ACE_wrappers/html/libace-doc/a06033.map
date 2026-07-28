@@ -1,0 +1,18 @@
+<map id="ACE_Token_Proxy_Queue" name="ACE_Token_Proxy_Queue">
+<area shape="rect" id="Node000001" title="Token waiter list." alt="" coords="148,5,326,32"/>
+<area shape="rect" id="Node000004" href="$a06039.html" title="Abstract representation of ACE tokens." alt="" coords="139,104,237,131"/>
+<area shape="poly" id="edge5_Node000004_Node000001" title=" " alt="" coords="211,46,207,57,197,81,192,104,187,103,192,80,202,55,214,41"/>
+<area shape="rect" id="Node000002" href="$a06023.html" title="Token Proxy Queue entry. Used in the ACE_Token_Proxy_Queue." alt="" coords="224,323,346,349"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="285,307,286,259,284,196,276,126,259,57,248,35,248,30,264,55,281,125,289,196,291,259,290,309"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="362,327,372,336,364,345,347,348,346,342,362,340,367,336,361,332"/>
+<area shape="rect" id="Node000006" href="$a06023.html" title="Token Proxy Queue entry. Used in the ACE_Token_Proxy_Queue." alt="" coords="120,421,256,448"/>
+<area shape="poly" id="edge8_Node000006_Node000002" title=" " alt="" coords="264,359,202,423,199,419,260,362"/>
+<area shape="rect" id="Node000003" href="$a06055.html" title="Abstract representation of ACE tokens." alt="" coords="87,224,219,251"/>
+<area shape="poly" id="edge3_Node000002_Node000003" title=" " alt="" coords="174,260,216,297,258,321,253,323,213,301,174,265"/>
+<area shape="rect" id="Node000005" href="$a06027.html" title="ACE_TSS_TPQ_Entry." alt="" coords="5,497,160,524"/>
+<area shape="poly" id="edge10_Node000005_Node000003" title=" " alt="" coords="128,265,93,312,74,342,61,374,56,408,60,442,79,497,74,497,55,443,51,408,56,373,70,340,88,309,131,260"/>
+<area shape="poly" id="edge9_Node000006_Node000003" title=" " alt="" coords="157,264,169,349,187,421,181,421,164,350,154,268"/>
+<area shape="poly" id="edge4_Node000003_Node000004" title=" " alt="" coords="181,143,159,224,154,223,179,148"/>
+<area shape="poly" id="edge6_Node000003_Node000005" title=" " alt="" coords="87,481,114,373,148,253,151,249,119,374,92,483"/>
+<area shape="poly" id="edge7_Node000005_Node000006" title=" " alt="" coords="160,457,102,499,99,495,155,458"/>
+</map>

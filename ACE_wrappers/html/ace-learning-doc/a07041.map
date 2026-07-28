@@ -1,0 +1,7 @@
+<map id="ACE_Reactor_Token_T&lt; ACE_TOKEN_TYPE &gt;" name="ACE_Reactor_Token_T&lt; ACE_TOKEN_TYPE &gt;">
+<area shape="rect" id="Node000001" title="Used as a synchronization mechanism to coordinate concurrent access to an ACE_Reactor_Impl object." alt="" coords="75,104,242,147"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,5,150,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="98,42,145,103,140,104,95,46"/>
+<area shape="rect" id="Node000003" href="$a07031.html" title="An abstract class for implementing the Reactor Pattern." alt="" coords="174,5,309,32"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="225,43,177,105,173,101,220,45"/>
+</map>

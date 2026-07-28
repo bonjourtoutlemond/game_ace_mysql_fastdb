@@ -1,0 +1,29 @@
+<map id="ACE_Timer_Queue_T&lt; TYPE, FUNCTOR, ACE_LOCK, TIME_POLICY &gt;" name="ACE_Timer_Queue_T&lt; TYPE, FUNCTOR, ACE_LOCK, TIME_POLICY &gt;">
+<area shape="rect" id="Node000001" title="Provides an interface to timers." alt="" coords="437,619,608,677"/>
+<area shape="rect" id="Node000004" href="$a07735.html" title=" " alt="" coords="680,5,902,112"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="521,602,525,507,532,446,543,381,560,313,584,245,615,181,654,122,681,100,678,104,658,126,619,184,589,247,565,314,549,382,537,447,531,507,526,604"/>
+<area shape="rect" id="Node000005" href="$a07735.html" title=" " alt="" coords="680,136,902,243"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="525,602,537,529,559,437,576,388,597,340,623,294,654,253,681,232,678,236,658,256,628,297,602,342,581,390,564,438,542,530,530,604"/>
+<area shape="rect" id="Node000006" href="$a07747.html" title=" " alt="" coords="680,267,902,357"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="532,602,548,550,574,487,609,424,630,394,655,367,682,349,678,353,658,371,634,398,613,427,578,490,553,552,537,605"/>
+<area shape="rect" id="Node000007" href="$a07747.html" title=" " alt="" coords="700,381,882,456"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="544,603,589,533,620,497,655,466,702,442,698,445,658,470,624,501,594,537,548,606"/>
+<area shape="rect" id="Node000008" href="$a07747.html" title=" " alt="" coords="676,480,906,571"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="595,609,655,580,684,570,679,573,657,585,598,613"/>
+<area shape="rect" id="Node000009" href="$a07747.html" title=" " alt="" coords="680,595,902,701"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="623,645,682,647,677,649,625,651"/>
+<area shape="rect" id="Node000010" href="$a07755.html" title=" " alt="" coords="680,725,902,816"/>
+<area shape="poly" id="edge9_Node000001_Node000010" title=" " alt="" coords="596,682,657,711,684,724,679,725,655,716,597,687"/>
+<area shape="rect" id="Node000011" href="$a07755.html" title=" " alt="" coords="705,840,877,915"/>
+<area shape="poly" id="edge10_Node000001_Node000011" title=" " alt="" coords="547,689,594,759,624,795,658,826,707,854,702,855,655,830,620,799,589,763,546,694"/>
+<area shape="rect" id="Node000012" href="$a07755.html" title=" " alt="" coords="676,939,906,1029"/>
+<area shape="poly" id="edge11_Node000001_Node000012" title=" " alt="" coords="535,690,553,744,578,806,613,869,634,898,658,925,678,942,673,942,655,929,630,902,609,872,574,809,548,746,534,695"/>
+<area shape="rect" id="Node000013" href="$a07783.html" title=" " alt="" coords="656,1053,926,1144"/>
+<area shape="poly" id="edge12_Node000001_Node000013" title=" " alt="" coords="528,691,541,766,563,859,579,907,601,954,627,999,658,1040,671,1053,666,1052,654,1043,622,1002,596,957,574,909,558,860,535,767,526,695"/>
+<area shape="rect" id="Node000014" href="$a07783.html" title=" " alt="" coords="676,1168,906,1259"/>
+<area shape="poly" id="edge13_Node000001_Node000014" title=" " alt="" coords="524,690,530,786,537,845,548,908,565,974,588,1038,619,1099,658,1154,678,1174,673,1173,654,1158,615,1102,583,1040,560,975,543,910,532,846,525,787,522,695"/>
+<area shape="rect" id="Node000002" href="$a07775.html" title=" " alt="" coords="199,627,389,669"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="403,646,439,647,434,649,405,650"/>
+<area shape="rect" id="Node000003" href="$a04499.html" title="Base class for all timer queues of a single type." alt="" coords="5,627,151,669"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="165,646,200,646,196,650,168,650"/>
+</map>

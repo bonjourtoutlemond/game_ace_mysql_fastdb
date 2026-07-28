@@ -1,0 +1,7 @@
+<map id="ACE_FIFO_Recv" name="ACE_FIFO_Recv">
+<area shape="rect" id="Node000001" title="Receiver side of the bytestream C++ wrapper for UNIX FIFOs." alt="" coords="5,155,130,181"/>
+<area shape="rect" id="Node000002" href="$a05555.html" title="Abstract base class for UNIX FIFOs." alt="" coords="24,80,111,107"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="69,121,70,155,65,153,66,124"/>
+<area shape="rect" id="Node000003" href="$a05995.html" title="Defines the member functions for the base class of the ACE_IPC_SAP abstraction." alt="" coords="11,5,124,32"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="68,45,70,80,65,79,67,50"/>
+</map>

@@ -1,0 +1,7 @@
+<map id="ACE_Unmanaged_Singleton&lt; TYPE, ACE_LOCK &gt;" name="ACE_Unmanaged_Singleton&lt; TYPE, ACE_LOCK &gt;">
+<area shape="rect" id="Node000001" title="Same as ACE_Singleton, except does not register with ACE_Object_Manager for destruction." alt="" coords="5,171,193,213"/>
+<area shape="rect" id="Node000002" href="$a07343.html" title="A Singleton Adapter uses the Adapter pattern to turn ordinary classes into Singletons optimized with ..." alt="" coords="19,80,179,123"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="101,136,101,171,97,169,97,140"/>
+<area shape="rect" id="Node000003" href="$a05159.html" title="Base class for objects that are cleaned by ACE_Object_Manager." alt="" coords="47,5,151,32"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="100,45,102,80,96,79,98,50"/>
+</map>

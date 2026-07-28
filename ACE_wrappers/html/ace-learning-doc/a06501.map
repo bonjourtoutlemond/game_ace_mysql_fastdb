@@ -1,0 +1,28 @@
+<map id="ACE::Monitor_Control::Monitor_Admin_Manager" name="ACE::Monitor_Control::Monitor_Admin_Manager">
+<area shape="rect" id="Node000001" title="Repsonsible for creating and destroying the global (per process) instance of the Admin class." alt="" coords="1486,137,1659,180"/>
+<area shape="rect" id="Node000002" href="$a07247.html" title="Provide the abstract base class common to all service implementations." alt="" coords="953,171,1099,197"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="1114,177,1488,163,1483,163,1114,183"/>
+<area shape="rect" id="Node000003" href="$a05527.html" title="Provides an abstract interface for handling various types of I/O, timer, and signal events." alt="" coords="706,128,848,155"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="863,153,956,172,950,172,863,159"/>
+<area shape="rect" id="Node000012" href="$a06495.html" title="Automates periodic updating of monitor point classes." alt="" coords="951,88,1101,147"/>
+<area shape="poly" id="edge13_Node000012_Node000003" title=" " alt="" coords="863,130,953,124,948,125,864,136"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="369,124,528,167"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="543,143,682,141,708,143,703,144,682,147,543,148"/>
+<area shape="rect" id="Node000005" href="$a07023.html" title="This class forwards all methods to its delegation/implementation class, e.g., ACE_Select_Reactor or A..." alt="" coords="397,53,500,80"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="515,79,718,127,712,128,515,84"/>
+<area shape="poly" id="edge7_Node000005_Node000005" title=" " alt="" coords="417,36,428,29,448,27,467,29,479,35,482,45,477,55,473,51,477,44,475,39,466,34,448,32,430,34,420,40"/>
+<area shape="rect" id="Node000011" href="$a06499.html" title=" " alt="" coords="1239,96,1388,139"/>
+<area shape="poly" id="edge14_Node000011_Node000005" title=" " alt="" coords="515,63,772,62,936,66,1101,73,1158,77,1215,85,1248,96,1243,95,1214,91,1158,82,1101,79,935,71,772,67,516,68"/>
+<area shape="rect" id="Node000006" href="$a07039.html" title="Interface for timer related methods on the Reactor." alt="" coords="5,28,206,55"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="221,47,399,61,395,65,222,53"/>
+<area shape="rect" id="Node000007" href="$a07031.html" title="An abstract class for implementing the Reactor Pattern." alt="" coords="38,79,173,105"/>
+<area shape="poly" id="edge6_Node000005_Node000007" title=" " alt="" coords="188,90,332,84,399,76,394,78,333,89,189,96"/>
+<area shape="rect" id="Node000008" href="$a05535.html" title="This policy dictates the reference counting requirements for the handler." alt="" coords="357,200,540,243"/>
+<area shape="poly" id="edge8_Node000003_Node000008" title=" " alt="" coords="555,224,620,216,651,207,681,194,688,188,692,180,704,165,724,156,729,154,708,169,697,183,692,191,683,198,653,212,621,221,556,229"/>
+<area shape="rect" id="Node000009" href="$a05531.html" title="Base class for all handler policies." alt="" coords="30,200,181,243"/>
+<area shape="poly" id="edge9_Node000008_Node000009" title=" " alt="" coords="196,219,359,221,354,222,196,224"/>
+<area shape="rect" id="Node000010" href="$a07307.html" title="Provide the abstract base class used to access dynamic linking facilities." alt="" coords="706,179,848,205"/>
+<area shape="poly" id="edge10_Node000002_Node000010" title=" " alt="" coords="864,187,956,186,950,186,864,192"/>
+<area shape="poly" id="edge11_Node000001_Node000011" title=" " alt="" coords="1404,129,1488,145,1483,145,1403,134"/>
+<area shape="poly" id="edge12_Node000011_Node000012" title=" " alt="" coords="1116,115,1241,117,1235,118,1116,120"/>
+</map>

@@ -1,0 +1,5 @@
+<map id="ACE_Process" name="ACE_Process">
+<area shape="rect" id="Node000001" title="A portable encapsulation for creating and managing new processes." alt="" coords="35,5,140,32"/>
+<area shape="rect" id="Node000002" href="$a06963.html" title="A process easily managed by ACE_Process_Manager." alt="" coords="5,80,170,107"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="89,46,90,81,85,79,86,50"/>
+</map>

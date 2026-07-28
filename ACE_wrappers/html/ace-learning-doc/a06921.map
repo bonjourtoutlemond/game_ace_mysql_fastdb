@@ -1,0 +1,91 @@
+<map id="ACE_POSIX_Proactor" name="ACE_POSIX_Proactor">
+<area shape="rect" id="Node000001" title="POSIX implementation of the Proactor." alt="" coords="2421,381,2574,408"/>
+<area shape="rect" id="Node000002" href="$a06951.html" title="A manager for asynchronous event demultiplexing. This class is the base class for all the concrete im..." alt="" coords="1435,293,1572,320"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="1588,302,1741,302,1942,309,2170,328,2285,343,2397,363,2458,381,2452,381,2396,368,2284,348,2169,333,1942,314,1740,307,1589,307"/>
+<area shape="rect" id="Node000011" href="$a06947.html" title="A manager for asynchronous event demultiplexing." alt="" coords="1789,760,1894,787"/>
+<area shape="poly" id="edge12_Node000011_Node000002" title=" " alt="" coords="1531,328,1575,373,1628,433,1683,504,1729,582,1738,607,1741,628,1744,648,1753,672,1770,698,1789,721,1826,760,1821,759,1785,725,1765,701,1749,675,1739,650,1736,629,1733,608,1725,584,1678,507,1624,436,1571,376,1530,333"/>
+<area shape="rect" id="Node000003" href="$a05527.html" title="Provides an abstract interface for handling various types of I/O, timer, and signal events." alt="" coords="726,152,869,179"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="884,161,968,165,1066,178,1167,203,1216,221,1263,244,1271,252,1276,259,1280,266,1287,272,1323,288,1361,298,1437,308,1432,309,1360,303,1321,293,1284,277,1276,270,1271,262,1267,255,1260,249,1214,226,1166,208,1065,183,968,170,885,166"/>
+<area shape="rect" id="Node000062" href="$a07319.html" title="This is the main dispatcher of signals for ACE. It improves the existing UNIX signal handling mechani..." alt="" coords="1088,132,1216,159"/>
+<area shape="poly" id="edge50_Node000062_Node000003" title=" " alt="" coords="884,158,1090,148,1086,150,885,163"/>
+<area shape="rect" id="Node000063" href="$a07027.html" title="Abstract class for unblocking an ACE_Reactor_Impl from its event loop." alt="" coords="1080,5,1224,32"/>
+<area shape="poly" id="edge52_Node000063_Node000003" title=" " alt="" coords="834,142,927,92,983,65,1041,41,1083,31,1078,34,1043,47,985,70,929,97,837,146"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="369,72,528,115"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="542,98,612,106,683,120,727,134,767,151,762,152,725,139,681,125,611,111,544,103"/>
+<area shape="rect" id="Node000005" href="$a07023.html" title="This class forwards all methods to its delegation/implementation class, e.g., ACE_Select_Reactor or A..." alt="" coords="397,268,500,295"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="505,260,757,177,753,181,507,265"/>
+<area shape="poly" id="edge7_Node000005_Node000005" title=" " alt="" coords="417,251,428,244,448,241,467,244,479,250,482,259,477,269,473,266,477,259,475,253,466,249,448,247,430,249,421,255"/>
+<area shape="rect" id="Node000054" href="$a04755.html" title=" " alt="" coords="2077,381,2264,408"/>
+<area shape="poly" id="edge53_Node000054_Node000005" title=" " alt="" coords="500,298,588,326,703,357,832,382,899,389,965,392,1843,392,2079,394,2074,395,1843,397,964,397,898,395,831,387,701,362,587,331,501,303"/>
+<area shape="rect" id="Node000006" href="$a07039.html" title="Interface for timer related methods on the Reactor." alt="" coords="5,243,206,269"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="220,262,399,276,395,279,223,267"/>
+<area shape="rect" id="Node000007" href="$a07031.html" title="An abstract class for implementing the Reactor Pattern." alt="" coords="38,312,173,339"/>
+<area shape="poly" id="edge6_Node000005_Node000007" title=" " alt="" coords="187,316,332,299,399,289,395,293,333,304,189,320"/>
+<area shape="rect" id="Node000056" href="$a07195.html" title="This class simply defines how Select_Reactor&#39;s basic interface functions should look like and provide..." alt="" coords="1415,113,1593,140"/>
+<area shape="poly" id="edge42_Node000056_Node000007" title=" " alt="" coords="187,330,310,337,447,341,1153,341,1224,343,1281,339,1306,333,1331,322,1356,304,1382,280,1392,264,1396,249,1393,217,1390,184,1394,167,1406,150,1420,142,1424,139,1410,154,1399,169,1395,184,1398,216,1401,249,1397,266,1386,283,1359,308,1334,326,1308,338,1282,345,1224,348,1153,347,447,347,310,343,190,335"/>
+<area shape="rect" id="Node000008" href="$a05535.html" title="This policy dictates the reference counting requirements for the handler." alt="" coords="357,148,540,191"/>
+<area shape="poly" id="edge8_Node000003_Node000008" title=" " alt="" coords="554,167,682,165,729,166,724,168,682,171,556,172"/>
+<area shape="rect" id="Node000009" href="$a05531.html" title="Base class for all handler policies." alt="" coords="30,148,181,191"/>
+<area shape="poly" id="edge9_Node000008_Node000009" title=" " alt="" coords="195,167,359,167,355,171,197,172"/>
+<area shape="rect" id="Node000010" href="$a04663.html" title="This base class defines the interface for receiving the results of asynchronous operations." alt="" coords="2120,869,2221,896"/>
+<area shape="poly" id="edge10_Node000001_Node000010" title=" " alt="" coords="2194,856,2262,777,2335,669,2402,560,2487,410,2491,407,2406,563,2340,672,2266,780,2197,861"/>
+<area shape="poly" id="edge11_Node000010_Node000011" title=" " alt="" coords="1888,792,1913,808,1934,828,1943,843,1945,857,1948,869,1958,879,1996,896,2039,902,2081,900,2117,897,2122,896,2081,905,2039,907,1995,901,1955,884,1944,871,1940,858,1938,844,1930,831,1910,812,1887,797"/>
+<area shape="poly" id="edge13_Node000011_Node000011" title=" " alt="" coords="1812,742,1822,736,1842,733,1860,736,1871,742,1875,751,1869,762,1866,757,1870,751,1867,745,1858,741,1842,739,1824,741,1814,747"/>
+<area shape="rect" id="Node000012" href="$a06939.html" title="A Handler for timer. It helps in the management of timers registered with the Proactor." alt="" coords="2098,724,2243,767"/>
+<area shape="poly" id="edge30_Node000012_Node000011" title=" " alt="" coords="1909,753,1956,745,2029,740,2100,742,2095,743,2029,746,1957,751,1910,759"/>
+<area shape="poly" id="edge14_Node000011_Node000012" title=" " alt="" coords="2085,767,2054,775,1970,780,1895,779,1894,773,1970,774,2053,769,2080,768"/>
+<area shape="rect" id="Node000013" href="$a07627.html" title=" " alt="" coords="1760,619,1924,661"/>
+<area shape="poly" id="edge15_Node000012_Node000013" title=" " alt="" coords="1926,664,2104,724,2099,723,1925,669"/>
+<area shape="poly" id="edge39_Node000054_Node000013" title=" " alt="" coords="1883,607,2148,410,2153,408,1885,612"/>
+<area shape="rect" id="Node000014" href="$a07619.html" title="Direct base class for the ACE_Task template." alt="" coords="737,699,858,725"/>
+<area shape="poly" id="edge16_Node000013_Node000014" title=" " alt="" coords="874,704,1761,644,1757,648,874,709"/>
+<area shape="rect" id="Node000043" href="$a07627.html" title=" " alt="" coords="1062,555,1242,613"/>
+<area shape="poly" id="edge22_Node000043_Node000014" title=" " alt="" coords="851,690,1071,613,1066,615,852,695"/>
+<area shape="rect" id="Node000017" href="$a07675.html" title="Manages a pool of threads." alt="" coords="372,729,525,756"/>
+<area shape="poly" id="edge31_Node000011_Node000017" title=" " alt="" coords="540,752,662,765,796,771,1505,771,1791,773,1786,774,1505,776,796,776,662,770,541,758"/>
+<area shape="poly" id="edge17_Node000014_Node000017" title=" " alt="" coords="540,732,739,716,734,718,541,737"/>
+<area shape="poly" id="edge18_Node000017_Node000017" title=" " alt="" coords="417,712,428,705,448,703,467,705,479,711,482,721,477,731,473,727,477,720,475,715,466,710,448,708,430,710,420,716"/>
+<area shape="rect" id="Node000034" href="$a06447.html" title=" " alt="" coords="709,585,886,644"/>
+<area shape="poly" id="edge19_Node000013_Node000034" title=" " alt="" coords="901,618,1286,635,1545,638,1762,640,1756,641,1545,644,1286,640,902,623"/>
+<area shape="poly" id="edge23_Node000043_Node000034" title=" " alt="" coords="901,603,1065,591,1060,592,902,608"/>
+<area shape="rect" id="Node000041" href="$a06491.html" title=" " alt="" coords="1408,565,1600,624"/>
+<area shape="poly" id="edge20_Node000013_Node000041" title=" " alt="" coords="1615,607,1762,629,1756,629,1615,612"/>
+<area shape="poly" id="edge26_Node000041_Node000041" title=" " alt="" coords="1475,548,1486,541,1504,539,1520,541,1531,546,1537,555,1537,567,1533,564,1532,557,1528,550,1518,546,1504,544,1488,546,1477,553"/>
+<area shape="poly" id="edge24_Node000043_Node000041" title=" " alt="" coords="1389,605,1384,608,1335,610,1285,608,1242,603,1242,598,1286,603,1335,605,1384,603,1395,604"/>
+<area shape="poly" id="edge27_Node000013_Node000043" title=" " alt="" coords="1234,546,1312,520,1404,499,1453,493,1503,491,1552,494,1601,503,1664,525,1723,556,1775,588,1815,619,1810,618,1772,592,1721,560,1662,530,1599,508,1552,499,1503,496,1454,498,1405,505,1314,525,1236,551"/>
+<area shape="poly" id="edge21_Node000041_Node000043" title=" " alt="" coords="1256,573,1320,571,1384,573,1410,578,1405,579,1383,579,1320,576,1257,578"/>
+<area shape="poly" id="edge25_Node000043_Node000043" title=" " alt="" coords="1121,537,1133,531,1152,528,1169,530,1181,536,1188,544,1188,556,1184,553,1183,546,1178,540,1168,535,1152,533,1134,536,1123,542"/>
+<area shape="rect" id="Node000044" href="$a04863.html" title="Auto Events." alt="" coords="1780,841,1904,868"/>
+<area shape="poly" id="edge28_Node000012_Node000044" title=" " alt="" coords="1919,840,1985,825,2052,804,2095,786,2131,768,2136,766,2097,790,2054,809,1986,830,1920,845"/>
+<area shape="rect" id="Node000045" href="$a04859.html" title=" " alt="" coords="1415,877,1593,920"/>
+<area shape="poly" id="edge29_Node000044_Node000045" title=" " alt="" coords="1608,882,1776,863,1782,862,1609,888"/>
+<area shape="rect" id="Node000048" href="$a04499.html" title=" " alt="" coords="1415,811,1593,853"/>
+<area shape="poly" id="edge32_Node000011_Node000048" title=" " alt="" coords="1608,828,1667,823,1726,813,1771,800,1808,788,1813,787,1772,805,1728,819,1668,828,1609,833"/>
+<area shape="rect" id="Node000049" href="$a07067.html" title=" " alt="" coords="1751,920,1932,979"/>
+<area shape="poly" id="edge33_Node000010_Node000049" title=" " alt="" coords="1947,948,2000,943,2053,933,2103,915,2143,897,2148,896,2105,920,2054,939,2001,948,1948,953"/>
+<area shape="rect" id="Node000050" href="$a07063.html" title="An ACE_Refcounted_Auto_Ptr_Rep object encapsulates a pointer to an object of type X...." alt="" coords="1410,944,1598,987"/>
+<area shape="poly" id="edge34_Node000049_Node000050" title=" " alt="" coords="1613,958,1748,954,1753,954,1613,963"/>
+<area shape="rect" id="Node000051" title=" " alt="" coords="1082,924,1222,951"/>
+<area shape="poly" id="edge35_Node000050_Node000051" title=" " alt="" coords="1238,941,1413,958,1407,958,1238,947"/>
+<area shape="rect" id="Node000052" href="$a04855.html" title=" " alt="" coords="1072,975,1232,1017"/>
+<area shape="poly" id="edge36_Node000050_Node000052" title=" " alt="" coords="1247,992,1383,983,1407,982,1413,982,1384,988,1248,997"/>
+<area shape="rect" id="Node000053" href="$a04851.html" title=" " alt="" coords="706,975,889,1017"/>
+<area shape="poly" id="edge37_Node000052_Node000053" title=" " alt="" coords="905,993,1074,996,1069,996,905,999"/>
+<area shape="poly" id="edge38_Node000001_Node000054" title=" " alt="" coords="2279,392,2423,394,2418,395,2279,397"/>
+<area shape="rect" id="Node000055" href="$a07199.html" title=" " alt="" coords="1756,211,1928,269"/>
+<area shape="poly" id="edge40_Node000054_Node000055" title=" " alt="" coords="1920,274,2142,381,2137,381,1919,279"/>
+<area shape="poly" id="edge41_Node000055_Node000056" title=" " alt="" coords="1596,146,1602,150,1612,165,1614,179,1617,193,1626,205,1655,222,1688,234,1722,240,1758,245,1753,246,1721,245,1687,239,1653,227,1622,209,1612,195,1609,180,1607,167,1598,154,1595,151"/>
+<area shape="rect" id="Node000057" href="$a07187.html" title="Used to map ACE_HANDLEs onto the appropriate ACE_Event_Handler *." alt="" coords="1768,132,1915,175"/>
+<area shape="poly" id="edge44_Node000057_Node000056" title=" " alt="" coords="1608,120,1727,125,1771,134,1766,135,1727,131,1609,125"/>
+<area shape="poly" id="edge43_Node000056_Node000057" title=" " alt="" coords="1750,157,1689,159,1624,155,1560,143,1559,138,1624,149,1689,154,1755,156"/>
+<area shape="rect" id="Node000058" href="$a05887.html" title=" " alt="" coords="1408,164,1600,255"/>
+<area shape="poly" id="edge45_Node000057_Node000058" title=" " alt="" coords="1614,200,1726,184,1776,174,1771,176,1728,189,1616,205"/>
+<area shape="rect" id="Node000059" href="$a07175.html" title="Track handles we are interested for various events." alt="" coords="1079,259,1225,301"/>
+<area shape="poly" id="edge46_Node000056_Node000059" title=" " alt="" coords="1240,280,1277,276,1315,267,1351,252,1382,230,1389,221,1393,212,1393,192,1394,171,1406,150,1422,142,1426,139,1410,154,1399,173,1399,192,1398,213,1394,224,1385,234,1353,257,1316,272,1278,281,1241,285"/>
+<area shape="rect" id="Node000060" href="$a05843.html" title="C++ wrapper facade for the socket fd_set abstraction." alt="" coords="736,280,860,307"/>
+<area shape="poly" id="edge47_Node000059_Node000060" title=" " alt="" coords="875,292,913,292,1018,292,1081,289,1076,290,1018,297,913,297,876,297"/>
+<area shape="rect" id="Node000061" href="$a04499.html" title=" " alt="" coords="1042,56,1262,99"/>
+<area shape="poly" id="edge48_Node000056_Node000061" title=" " alt="" coords="1276,88,1384,103,1431,112,1426,113,1383,108,1278,94"/>
+<area shape="poly" id="edge49_Node000056_Node000062" title=" " alt="" coords="1231,139,1417,130,1412,132,1232,144"/>
+<area shape="poly" id="edge51_Node000056_Node000063" title=" " alt="" coords="1239,26,1311,39,1385,60,1439,85,1484,113,1479,113,1436,89,1383,65,1310,45,1240,31"/>
+</map>

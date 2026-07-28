@@ -1,0 +1,5 @@
+<map id="ACE_SPIPE_Addr" name="ACE_SPIPE_Addr">
+<area shape="rect" id="Node000001" title="Defines the SVR4 STREAM pipe address family address format." alt="" coords="5,80,136,107"/>
+<area shape="rect" id="Node000002" href="$a04539.html" title="Defines the base class for the &quot;address family independent&quot; address format." alt="" coords="29,5,112,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="72,46,73,80,68,79,69,50"/>
+</map>

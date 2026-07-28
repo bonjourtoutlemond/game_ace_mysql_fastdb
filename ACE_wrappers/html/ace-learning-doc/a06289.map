@@ -1,0 +1,6 @@
+<map id="ACE_Map_Manager&lt; EXT_ID, INT_ID, ACE_LOCK &gt;" name="ACE_Map_Manager&lt; EXT_ID, INT_ID, ACE_LOCK &gt;">
+<area shape="rect" id="Node000001" title="Define a map abstraction that associates EXT_IDs with INT_IDs." alt="" coords="5,104,189,147"/>
+<area shape="rect" id="Node000002" href="$a06191.html" title="Interface for a dynamic memory allocator that uses inheritance and dynamic binding to provide extensi..." alt="" coords="43,5,151,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="99,46,100,104,94,103,95,49"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="166,9,177,19,169,27,152,30,150,25,167,23,172,19,166,14"/>
+</map>

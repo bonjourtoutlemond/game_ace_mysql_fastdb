@@ -1,0 +1,14 @@
+<map id="ACE_TTY_IO" name="ACE_TTY_IO">
+<area shape="rect" id="Node000001" title="Class definitions for platform specific TTY features." alt="" coords="68,256,170,283"/>
+<area shape="rect" id="Node000002" href="$a05423.html" title="Read/Write operations on Devices." alt="" coords="66,180,172,207"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="121,220,121,257,116,254,117,224"/>
+<area shape="rect" id="Node000003" href="$a05411.html" title="Defines the member functions for the base class of the ACE_DEV abstraction." alt="" coords="15,81,100,108"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="74,118,114,179,108,180,73,123"/>
+<area shape="rect" id="Node000004" href="$a05991.html" title="Defines the methods for the base class of the ACE_IO_SAP abstraction, which includes ACE_FILE and ACE..." alt="" coords="5,5,110,32"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="58,44,60,81,55,81,57,50"/>
+<area shape="rect" id="Node000005" href="$a05415.html" title="Defines device address family address format." alt="" coords="124,81,242,108"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="168,119,129,181,125,178,164,123"/>
+<area shape="rect" id="Node000006" href="$a04539.html" title="Defines the base class for the &quot;address family independent&quot; address format." alt="" coords="141,5,224,32"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="184,45,185,82,180,80,182,50"/>
+<area shape="poly" id="edge6_Node000006_Node000006" title=" " alt="" coords="240,10,251,19,243,26,226,28,224,23,241,21,246,19,240,16"/>
+</map>

@@ -1,0 +1,18 @@
+<map id="ACE_POSIX_Asynch_Transmit_File_Result" name="ACE_POSIX_Asynch_Transmit_File_Result">
+<area shape="rect" id="Node000001" title="This is that class which will be passed back to the &lt;handler&gt; when the asynchronous transmit file com..." alt="" coords="689,68,895,111"/>
+<area shape="rect" id="Node000002" href="$a04735.html" title="Abstract base class for all the concrete implementation classes that provide different implementation..." alt="" coords="344,5,502,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="518,40,691,71,686,72,518,45"/>
+<area shape="rect" id="Node000003" href="$a04675.html" title="Abstract base class for the all the classes that provide concrete implementations for ACE_Asynch_Resu..." alt="" coords="5,17,183,44"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="198,27,346,26,342,29,199,32"/>
+<area shape="rect" id="Node000004" href="$a06831.html" title=" " alt="" coords="327,76,520,103"/>
+<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="188,45,346,74,342,77,188,50"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="535,87,691,89,686,90,535,92"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="68,68,120,95"/>
+<area shape="poly" id="edge5_Node000004_Node000005" title=" " alt="" coords="135,80,328,85,325,89,136,85"/>
+<area shape="rect" id="Node000006" href="$a07067.html" title=" " alt="" coords="15,119,173,177"/>
+<area shape="poly" id="edge6_Node000004_Node000006" title=" " alt="" coords="188,132,302,113,366,102,361,104,303,119,189,138"/>
+<area shape="rect" id="Node000007" href="$a04643.html" title="The class defines a data structure that contains pointers to data to send before and after the file d..." alt="" coords="337,157,510,200"/>
+<area shape="poly" id="edge7_Node000001_Node000007" title=" " alt="" coords="524,152,698,112,703,111,525,157"/>
+<area shape="rect" id="Node000008" href="$a08219.html" title="Stores messages for use throughout ACE (particularly in an ACE_Message_Queue)." alt="" coords="19,203,169,229"/>
+<area shape="poly" id="edge8_Node000007_Node000008" title=" " alt="" coords="184,218,243,218,302,212,359,201,364,200,303,217,243,223,184,224"/>
+</map>

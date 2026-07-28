@@ -1,0 +1,41 @@
+<map id="ACE_Thread_Exit_Maybe" name="ACE_Thread_Exit_Maybe">
+<area shape="rect" id="Node000001" title="A version of ACE_Thread_Exit that is created dynamically under the hood if the flag is set to TRUE." alt="" coords="1574,484,1747,511"/>
+<area shape="rect" id="Node000002" href="$a07647.html" title="Keep exit information for a Thread in thread specific storage. so that the thread&#45;specific exit hooks..." alt="" coords="1295,484,1421,511"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="1436,495,1577,497,1571,497,1436,500"/>
+<area shape="rect" id="Node000003" href="$a07643.html" title="Used to keep track of a thread&#39;s activities within its entry point function." alt="" coords="936,484,1082,511"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="1097,495,1297,497,1291,497,1097,500"/>
+<area shape="rect" id="Node000004" href="$a07675.html" title="Manages a pool of threads." alt="" coords="662,304,815,331"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="750,343,764,376,783,413,808,448,841,476,863,487,887,495,939,503,933,503,886,500,861,492,838,481,804,452,778,416,759,379,747,347"/>
+<area shape="poly" id="edge24_Node000004_Node000004" title=" " alt="" coords="714,286,722,280,739,277,754,280,763,286,766,295,762,306,758,302,761,295,759,289,752,285,739,283,724,285,716,291"/>
+<area shape="rect" id="Node000006" href="$a07671.html" title="Information for controlling threads that run under the control of the Thread_Manager." alt="" coords="927,291,1091,317"/>
+<area shape="poly" id="edge8_Node000006_Node000004" title=" " alt="" coords="831,310,929,308,924,308,831,315"/>
+<area shape="rect" id="Node000005" href="$a05303.html" title=" " alt="" coords="1265,184,1451,227"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="1247,211,1115,227,976,248,840,283,774,306,772,301,839,277,975,243,1114,221,1252,210"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="1082,284,1240,245,1298,228,1304,227,1241,251,1083,289"/>
+<area shape="rect" id="Node000026" href="$a06611.html" title=" " alt="" coords="1271,267,1444,309"/>
+<area shape="poly" id="edge16_Node000026_Node000006" title=" " alt="" coords="1106,303,1241,300,1273,300,1268,300,1241,305,1106,309"/>
+<area shape="rect" id="Node000029" href="$a05619.html" title=" " alt="" coords="1269,373,1447,432"/>
+<area shape="poly" id="edge23_Node000029_Node000006" title=" " alt="" coords="1069,320,1115,333,1271,379,1266,379,1114,339,1069,325"/>
+<area shape="rect" id="Node000007" href="$a07667.html" title="Basic information for thread descriptors. These information gets extracted out because we need it aft..." alt="" coords="5,212,206,239"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="190,207,229,201,274,199,318,199,459,197,569,201,678,214,816,241,899,264,973,290,967,290,898,269,815,247,677,219,568,206,459,203,318,204,274,204,230,207,193,211"/>
+<area shape="poly" id="edge7_Node000007_Node000007" title=" " alt="" coords="76,195,87,188,105,185,123,188,134,194,137,203,133,213,128,210,132,203,130,197,121,193,106,191,88,193,80,198"/>
+<area shape="rect" id="Node000024" href="$a05303.html" title=" " alt="" coords="318,213,492,272"/>
+<area shape="poly" id="edge12_Node000024_Node000007" title=" " alt="" coords="220,229,320,236,315,239,222,235"/>
+<area shape="rect" id="Node000023" href="$a06191.html" title="Interface for a dynamic memory allocator that uses inheritance and dynamic binding to provide extensi..." alt="" coords="52,77,159,104"/>
+<area shape="poly" id="edge9_Node000005_Node000023" title=" " alt="" coords="174,88,404,88,1010,88,1128,84,1179,90,1242,110,1271,124,1297,143,1340,184,1335,183,1294,147,1268,129,1240,114,1178,95,1128,90,1010,93,404,93,175,93"/>
+<area shape="poly" id="edge10_Node000023_Node000023" title=" " alt="" coords="76,61,87,53,105,51,123,53,134,59,137,69,133,78,128,76,132,68,130,63,121,58,106,56,88,58,80,64"/>
+<area shape="poly" id="edge13_Node000024_Node000023" title=" " alt="" coords="158,108,207,128,286,170,357,212,352,213,284,175,205,133,159,113"/>
+<area shape="rect" id="Node000025" href="$a06599.html" title=" " alt="" coords="1563,121,1758,164"/>
+<area shape="poly" id="edge17_Node000025_Node000023" title=" " alt="" coords="161,70,272,41,338,31,403,27,1359,27,1398,29,1437,36,1512,60,1577,90,1628,121,1623,121,1575,95,1510,65,1436,42,1398,35,1359,32,404,32,338,36,273,47,164,74"/>
+<area shape="poly" id="edge11_Node000004_Node000024" title=" " alt="" coords="507,263,678,303,673,304,507,268"/>
+<area shape="poly" id="edge14_Node000004_Node000025" title=" " alt="" coords="1545,136,1418,136,1262,142,1178,150,1093,162,1009,179,928,201,876,223,828,252,757,306,754,301,825,248,874,219,926,196,1008,174,1092,157,1177,144,1261,137,1418,130,1550,135"/>
+<area shape="poly" id="edge15_Node000025_Node000026" title=" " alt="" coords="1417,257,1612,165,1617,164,1419,262"/>
+<area shape="rect" id="Node000027" href="$a07679.html" title="ACE_Thread_Mutex wrapper (only valid for threads in the same process)." alt="" coords="36,335,175,361"/>
+<area shape="poly" id="edge18_Node000004_Node000027" title=" " alt="" coords="190,339,230,336,662,317,661,322,230,341,192,344"/>
+<area shape="rect" id="Node000028" href="$a05223.html" title="ACE_Condition template specialization written using ACE_Mutexes. This allows threads to block until s..." alt="" coords="330,368,480,411"/>
+<area shape="poly" id="edge20_Node000028_Node000027" title=" " alt="" coords="191,357,332,378,327,380,191,362"/>
+<area shape="poly" id="edge19_Node000004_Node000028" title=" " alt="" coords="495,383,565,375,637,360,677,346,710,332,715,330,679,350,639,365,566,380,496,388"/>
+<area shape="poly" id="edge21_Node000004_Node000029" title=" " alt="" coords="1256,425,1181,438,1098,444,1011,441,927,427,875,408,827,382,757,334,758,329,830,378,877,403,928,421,1012,436,1098,438,1180,433,1251,425"/>
+<area shape="rect" id="Node000030" href="$a05615.html" title=" " alt="" coords="934,345,1084,388"/>
+<area shape="poly" id="edge22_Node000029_Node000030" title=" " alt="" coords="1099,379,1115,381,1271,398,1266,398,1114,387,1099,385"/>
+</map>

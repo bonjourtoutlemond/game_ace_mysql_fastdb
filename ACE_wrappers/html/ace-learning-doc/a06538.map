@@ -1,0 +1,7 @@
+<map id="ACE_Msg_WFMO_Reactor" name="ACE_Msg_WFMO_Reactor">
+<area shape="rect" id="Node000001" title="An OO event demultiplexor and event handler dispatcher for Win32 &lt;MsgWaitForMultipleObjects&gt;." alt="" coords="5,155,189,181"/>
+<area shape="rect" id="Node000002" href="$a08147.html" title="An object oriented event demultiplexor and event handler. ACE_WFMO_Reactor is a Windows&#45;only implemen..." alt="" coords="21,80,173,107"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="99,121,99,155,95,153,95,124"/>
+<area shape="rect" id="Node000003" href="$a07031.html" title="An abstract class for implementing the Reactor Pattern." alt="" coords="30,5,164,32"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="98,45,100,80,94,79,96,50"/>
+</map>

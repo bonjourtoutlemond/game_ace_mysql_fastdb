@@ -1,0 +1,7 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="Node000000" href="$a05235.html" title="Base class for configuration databases." alt="" coords="5,31,139,57"/>
+<area shape="rect" id="Node000001" href="$a05267.html" title="The concrete implementation of a allocator based configuration database." alt="" coords="214,5,386,32"/>
+<area shape="poly" id="edge222_Node000000_Node000001" title=" " alt="" coords="154,32,216,27,211,29,155,38"/>
+<area shape="rect" id="Node000002" href="$a05243.html" title="The win32 registry implementation of a configuration database." alt="" coords="187,56,413,83"/>
+<area shape="poly" id="edge223_Node000000_Node000002" title=" " alt="" coords="154,50,189,56,183,57,154,56"/>
+</map>
